@@ -22,8 +22,6 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 | 2   | Kdaj ga je smiselno izdelati?  | fizično učilo              | prototipe in kriterije za oceno             |
 | 3   | Kako ga naredijo dijaki?       | ocena, ideje, načrt        | svoje učilo, banko idej in načrt za leto    |
 
-<img src="img/art_abak.png" alt="Abak" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px"> <img src="img/art_kocka.png" alt="Kocka" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px"> <img src="img/art_tangram.png" alt="Tangram" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px">
-
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija · Erasmus+ KA210-VET
 
 
@@ -46,7 +44,7 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 | Ura   | Blok                           |
 | ----- | ------------------------------ |
 | 9.00  | Dobrodošli in projekt          |
-| 9.10  | Spoznavanje in pari            |
+| 9.10  | Spoznavanje                    |
 | 9.25  | Kakovostno učilo               |
 | 9.50  | Od problema do ideje           |
 | 10.25 | Odmor                          |
@@ -78,7 +76,7 @@ Delavnica je del projekta Erasmus+ **MAKE&LEARN**. Kar poskusite te tri dni, bos
 Bistvo projekta: **učila naredijo dijaki skupaj z učitelji**, kjer se da iz recikliranih materialov.
 
 
-## Spoznavanje in pari
+## Spoznavanje
 
 _15 min_
 
@@ -154,8 +152,6 @@ _35 min · vsak svojo kartico, s partnerjem_
 ![Sestavljanka](img/art_zemljevid.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Rezultat:** kartica ideje: problem, cilj, ideja.
-
-Primer:
 
 |             | Primer: elektrotehnika, 2. letnik                                                                     |
 | ----------- | ----------------------------------------------------------------------------------------------------- |
@@ -280,12 +276,8 @@ Eno od dveh, če ostane čas, še drugo.
 
 Primeri, narejeni z AI, vsak je ena datoteka:
 
-![RGB izziv](img/shot_rgb.png)
-![Phishing detektiv](img/shot_phishing.png)
-![Pixel art v dvojiško](img/shot_pixel.png)
-![Besedilo z vrzelmi v LiaScriptu](img/shot_liascript.png)
-![Generator frekvence](img/shot_freqgen.jpg)
-![Kako deluje splet](img/shot_httpvis.jpg)
+<img src="img/shot_rgb.png" alt="RGB izziv" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_phishing.png" alt="Phishing detektiv" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_pixel.png" alt="Pixel art v dvojiško" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888">
+<img src="img/shot_liascript.png" alt="Zvezek v LiaScriptu" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_freqgen.jpg" alt="Generator frekvence" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_httpvis.jpg" alt="Kako deluje splet" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888">
 
 Zadnja dva sta v knjižnici učil: [Generator frekvence](https://pfyber.github.io/DidLib/ucila/colaric-generator-frekvence/) za fiziko in [Kako deluje splet](https://pfyber.github.io/DidLib/ucila/colaric-kako-deluje-splet/) za računalništvo.
 
@@ -294,7 +286,7 @@ Zadnja dva sta v knjižnici učil: [Generator frekvence](https://pfyber.github.i
 1. Bolj konkreten opis, boljši rezultat.
 2. Popravljajte eno stvar naenkrat: »Spremeni samo X, ostalo pusti.«
 3. Dejstva preverite sami. Kar ni res, zbrišite.
-4. Pogovor pustite odprt, potreben bo pri objavi.
+4. Pogovor pustite odprt, za popravke.
 
 
 ### A: spletna aplikacija
@@ -421,8 +413,7 @@ _20 min · skupaj, korak za korakom_
    - B: ime `README.md`, prilepite zvezek.
 
    Kliknite **Commit changes**.
-3. **Opis.** **Add file → Create new file**, ime `opis.md`. Prilepite kartico ideje in Opis za učitelje (A) ali razdelek Za učitelja (B). **Commit changes**.
-4. **Samo za A.** <img src="https://cdn.simpleicons.org/githubpages/3b82f6" alt="GitHub Pages" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
+3. **Samo za A.** <img src="https://cdn.simpleicons.org/githubpages/3b82f6" alt="GitHub Pages" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
 
 | Kaj               | Naslov                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------ |
@@ -443,7 +434,6 @@ _10 min_
 
 - [x] učni cilj in ideja v treh stavkih
 - [x] digitalno učilo na spletu
-- [x] `opis.md` v repozitoriju
 - [x] listek z ostalimi idejami
 
 **Kje so dijaki?** Kaj jim je težko, najbolje vedo sami.
@@ -717,7 +707,7 @@ Izhodišče:
 
 **V akcijski načrt zapišite eno vrstico:** kako bodo vaši dijaki izdelali in preizkusili učilo in kdaj.
 
-**Jutri:** prinesite fotografije, STL in SVG ter skico.
+**Jutri:** dokončate učilo in pošljete gradivo za knjižnico.
 
 
 # 3. dan: ideje in načrt
@@ -740,7 +730,7 @@ Izhodišče:
 
 _10 min_
 
-Prevzemite natisnjene dele in dokončajte učilo. Fotografirajte učilo in ostale prototipe.
+Prevzemite natisnjene dele.
 
 
 ## Ocena po kriterijih
@@ -775,14 +765,14 @@ _40 min · vsak svoje_
 
 **1. Izboljšava** · 20 min
 
-Izboljšava iz ocene, nato končne fotografije: naslovna in po ena za vsak korak izdelave.
+Izboljšava iz ocene. Nato fotografije: naslovna, po ena za vsak korak izdelave in ostali prototipi.
 
 **2. Mail** · 20 min
 
 Na **luka.colaric@sckr.si**, zadeva _Učilo: priimek, naslov učila_. V svojem jeziku, v alinejah je dovolj.
 
 - ime, šola, predmet in letnik,
-- kartica ideje: problem, cilj, ideja (iz `opis.md`),
+- kartica ideje: problem, cilj, ideja,
 - materiali in orodja, kaj je reciklirano,
 - koraki izdelave,
 - kako ga uporabite pri pouku in kako bodo sodelovali dijaki,
@@ -816,7 +806,7 @@ Za vsako idejo en listek: **problem → vrsta učila → digitalno, fizično ali
 Kje iskati:
 
 - tabela [Dijaki … → vrsta učila](#10),
-- [20 klasičnih učil](#37), ki jih lahko izdelate danes,
+- [20 klasičnih učil](#37),
 - listki z ostalimi idejami iz prvega dne.
 
 Dobra kombinacija: predmet v roki in nekaj na zaslonu.
@@ -970,8 +960,6 @@ Erasmus+ KA210-VET MAKE&LEARN · ŠC Kranj · ETŠ Mija Stanimirović
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija.
 
 Ta tečaj je odprt (CC BY-SA 4.0). Lahko ga kopirate, prevedete in prilagodite.
-
-[Vsi delovni listi v enem PDF](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/00_vsi_delovni_listi.pdf)
 
 **Fotografije pri igri Ugani učilo** (Wikimedia Commons)
 

@@ -15,7 +15,7 @@ Udeleženci imajo odprt tečaj `delavnica.md`, ti ta list. Vloga: ne predavaš, 
 - [ ] vsi imajo GitHub račun s **potrjenim** e-naslovom (brez potrditve Pages ne dela)
 - [ ] povezava do tečaja poslana; udeleženci iz Niša dobijo srbsko različico, ko bo
 - [ ] vse štiri pozive enkrat preizkusiš z AI, ki jo bodo uporabljali
-- [ ] natisnjeno za vsakega učitelja: akcijski načrt (list 9), skica prototipa (list 6), vprašalnik (list 12); nekaj listov 7
+- [ ] natisnjeno za vsakega učitelja: akcijski načrt (list 9) in vprašalnik (list 12); papir A4 za skice
 - [ ] listki, flomastri, pike za glasovanje, lepilni trak za steno idej
 - [ ] karton, odpadni les, lepilne pištole, škarje, olfa noži
 - [ ] laser: nastavitve za vezano ploščo 3 mm in karton, predloga v Inkscapu z oknom za QR kodo
@@ -37,7 +37,7 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 | Ura   | Blok                       | Ti                                                       |
 | ----- | -------------------------- | -------------------------------------------------------- |
 | 9.00  | Dobrodošli in projekt      | tabela treh dni, projekt v dveh minutah                  |
-| 9.10  | Spoznavanje in pari        | začneš ti; pari Kranj z Nišem, sorodni predmeti          |
+| 9.10  | Spoznavanje                | začneš ti; partnerji Kranj z Nišem, sorodni predmeti     |
 | 9.25  | Kakovostno učilo           | kviz o ciljih skupaj, nato pogovor                       |
 | 9.50  | Od problema do ideje       | štiri podstrani, ena za drugo, na projektorju            |
 | 10.25 | Odmor                      | preveri, da so vsi v GitHubu                             |
