@@ -867,7 +867,7 @@ V projektu učilo naredijo dijaki, po istih korakih.
 
 - Kaj v tej tabeli naredi učitelj in kaj dijak?
 - Koliko dijakov je v ekipi in kdo kaj dela?
-- Kako boste vedeli, ali so bili dijaki motivirani?
+- Kako boste vedeli, da učilo deluje?
 
 
 ## Predstavitve
@@ -901,11 +901,13 @@ Kdor konča, je prost.
 Obvezen del projekta.
 
 1. Predmet, letnik, število dijakov in ekip.
-2. Katero učilo bodo izdelali dijaki in kaj se pri tem naučijo.
-3. Kaj delate vsak mesec od novembra do junija.
-4. Materiali, najprej reciklirani.
-5. Kdaj ga preizkusite v razredu in s katerimi kriteriji.
-6. Kako boste dijake vprašali po motivaciji.
+2. Učni cilj.
+3. Učilo iz banke idej: digitalno, fizično ali oboje.
+4. Kdo kaj dela: dijaki in vi.
+5. Časovnica od novembra do junija.
+6. Materiali in stroji, najprej reciklirani.
+7. Preizkus v razredu: kdaj, kdo, po katerih kriterijih.
+8. Kaj potrebujete: pomoč, termin v makerspaceu, material.
 
 [Akcijski načrt (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/09_akcijski_nacrt.pdf)
 
