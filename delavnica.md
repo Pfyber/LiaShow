@@ -377,32 +377,39 @@ Koliko je tok pri 12 V in 4 Ω?
 Oznak se ni treba učiti. Napiše jih AI, vi preverite vsebino.
 
 1. Izberite stran iz učbenika ali delovni list za vaš cilj.
-2. Kopirajte poziv, prilepite svoje gradivo in pošljite AI.
+2. Kopirajte poziv. Na označena mesta vpišite predmet in cilj ter prilepite gradivo.
 3. Odgovor prilepite v [LiveEditor](https://liascript.github.io/LiveEditor/) in rešite vsa vprašanja. Vsaj eno popravite sami.
 
 ``` text
-Si učitelj in avtor gradiv v LiaScriptu. Spodnje gradivo predelaj
-v interaktivni delovni zvezek v LiaScriptu.
+Sem učitelj. Iz mojega gradiva naredi interaktivni delovni zvezek
+v LiaScriptu.
 
-Predmet in letnik: [npr. Elektrotehnika, 2. letnik]
-Učni cilj, po uporabi dijak zna: [ ]
-Gradivo: [prilepi besedilo iz učbenika ali delovnega lista]
+Predmet in letnik:
 
-Zgradba:
-1. Na vrhu komentar <!-- --> z vrsticami author, email, language: sl, comment.
-2. "# Naslov" in uvod v treh stavkih.
-3. "## Razlaga": bistvo gradiva v največ 10 kratkih stavkih in ena tabela.
-4. "## Vprašanja": 5 vprašanj. Uporabi oznake LiaScripta:
-   en odgovor [( )] in [(X)], več odgovorov [[ ]] in [[X]],
-   vpiši odgovor [[odgovor]], izbira [[ a | (b) | c ]].
-   Pod vsako vprašanje dodaj namig v vrstici [[?]] in kratko razlago
-   med dvema vrsticama zvezdic *****.
-5. "## Za učitelja": namen, kako zvezek uporabim v razredu (čas, posamezno
-   ali v paru) in česa se dijak nauči. Vsak del v dveh stavkih.
+Cilj:
 
-Uporabi samo dejstva iz gradiva. Piši preprosto, za dijake.
+Gradivo:
+
+
+Če ti kaj ni jasno, me vprašaj, preden začneš.
+
+Zvezek naj ima:
+- na vrhu komentar <!-- --> z vrsticami author, email, language: sl, comment,
+- naslov z # in uvod v treh stavkih,
+- "## Razlaga": bistvo gradiva v kratkih stavkih in ena tabela,
+- "## Vprašanja": 5 vprašanj z oznakami LiaScripta:
+  en odgovor [( )] in [(X)], več odgovorov [[ ]] in [[X]],
+  vpiši odgovor [[odgovor]], izbira [[ a | (b) | c ]];
+  pod vsakim vprašanjem namig v vrstici [[?]] in kratka razlaga
+  med dvema vrsticama zvezdic *****,
+- "## Za učitelja": kaj zvezek dela, kako ga uporabim v razredu
+  in česa se dijak nauči.
+
+Uporabi samo dejstva iz gradiva. Piši preprosto, za dijake, slovensko.
 Vrni samo markdown, brez razlage.
 ```
+
+Za zvezek v srbščini v predzadnji vrstici napišite _srbsko_.
 
 | Če …                    | Naredite                                                       |
 | ----------------------- | -------------------------------------------------------------- |
@@ -795,33 +802,29 @@ Naredite mapo `priimek-ucilo` s podmapama `slike` in `datoteke`. V `slike` dajte
 
 Stran napiše AI iz vaših podatkov. Vi preverite, ali je vse res.
 
-1. Kopirajte poziv. Prilepite `opis.md` iz svojega repozitorija in dopolnite seznam DOPOLNI.
-2. Preberite rezultat. Kar ni res, zbrišite. Dopolnite mesta `[manjka]`.
-3. Shranite kot `index.sl.md` v mapo.
+1. Kopirajte poziv. Na označeno mesto prilepite `opis.md` iz svojega repozitorija.
+2. Odgovarjajte na vprašanja AI. Pišete lahko kratko, kot bi povedali kolegu.
+3. Preberite rezultat. Kar ni res, zbrišite. Dopolnite mesta `[manjka]`.
+4. Shranite kot `index.sl.md` v mapo.
 
 ``` text
-Izpolni predlogo strani učila s spodnjimi podatki.
+Sem učitelj. Pomagaj mi napisati stran učila za spletno knjižnico učil.
 Stran opisuje fizično učilo. Digitalno učilo omeni pri Uporabi pri pouku.
-Uporabi samo te podatke, ne izmišljuj. Kjer podatka ni, napiši [manjka].
-Kratki stavki, preprost jezik, slovensko.
-Pri Izdelavi oštevilči korake in pod vsakega dodaj ![Korak N](slike/korak-N.jpg).
-Vrni samo izpolnjeno predlogo, brez razlage.
 
-OPIS UČILA (opis.md):
-[prilepi]
+Moj opis učila:
 
-DOPOLNI:
-- Avtorja in šola: [ ]
-- En stavek za kartico v knjižnici: [kaj je in česa se dijak nauči]
-- Čas izdelave: [npr. 4 šolske ure]
-- Zahtevnost: [lahko / srednje / zahtevno]
-- Materiali, označi reciklirane: [ ]
-- Orodja: [laser, 3D-tisk, karton …]
-- Koraki izdelave: [1. … 2. … 3. …]
-- Kako bodo sodelovali dijaki: [ ]
-- Kaj bomo spremenili po oceni: [ ]
-- Povezava do aplikacije: [ ]
-- Povezava do zvezka: [ ]
+
+Najprej me vprašaj, kar še manjka. Eno vprašanje naenkrat, največ 8:
+avtorji in šola, materiali (kaj je reciklirano), orodja, koraki izdelave,
+čas izdelave, zahtevnost, kako bodo sodelovali dijaki,
+kaj smo spremenili po oceni, povezava do aplikacije ali zvezka.
+
+Nato izpolni spodnjo predlogo:
+- uporabi samo moje podatke, ne izmišljuj; kjer podatka ni, napiši [manjka],
+- "opis" je en stavek za kartico v knjižnici: kaj je in česa se dijak nauči,
+- pri Izdelavi oštevilči korake in pod vsakega dodaj ![Korak N](slike/korak-N.jpg),
+- kratki stavki, preprost jezik, slovensko,
+- vrni samo izpolnjeno predlogo, brez razlage.
 
 PREDLOGA:
 ---
@@ -852,10 +855,10 @@ licenca: "CC BY-SA 4.0"
 
 **3. Prevod in oddaja** · 10 min
 
-Drugi poziv stran prevede. Shranite `index.sr.md` in `index.en.md`. Partner iz Niša prebere srbski prevod. Mapo naložite v Teams.
+Drugi poziv stran prevede. Pod »Stran:« prilepite `index.sl.md`. Shranite `index.sr.md` in `index.en.md`. Partner iz Niša prebere srbski prevod. Mapo naložite v Teams.
 
 ``` text
-Prevedi spodnjo stran učila v srbščino (latinica, ekavica) in v angleščino.
+Prevedi stran učila na koncu v srbščino (latinica, ekavica) in v angleščino.
 Vrni dve ločeni datoteki: najprej index.sr.md, nato index.en.md.
 
 Pravila:
@@ -868,7 +871,8 @@ Pravila:
             How students took part, Ideas for later
 - Ničesar ne dodajaj.
 
-[prilepi index.sl.md]
+Stran:
+
 ```
 
 
