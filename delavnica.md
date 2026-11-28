@@ -26,6 +26,8 @@ Tri dopoldneve nabiramo ideje za učila, ki jih boste do junija naredili z dijak
 ![](img/art_kocka.png)<!-- style="width:110px" -->
 ![](img/art_tangram.png)<!-- style="width:110px" -->
 
+![EU](https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg)<!-- style="height:22px; vertical-align:middle; margin-right:6px" --> Sofinancira Evropska unija · Erasmus+ KA210-VET
+
 
 ## Kako delamo
 
@@ -39,7 +41,7 @@ Tri dopoldneve nabiramo ideje za učila, ki jih boste do junija naredili z dijak
 - Jaz prinesem orodja in navdih. Najboljše ideje pridejo od vas.
 - Ob koncu vsakega dne zapišete eno vrstico v **akcijski načrt** na papirju. Tretji dan ga le dokončate.
 
-**Potrebujete:** prenosnik, GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
+**Potrebujete:** prenosnik, ![GitHub](https://cdn.simpleicons.org/github/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
 
 
 # 1. dan: digitalno učilo
@@ -82,6 +84,8 @@ Bistvo projekta: **učila naredijo dijaki skupaj z učitelji**, kjer se da iz re
 ## Spoznavanje in pari
 
 _15 min_
+
+![Vprašaj](img/art_vprasaj.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Krog, ena minuta na osebo:**
 
@@ -149,6 +153,8 @@ Učilo je pogosto manjkajoči korak med rokami in simbolom.
 ## Od problema do ideje
 
 _35 min · v paru_
+
+![Sestavljanka](img/art_zemljevid.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Rezultat:** kartica ideje s tremi vrsticami. Po odmoru iz nje nastane učilo.
 
@@ -271,6 +277,8 @@ Med odmorom se prijavite v GitHub in v AI. Po odmoru ju potrebujete.
 
 _50 min · v paru_
 
+![AI](img/art_ai.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
 **Rezultat:** delujoče digitalno učilo za vaš cilj.
 
 Izberite eno od dveh. Kdor konča prej, naredi še drugo.
@@ -287,8 +295,10 @@ Vse spodaj je napisala AI po kratkem opisu, vsako je ena sama datoteka:
 ![Phishing detektiv](img/shot_phishing.png)
 ![Pixel art v dvojiško](img/shot_pixel.png)
 ![Besedilo z vrzelmi v LiaScriptu](img/shot_liascript.png)
+![Generator frekvence](img/shot_freqgen.jpg)
+![Kako deluje splet](img/shot_httpvis.jpg)
 
-Še dva primera iz knjižnice učil: [Generator frekvence](https://pfyber.github.io/DidLib/ucila/colaric-generator-frekvence/) za fiziko in [Kako deluje splet](https://pfyber.github.io/DidLib/ucila/colaric-kako-deluje-splet/) za računalništvo.
+Zadnja dva sta v knjižnici učil: [Generator frekvence](https://pfyber.github.io/DidLib/ucila/colaric-generator-frekvence/) za fiziko in [Kako deluje splet](https://pfyber.github.io/DidLib/ucila/colaric-kako-deluje-splet/) za računalništvo.
 
 **Pravila za delo z AI**
 
@@ -334,7 +344,7 @@ kaj aplikacija dela, kako jo uporabim v razredu, kaj dijak pri tem vadi.
 
 ### B: digitalni zvezek
 
-**LiaScript** iz navadnega besedila naredi interaktivno gradivo: razlaga, slike, video in kvizi, ki se preverijo sami. Brezplačno, v brskalniku, brez prijave. Tudi ta tečaj je narejen tako.
+![Markdown](https://cdn.simpleicons.org/markdown/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> **LiaScript** iz navadnega besedila naredi interaktivno gradivo: razlaga, slike, video in kvizi, ki se preverijo sami. Brezplačno, v brskalniku, brez prijave. Tudi ta tečaj je narejen tako.
 
 > **Ali ste vedeli?** Dijaki, ki so snov vadili s kratkimi preizkusi, so si jo po enem tednu zapomnili bolje kot dijaki, ki so jo večkrat prebrali (Roediger in Karpicke, 2006). Kviz ni samo preverjanje, je tudi učenje.
 
@@ -398,9 +408,11 @@ Za radovedne: [Kaj vse zmore LiaScript](https://liascript.github.io/course/?http
 
 _20 min · skupaj, korak za korakom_
 
+![Interaktivna tabla](img/art_tablaint.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
 **Rezultat:** učilo na spletu, ki ga odpre vsak telefon.
 
-- **GitHub** je brezplačen prostor za datoteke na spletu.
+- ![GitHub](https://cdn.simpleicons.org/github/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> **GitHub** je brezplačen prostor za datoteke na spletu.
 - **Repozitorij** je mapa na spletu. Za učilo naredite enega.
 - Vse delate v brskalniku, s kopiranjem in lepljenjem.
 
@@ -411,7 +423,7 @@ _20 min · skupaj, korak za korakom_
 
    Kliknite **Commit changes**.
 3. **Opis.** **Add file → Create new file**, ime `opis.md`. Prilepite kartico ideje in Opis za učitelje (A) ali razdelek Za učitelja (B). **Commit changes**. Tretji dan iz tega nastane stran učila.
-4. **Samo za A.** **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
+4. **Samo za A.** ![GitHub Pages](https://cdn.simpleicons.org/githubpages/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
 
 | Kaj               | Naslov                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------ |
@@ -624,6 +636,8 @@ Oba stroja si ogledamo v živo: od datoteke do izdelka.
 
 _30 min · v paru_
 
+![Pantograf](img/art_pantograf.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
 **Rezultat:** skica, izbrana tehnika in datoteka za stroj.
 
 **1. Ideja** · 10 min
@@ -648,8 +662,8 @@ Na papir narišite učilo, označite dele in materiale. Pri vsakem delu se odlo�
 
 **3. Datoteka** · 10 min
 
-- **3D-tisk:** model poiščite na [Printables](https://www.printables.com) ali ga narišite v [Tinkercad](https://www.tinkercad.com). Tisk naj traja največ 20 minut. Zaženemo ga **do odmora**.
-- **Laser:** odprite predlogo v Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm, za dolgo povezavo do zvezka vsaj 35 mm. Preizkusite ga s telefonom na zaslonu, šele nato režite.
+- **3D-tisk:** model poiščite na ![Printables](https://cdn.simpleicons.org/printables/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> [Printables](https://www.printables.com) ali ga narišite v ![Tinkercad](https://cdn.simpleicons.org/tinkercad/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> [Tinkercad](https://www.tinkercad.com). Tisk naj traja največ 20 minut. Zaženemo ga **do odmora**.
+- **Laser:** odprite predlogo v ![Inkscape](https://cdn.simpleicons.org/inkscape/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm, za dolgo povezavo do zvezka vsaj 35 mm. Preizkusite ga s telefonom na zaslonu, šele nato režite.
 
 STL in SVG shranite za stran učila.
 
@@ -680,6 +694,8 @@ _50 min · v paru_
 ## Kriteriji za oceno učila
 
 _25 min · skupaj_
+
+![Galtonova deska](img/art_galton.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Rezultat:** naši kriteriji. Jutri z njimi ocenimo vsa učila.
 
@@ -857,9 +873,11 @@ _15 min · nadaljujemo ob 10.35_
 
 _25 min · vsak zase, nato skupaj_
 
+![Llullov krog](img/art_llull.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
 **Rezultat:** 3 do 5 idej za učila, ki jih lahko vaši dijaki naredijo do junija.
 
-Te tri dni ste naredili eno učilo. Do junija jih bo na vsaki šoli deset. Ideje zberimo zdaj, ko so sveže.
+Te tri dni ste naredili eno učilo. Do junija jih bo na vsaki šoli deset. Ideje zberimo zdaj, ko so sveže. Llullov krog z začetka 14. stoletja je bil prav to: stroj za kombiniranje idej.
 
 **1. Vsak zase** · 10 min
 
@@ -898,6 +916,8 @@ Izberite idejo, s katero začnete z dijaki. Ta gre v akcijski načrt.
 ## Z dijaki skozi leto
 
 _15 min · pogovor_
+
+![Logo želva](img/art_zelva.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 Te tri dni ste učilo naredili vi. V projektu ga naredijo dijaki. Vse korake že poznate.
 
@@ -973,6 +993,8 @@ Oba lista oddate meni. Hvala in veliko dobrih učil do junija!
 ## Mešalnik idej
 
 _kadar se zatakne · v paru_
+
+![Skice idej](img/art_crazy8.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 Pritisnite **Premešaj**. Dobite obliko igre in zasuk. Pogovorite se o vprašanju pod karticama. Kar vam je všeč, zapišite. Kar ne, premešajte znova.
 
@@ -1066,7 +1088,8 @@ Vsa so stara več desetletij ali stoletij in vsa jih lahko izdelate v makerspace
 ## O tečaju
 
 Erasmus+ KA210-VET MAKE&LEARN · ŠC Kranj · ETŠ Mija Stanimirović
-Sofinancira Evropska unija.
+
+![EU](https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg)<!-- style="height:22px; vertical-align:middle; margin-right:6px" --> Sofinancira Evropska unija.
 
 Ta tečaj je odprt (CC BY-SA 4.0). Lahko ga kopirate, prevedete in prilagodite.
 
