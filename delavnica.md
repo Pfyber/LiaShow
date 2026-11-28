@@ -22,9 +22,7 @@ Tri dopoldneve nabiramo ideje za učila, ki jih boste do junija naredili z dijak
 | 2   | Kdaj ga je smiselno izdelati?  | fizično učilo              | prototip s QR kodo in kriterije za oceno    |
 | 3   | Kako ga naredijo dijaki?       | ocena, ideje, načrt        | stran učila, banko idej in načrt za leto    |
 
-![](img/art_abak.png)<!-- style="width:110px" -->
-![](img/art_kocka.png)<!-- style="width:110px" -->
-![](img/art_tangram.png)<!-- style="width:110px" -->
+<img src="img/art_abak.png" alt="Abak" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px"> <img src="img/art_kocka.png" alt="Kocka" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px"> <img src="img/art_tangram.png" alt="Tangram" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija · Erasmus+ KA210-VET
 
