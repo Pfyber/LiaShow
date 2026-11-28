@@ -19,8 +19,8 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 | Dan | Vprašanje dneva                | Kaj delamo                 | Kaj odnesete                                |
 | --- | ------------------------------ | -------------------------- | ------------------------------------------- |
 | 1   | Kdaj je učilo dobro?           | digitalno učilo            | spletno aplikacijo ali digitalni zvezek     |
-| 2   | Kdaj ga je smiselno izdelati?  | fizično učilo              | prototip s QR kodo in kriterije za oceno    |
-| 3   | Kako ga naredijo dijaki?       | ocena, ideje, načrt        | stran učila, banko idej in načrt za leto    |
+| 2   | Kdaj ga je smiselno izdelati?  | fizično učilo              | prototipe in kriterije za oceno             |
+| 3   | Kako ga naredijo dijaki?       | ocena, ideje, načrt        | svoje učilo, banko idej in načrt za leto    |
 
 <img src="img/art_abak.png" alt="Abak" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px"> <img src="img/art_kocka.png" alt="Kocka" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px"> <img src="img/art_tangram.png" alt="Tangram" style="width:96px; background:#fff; border-radius:12px; padding:6px; margin-right:10px">
 
@@ -33,7 +33,8 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 >
 > _verjetno Benjamin Franklin_
 
-- Delo v parih: en par, en učni cilj za vse tri dni.
+- Vsak učitelj ima svoj učni cilj in na koncu svoje učilo. Prototipov je lahko več.
+- Partner iz druge šole pomaga in preizkuša.
 - Kodo napiše AI, vsebina je vaša.
 - **Akcijski načrt** (na papirju) nastaja sproti, vsak dan ena vrstica.
 
@@ -90,7 +91,7 @@ _15 min_
 
 Snov zapišite na listek.
 
-**Par:** nekdo iz druge šole, s sorodnim predmetom. En predmet na par.
+**Partner:** nekdo iz druge šole, s sorodnim predmetom. Vsak dela svoje učilo, partner pomaga in preizkuša.
 
 
 ## Kakovostno učilo
@@ -148,7 +149,7 @@ Učilo je pogosto manjkajoči korak med rokami in simbolom.
 
 ## Od problema do ideje
 
-_35 min · v paru_
+_35 min · vsak svojo kartico, s partnerjem_
 
 ![Sestavljanka](img/art_zemljevid.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
@@ -189,7 +190,7 @@ Tema še ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
 Kje v uri se zatakne? Kaj dijak takrat reče ali napiše?
 
-Naš problem:
+Moj problem:
 
 [[___ ___]]
 
@@ -206,7 +207,7 @@ _5 min_
 
 Cilj, ki ga ni mogoče preveriti v petih minutah, je prevelik.
 
-Naš cilj:
+Moj cilj:
 
 [[___]]
 
@@ -233,7 +234,7 @@ Idejo opišite v treh stavkih:
 2. **Kaj dijak počne** z njim?
 3. **Česa se nauči?**
 
-Naša ideja:
+Moja ideja:
 
 [[___ ___ ___]]
 
@@ -263,7 +264,7 @@ Po odmoru potrebujete prijavo v GitHub in AI.
 
 ## Izdelava digitalnega učila
 
-_50 min · v paru_
+_50 min · vsak svoje_
 
 ![AI](img/art_ai.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
@@ -469,10 +470,10 @@ _10 min_
 | 9.40  | Spoznavanje strojev            |
 | 10.00 | Načrt učila                    |
 | 10.30 | Odmor                          |
-| 10.45 | Prototip                       |
+| 10.45 | Prototipi                      |
 | 11.35 | Kriteriji za oceno učila       |
 
-**Danes odnesete:** prototip fizičnega učila s QR kodo in skupne kriterije za oceno učil.
+**Danes odnesete:** enega ali več prototipov, najboljši s QR kodo, in skupne kriterije za oceno učil.
 
 **Fotografije korakov izdelave** potrebujete za stran učila.
 
@@ -481,7 +482,7 @@ _10 min_
 
 _5 min_
 
-Vsak par v 30 sekundah pokaže digitalno učilo na telefonu: cilj in kaj dijak počne.
+Vsak v 20 sekundah pokaže digitalno učilo na telefonu: cilj in kaj dijak počne.
 
 Fizično učilo: ista ideja kot predmet ali nova z listka. QR koda lahko odpre včerajšnje digitalno učilo.
 
@@ -632,7 +633,7 @@ V živo: od datoteke do izdelka.
 
 ## Načrt učila
 
-_30 min · v paru_
+_30 min · vsak svoje_
 
 ![Pantograf](img/art_pantograf.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
@@ -656,7 +657,7 @@ Navdih: [20 klasičnih učil](#37) za laser in 3D-tisk.
 
 **2. Skica** · 10 min
 
-Na papir narišite učilo, označite dele in materiale. Pri vsakem delu se odločite: karton, laser ali 3D-tisk.
+Na papir narišite dve ali tri različice, z deli in materiali. Pri vsakem delu se odločite: karton, laser ali 3D-tisk.
 
 **3. Datoteka** · 10 min
 
@@ -673,19 +674,20 @@ STL in SVG shranite za stran učila.
 _15 min · nadaljujemo ob 10.45_
 
 
-## Prototip
+## Prototipi
 
-_50 min · v paru_
+_50 min · vsak svoje_
 
-**Rezultat:** prototip, ki ga lahko primete, s QR kodo.
+**Rezultat:** eden ali več prototipov, najboljši s QR kodo.
 
 ![Tangram](img/art_tangram.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-- Prototip pokaže, ali ideja deluje v roki.
-- Najprej karton, nato izrezani in natisnjeni deli.
-- Laser po vrsti, 3 minute na par.
+- Prototip pokaže, ali ideja deluje v roki. Več hitrih prototipov pove več kot en dodelan.
+- Iz kartona dve ali tri različice iste ideje ali druga ideja z listka.
+- Najboljši dobi izrezane in natisnjene dele ter QR kodo.
+- Laser po vrsti, 3 minute na osebo.
 
-**Preizkus na koncu:** partner iz drugega para vzame učilo v roke brez vaših navodil. Ali ve, kaj naj počne?
+**Preizkus:** partner vzame prototipe v roke brez vaših navodil. Kateri deluje? Ali ve, kaj naj počne?
 
 
 ## Kriteriji za oceno učila
@@ -738,24 +740,23 @@ Izhodišče:
 
 _10 min_
 
-Prevzemite natisnjene dele in jih dodajte prototipu. Fotografirajte končan prototip.
+Prevzemite natisnjene dele in dokončajte učilo. Fotografirajte učilo in ostale prototipe.
 
 
 ## Ocena po kriterijih
 
-_30 min · dva para skupaj_
+_30 min · v četverici, Kranj z Nišem_
 
-**Rezultat:** ocena drugega para in ena izboljšava.
+**Rezultat:** ocena vašega učila in ena izboljšava.
 
 Kdor učila ni delal, vidi, česar avtor ne vidi več.
 
-1. Par pokaže obe učili, digitalno in fizično, 3 minute. Ne razlaga, drugi par samo preizkuša.
-2. Drugi par oceni po kriterijih s 0, 1 ali 2.
-3. Drugi par pove po en stavek: **Všeč mi je … · Želim si … · Kaj če …?**
-4. Zamenjajta vlogi.
-5. Vsak par se odloči za eno izboljšavo.
+1. Eden pokaže svoje učilo, digitalno in fizično, 3 minute. Ne razlaga, ostali preizkušajo.
+2. Ostali ocenijo po kriterijih s 0, 1 ali 2 in povedo po en stavek: **Všeč mi je … · Želim si … · Kaj če …?**
+3. Naslednji.
+4. Vsak se odloči za eno izboljšavo.
 
-Ocena učila drugega para (0 ne, 1 delno, 2 da):
+Ocena učila, ki ga preizkušate (0 ne, 1 delno, 2 da):
 
 [(0)(1)(2)]
 [         ] povezava z učnim ciljem
@@ -768,9 +769,9 @@ Ocena učila drugega para (0 ne, 1 delno, 2 da):
 
 ## Stran v knjižnici
 
-_40 min · v paru_
+_40 min · vsak svojo_
 
-**Rezultat:** stran učila v slovenščini, srbščini in angleščini.
+**Rezultat:** stran vašega učila v slovenščini, srbščini in angleščini.
 
 Vsa učila iz projekta zbiramo v javni [knjižnici učil](https://pfyber.github.io/DidLib/). Vsako dobi stran z enakimi razdelki, da ga lahko ponovi kateri koli učitelj.
 
@@ -786,15 +787,16 @@ V poziv prilepite `opis.md` iz repozitorija. Kar še manjka, vpraša AI. V rezul
 
 ``` text
 Sem učitelj. Pomagaj mi napisati stran učila za spletno knjižnico učil.
-Stran opisuje fizično učilo. Digitalno učilo omeni pri Uporabi pri pouku.
+Stran opisuje moje fizično učilo. Digitalno učilo omeni pri Uporabi pri pouku,
+ostale prototipe pri Nadgradnjah.
 
 Moj opis učila:
 
 
 Najprej me vprašaj, kar še manjka. Eno vprašanje naenkrat, največ 8:
-avtorji in šola, materiali (kaj je reciklirano), orodja, koraki izdelave,
+avtor in šola, materiali (kaj je reciklirano), orodja, koraki izdelave,
 čas izdelave, zahtevnost, kako bodo sodelovali dijaki,
-kaj smo spremenili po oceni, povezava do aplikacije ali zvezka.
+kaj sem spremenil po oceni, povezava do aplikacije ali zvezka.
 
 Nato izpolni spodnjo predlogo:
 - uporabi samo moje podatke, ne izmišljuj; kjer podatka ni, napiši [manjka],
@@ -915,7 +917,7 @@ V projektu učilo naredijo dijaki, po istih korakih.
 | problem in ideje             | v ekipah iščejo, kaj jim je težko, in ideje   | november       |
 | kartica ideje                | izberejo idejo in jo opišejo                  | december       |
 | digitalno učilo z AI         | izdelajo aplikacijo ali zvezek                | januar         |
-| načrt in prototip            | skica, karton, nato laser in 3D-tisk          | feb – april    |
+| načrt in prototipi           | skice, karton, nato laser in 3D-tisk          | feb – april    |
 | ocena po kriterijih          | učilo preizkusijo sošolci                     | maj            |
 | stran v knjižnici            | fotografije, opis, stran                      | junij          |
 |                              | predstavitev in tekmovanje v Nišu             | oktober 2027   |
@@ -933,7 +935,7 @@ V projektu učilo naredijo dijaki, po istih korakih.
 
 _15 min_
 
-Vsak par 2 minuti: cilj, učilo v roki, ena ideja iz banke idej, ki jo bo naredil z dijaki.
+Vsak 1 minuta: cilj, učilo v roki in ideja iz banke idej, s katero začne z dijaki.
 
 | Kdaj      | Kaj                               |
 | --------- | --------------------------------- |

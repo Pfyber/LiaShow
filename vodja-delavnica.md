@@ -27,7 +27,7 @@ Udeleženci imajo odprt tečaj `delavnica.md`, ti ta list. Vloga: ne predavaš, 
 
 ## Rdeča nit
 
-En par, en učni cilj, tri dni. Cilj iz 1. dne gre v digitalno učilo, v fizično učilo, v oceno, v stran in v akcijski načrt. Ko se kdo izgubi, ga vprašaj: **»Kaj je vaš cilj?«**
+Vsak učitelj svoj cilj in na koncu svoje učilo, partner iz druge šole pomaga. Cilj iz 1. dne gre v digitalno učilo, v fizično učilo, v oceno, v stran in v akcijski načrt. Ko se kdo izgubi, ga vprašaj: **»Kaj je vaš cilj?«**
 
 Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o izdelavi in preizkusu, 3. dan ga dokončajo. List 9 razdeliš 1. dan in ga vsak dan opomniš.
 
@@ -60,13 +60,13 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 
 | Ura   | Blok                  | Ti                                                       |
 | ----- | --------------------- | -------------------------------------------------------- |
-| 9.00  | Včeraj in danes       | vsak par 30 s na telefonu                                |
+| 9.00  | Včeraj in danes       | vsak 20 s na telefonu                                |
 | 9.05  | Ugani učilo           | pari ugibajo, ti na koncu razložiš 2 do 3 učila          |
 | 9.15  | Trajnostna izdelava   | pet načel, kviz skupaj, pogovor                          |
 | 9.40  | Spoznavanje strojev   | v živo: od datoteke do izdelka na obeh strojih           |
 | 10.00 | Načrt učila           | do 10.30 morajo biti vsi tiski zagnani                   |
 | 10.30 | Odmor                 | preveri tiskalnike                                       |
-| 10.45 | Prototip              | vrstni red za laser na tablo, 3 min na par               |
+| 10.45 | Prototipi             | vrstni red za laser na tablo, 3 min na osebo; spodbujaj 2 do 3 kartonske različice |
 | 11.35 | Kriteriji             | zapišeš končno tabelo na tablo, fotografiraš             |
 
 **Ugani učilo:** vrstni red **B D G F H C A E**. Reci: »Nihče ne pozna vseh. Ugibajte, kaj počne.«
@@ -94,12 +94,12 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 | Ura   | Blok                  | Ti                                                       |
 | ----- | --------------------- | -------------------------------------------------------- |
 | 9.00  | Včeraj in danes       | razdeliš tiske                                           |
-| 9.10  | Ocena po kriterijih   | četverke: par iz Kranja s parom iz Niša                  |
+| 9.10  | Ocena po kriterijih   | četverke: dva iz Kranja, dva iz Niša; vsak pokaže svoje                  |
 | 9.40  | Stran v knjižnici     | najpogosteje manjkajo fotografije korakov                |
 | 10.20 | Odmor                 | pripraviš steno za listke, po predmetih                  |
 | 10.35 | Banka idej za leto    | 10 min pisanje, 10 min stena in pike, 5 min izbira       |
 | 11.00 | Z dijaki skozi leto   | pogovor ob tabeli                                        |
-| 11.15 | Predstavitve          | 2 min na par, štoparica                                  |
+| 11.15 | Predstavitve          | 1 min na učitelja, štoparica                                  |
 | 11.30 | Dokumenti             | pobereš lista 9 in 12, skupinska fotografija pred tem    |
 
 **Stran v knjižnici.** AI rada doda, česar ne ve. Zato pravilo `[manjka]`: vsako tako mesto dopolnijo ali zbrišejo. Partner iz Niša prebere srbski prevod.
