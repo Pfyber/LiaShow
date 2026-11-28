@@ -150,83 +150,116 @@ Učilo je pogosto manjkajoči korak med rokami in simbolom.
 
 _35 min · v paru_
 
-**Rezultat:** učni cilj in ideja v treh stavkih.
+**Rezultat:** kartica ideje s tremi vrsticami. Po odmoru iz nje nastane učilo.
 
-![Kocka](img/art_kocka.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+Tako je videti izpolnjena kartica:
 
-**1. Problem** · 5 min
+|             | Primer: elektrotehnika, 2. letnik                                                                     |
+| ----------- | ----------------------------------------------------------------------------------------------------- |
+| **Problem** | Dijaki formulo $U = R \cdot I$ znajo na pamet, ne znajo pa napovedati, zakaj žarnica sveti šibkeje.   |
+| **Cilj**    | Po uporabi dijak zna napovedati, kako se tok spremeni, ko povečamo upor.                              |
+| **Ideja**   | Simulator vezja z drsnikom za upor. Dijak premika drsnik in opazuje tok in žarnico. Nauči se, da večji upor pomeni manjši tok. |
 
-Preberita si listke. Izberita eno snov, ki je dijaki težko razumejo.
+Do kartice pridete v štirih korakih:
 
-**2. Cilj** · 5 min
+| Korak         | Čas    | Vprašanje                                  |
+| ------------- | ------ | ------------------------------------------ |
+| 1. Problem    | 10 min | Kje točno se dijaki zataknejo?             |
+| 2. Cilj       | 5 min  | Kaj dijak zna po uporabi?                  |
+| 3. Ideja      | 15 min | Katera vrsta učila pomaga pri tej težavi?  |
+| 4. Preverba   | 5 min  | Je digitalno res prava izbira?             |
 
-Zapišita: _Po uporabi dijak zna ______._
+Vse tri vrstice vpišete kar v tečaj. Brskalnik si jih zapomni, po odmoru jih kopirate v poziv za AI.
 
-**3. Mešalnik idej** · 15 min
 
-Pritisnite **Premešaj**. Dobite obliko igre in zasuk. Pogovorite se o vprašanju pod karticama. Kar vam je všeč, zapišite. Kar ne, premešajte znova. Dovolj so 3 do 5 idej.
+### 1. Problem
 
-<script input="button" input-always-active>
-var oblike = [
-  ["Milijonar", "4 odgovori, vsako vprašanje malo težje, ena pomoč"],
-  ["Escape room", "pravi odgovori odklepajo ključavnice do izhoda"],
-  ["Spomin", "obračaj kartice in poišči pare, ki spadajo skupaj"],
-  ["Simulator", "premikaj drsnike in opazuj, kaj se zgodi"],
-  ["Detektiv", "na sliki, v vezju ali v izračunu se skriva napaka"],
-  ["Sestavljanka", "povleci dele na pravo mesto ali v pravi vrstni red"]
-];
-var zasuki = [
-  ["Proti uri", "samo 60 sekund", "Kaj, če ima dijak samo 60 sekund?"],
-  ["Brez besed", "samo slike, simboli in zvok", "Kaj, če ni besedila, samo slike, simboli in zvok?"],
-  ["Ves razred", "vsi skupaj na tabli", "Kaj, če igra ves razred skupaj na tabli?"],
-  ["Stopnje", "vsaka stopnja malo težja", "Kaj, če je vsaka stopnja malo težja, kot v igrici?"],
-  ["Iz poklica", "naloga iz resničnega dela", "Kaj, če je naloga iz resničnega dela v poklicu?"],
-  ["Dijak je učitelj", "dijak sestavi nalogo za sošolca", "Kaj, če dijak na koncu sam sestavi nalogo za sošolca?"]
-];
-var o = oblike[Math.floor(Math.random() * oblike.length)];
-var z = zasuki[Math.floor(Math.random() * zasuki.length)];
-var card = "display:inline-block; vertical-align:top; width:270px; padding:14px 18px; margin:6px; border:1px solid #1f4fd1; border-radius:10px; background:#fff";
-var big = "display:block; font-size:24px; font-weight:600; margin-bottom:4px; color:#1a1a1a";
-var small = "display:block; font-size:16px; line-height:1.35; color:#5b6270";
-setTimeout(function () {
-  var el = document.getElementById("mesalnik");
-  if (el) {
-    el.innerHTML = '<span style="' + card + '"><span style="' + big + '">' + o[0] + '</span><span style="' + small + '">' + o[1] + '</span></span>'
-      + '<span style="display:inline-block; font-size:26px; margin:26px 4px 0; color:#5b6270; vertical-align:top">+</span>'
-      + '<span style="' + card + '"><span style="' + big + '">' + z[0] + '</span><span style="' + small + '">' + z[1] + '</span></span>'
-      + '<p style="margin:14px 6px 0; font-size:19px; line-height:1.45"><b>Kako bi vaša tema delovala kot ' + o[0].toLowerCase() + '?</b><br>' + z[2] + '</p>';
-  }
-}, 50);
-"Premešaj"
-</script>
+_10 min_
 
-<div id="mesalnik" style="margin:8px 0 24px; min-height:190px"></div>
+Preberita si listke iz uvodnega kroga in izberita enega.
 
-**4. Ideja** · 5 min
+Tema še ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
-Izberita eno idejo in jo opišita v treh stavkih: **kaj je, kaj dijak počne, česa se nauči.** Ostale ideje shranite za jutri.
+| Preveč splošno       | Dovolj natančno                                                       |
+| -------------------- | --------------------------------------------------------------------- |
+| Ohmov zakon          | formulo znajo, ne znajo pa napovedati, kaj se zgodi z žarnico         |
+| ulomki               | mislijo, da je $\frac{1}{4}$ več kot $\frac{1}{3}$, ker je 4 več kot 3 |
+| podatkovne baze      | pišejo SELECT brez WHERE in ne vedo, zakaj dobijo vse vrstice         |
+| angleški časi        | zamenjujejo present perfect in past simple                            |
 
-**5. Ali je digitalno res smiselno?** · 5 min
+**Pomoč:** kje v uri se zatakne? Kaj dijak takrat reče ali napiše?
 
-Označite, kar drži za vašo idejo:
+Naš problem:
+
+[[___ ___]]
+
+
+### 2. Cilj
+
+_5 min_
+
+Cilj pove, kaj dijak zna po uporabi. Napišite ga z glagolom, ki ga vidite.
+
+> Po uporabi dijak zna ______.
+
+| Glagoli, ki jih vidite                              | Glagoli, ki jih ne vidite     |
+| --------------------------------------------------- | ----------------------------- |
+| izračuna, napove, razvrsti, poveže, poišče napako, sestavi, pokaže | spozna, razume, ve, se zaveda |
+
+Če cilja ne morete preveriti v petih minutah, je prevelik. Izberite del.
+
+Naš cilj:
+
+[[___]]
+
+
+### 3. Ideja
+
+_15 min_
+
+Poiščite vrstico, ki najbolj opiše vaš problem. Iz nje dobite vrsto učila.
+
+| Dijaki …                                | Vrsta učila             | Dijak …                                          |
+| --------------------------------------- | ----------------------- | ------------------------------------------------ |
+| ne vidijo, kaj se dogaja v ozadju       | simulacija              | premika drsnik in opazuje posledico              |
+| zamenjujejo podobne pojme               | pari, razvrščanje       | poveže pojem z definicijo, sliko ali primerom    |
+| ne znajo vrstnega reda                  | sestavljanka, časovnica | postavi korake ali dogodke v pravi vrstni red    |
+| delajo vedno iste napake                | detektiv                | poišče napako v rešitvi, vezju ali besedilu      |
+| ne prepoznajo delov                     | klik na sliko           | označi dele na sliki, shemi ali zemljevidu       |
+| premalo vadijo                          | kviz s stopnjami        | rešuje naloge, ki so vsakič drugačne in težje    |
+| ne vidijo, zakaj to potrebujejo         | primer iz poklica       | reši nalogo iz resničnega dela                   |
+
+Idejo opišite v treh stavkih:
+
+1. **Kaj je** to učilo?
+2. **Kaj dijak počne** z njim?
+3. **Česa se nauči?**
+
+Naša ideja:
+
+[[___ ___ ___]]
+
+Imate več idej? Zapišite jih na listek. Jutri iz katere nastane fizično učilo.
+
+Se zatakne? Poskusite [Mešalnik idej](#36) v prilogah.
+
+
+### 4. Preverba
+
+_5 min_
+
+Ali je digitalno res smiselno? Označite, kar drži za vašo idejo:
 
 [[a]] Dijak dobi nekaj, česar papir ne da: takojšen odziv, gibanje, naključne naloge.
 [[b]] Deluje v eni minuti, brez prijave in brez navodil.
 [[c]] Dijak razmišlja o snovi, ne o gumbih.
 [[d]] Uporabili bi ga več kot enkrat.
 
-Manj kot tri kljukice? Idejo shranite za jutri, morda je boljša v roki. Za danes izberite drugo.
+**Tri ali štiri kljukice:** odlično, po odmoru jo naredite.
 
-**Primer: Ohmov zakon**
+**Manj kot tri:** ideja je morda boljša v roki. Shranite jo za jutri in za danes izberite drugo vrstico iz tabele.
 
-| Korak   | Zapis                                                                      |
-| ------- | -------------------------------------------------------------------------- |
-| problem | dijaki formulo znajo, ne vedo pa, zakaj žarnica sveti šibkeje              |
-| cilj    | po uporabi dijak zna izračunati tok v vezju z enim in dvema uporoma        |
-| mešalnik| Simulator + Stopnje                                                        |
-| ideja   | Simulator vezja. Dijak premika drsnik za upor in gleda tok. Vsaka stopnja doda en upor. |
-
-[List 1: Iskanje idej (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/01_iskanje_idej.pdf) · [List 2: Mešalnik idej, s kocko (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/02_mesalnik_idej.pdf)
+[List 1: Iskanje idej, za tisk (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/01_iskanje_idej.pdf)
 
 
 ## Odmor
@@ -375,7 +408,7 @@ _20 min · skupaj, korak za korakom_
    - B: ime `README.md`, prilepite zvezek.
 
    Kliknite **Commit changes**.
-3. **Opis.** **Add file → Create new file**, ime `opis.md`. Prilepite cilj, idejo v treh stavkih in Opis za učitelje (A) ali razdelek Za učitelja (B). **Commit changes**. Tretji dan iz tega nastane stran učila.
+3. **Opis.** **Add file → Create new file**, ime `opis.md`. Prilepite kartico ideje (problem, cilj, ideja) in Opis za učitelje (A) ali razdelek Za učitelja (B). **Commit changes**. Tretji dan iz tega nastane stran učila.
 4. **Samo za A.** **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
 
 | Kaj               | Naslov                                                                                           |
@@ -917,6 +950,57 @@ Chladnijeva plošča v živo:
 !?[Chladnijeva plošča, 2 min](https://www.youtube.com/watch?v=tFAcYruShow)<!-- style="max-width:560px" -->
 
 *****************************************************************
+
+
+## Mešalnik idej
+
+_kadar se zatakne · v paru_
+
+Pritisnite **Premešaj**. Dobite obliko igre in zasuk. Pogovorite se o vprašanju pod karticama. Kar vam je všeč, zapišite. Kar ne, premešajte znova.
+
+<script input="button" input-always-active>
+var oblike = [
+  ["Milijonar", "4 odgovori, vsako vprašanje malo težje, ena pomoč"],
+  ["Escape room", "pravi odgovori odklepajo ključavnice do izhoda"],
+  ["Spomin", "obračaj kartice in poišči pare, ki spadajo skupaj"],
+  ["Simulator", "premikaj drsnike in opazuj, kaj se zgodi"],
+  ["Detektiv", "na sliki, v vezju ali v izračunu se skriva napaka"],
+  ["Sestavljanka", "povleci dele na pravo mesto ali v pravi vrstni red"]
+];
+var zasuki = [
+  ["Proti uri", "samo 60 sekund", "Kaj, če ima dijak samo 60 sekund?"],
+  ["Brez besed", "samo slike, simboli in zvok", "Kaj, če ni besedila, samo slike, simboli in zvok?"],
+  ["Ves razred", "vsi skupaj na tabli", "Kaj, če igra ves razred skupaj na tabli?"],
+  ["Stopnje", "vsaka stopnja malo težja", "Kaj, če je vsaka stopnja malo težja, kot v igrici?"],
+  ["Iz poklica", "naloga iz resničnega dela", "Kaj, če je naloga iz resničnega dela v poklicu?"],
+  ["Dijak je učitelj", "dijak sestavi nalogo za sošolca", "Kaj, če dijak na koncu sam sestavi nalogo za sošolca?"]
+];
+var o = oblike[Math.floor(Math.random() * oblike.length)];
+var z = zasuki[Math.floor(Math.random() * zasuki.length)];
+var card = "display:inline-block; vertical-align:top; width:270px; padding:14px 18px; margin:6px; border:1px solid #1f4fd1; border-radius:10px; background:#fff";
+var big = "display:block; font-size:24px; font-weight:600; margin-bottom:4px; color:#1a1a1a";
+var small = "display:block; font-size:16px; line-height:1.35; color:#5b6270";
+setTimeout(function () {
+  var el = document.getElementById("mesalnik");
+  if (el) {
+    el.innerHTML = '<span style="' + card + '"><span style="' + big + '">' + o[0] + '</span><span style="' + small + '">' + o[1] + '</span></span>'
+      + '<span style="display:inline-block; font-size:26px; margin:26px 4px 0; color:#5b6270; vertical-align:top">+</span>'
+      + '<span style="' + card + '"><span style="' + big + '">' + z[0] + '</span><span style="' + small + '">' + z[1] + '</span></span>'
+      + '<p style="margin:14px 6px 0; font-size:19px; line-height:1.45"><b>Kako bi vaša tema delovala kot ' + o[0].toLowerCase() + '?</b><br>' + z[2] + '</p>';
+  }
+}, 50);
+"Premešaj"
+</script>
+
+<div id="mesalnik" style="margin:8px 0 24px; min-height:190px"></div>
+
+| Premešaj, primer Ohmov zakon      | Ideja                                                                 |
+| --------------------------------- | --------------------------------------------------------------------- |
+| Escape room + Proti uri           | tri ključavnice, za vsako izračunaj tok, vse v 60 sekundah            |
+| Simulator + Stopnje               | najprej ena žarnica, nato dve zaporedno, nato vzporedno               |
+| Detektiv + Iz poklica             | električar je izbral napačen upor in LED je pregorela; poišči napako  |
+
+Brez računalnika gre tudi s kocko: [List 2: Mešalnik idej (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/02_mesalnik_idej.pdf)
 
 
 ## Pozivi za AI
