@@ -475,7 +475,7 @@ _10 min_
 
 **Danes odnesete:** enega ali več prototipov, najboljši s QR kodo, in skupne kriterije za oceno učil.
 
-**Fotografije korakov izdelave** potrebujete za stran učila.
+**Fotografije korakov izdelave** potrebujete za knjižnico učil.
 
 
 ## Včeraj in danes
@@ -664,7 +664,7 @@ Na papir narišite dve ali tri različice, z deli in materiali. Pri vsakem delu 
 - **3D-tisk:** model poiščite na <img src="https://cdn.simpleicons.org/printables/3b82f6" alt="Printables" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> [Printables](https://www.printables.com) ali ga narišite v <img src="https://cdn.simpleicons.org/tinkercad/3b82f6" alt="Tinkercad" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> [Tinkercad](https://www.tinkercad.com). Tisk naj traja največ 20 minut. Zaženemo ga **do odmora**.
 - **Laser:** odprite predlogo v <img src="https://cdn.simpleicons.org/inkscape/3b82f6" alt="Inkscape" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm, za dolgo povezavo do zvezka vsaj 35 mm. Preizkusite ga s telefonom na zaslonu, šele nato režite.
 
-STL in SVG shranite za stran učila.
+STL in SVG shranite za knjižnico učil.
 
 **Hitra ideja:** kocka z besedami, simboli ali formulami iz vašega predmeta.
 
@@ -726,14 +726,14 @@ Izhodišče:
 | ----- | ------------------------------ |
 | 9.00  | Včeraj in danes                |
 | 9.10  | Ocena po kriterijih            |
-| 9.40  | Stran v knjižnici              |
+| 9.40  | Dokončanje in gradivo          |
 | 10.20 | Odmor                          |
 | 10.35 | Banka idej za leto             |
 | 11.00 | Z dijaki skozi leto            |
 | 11.15 | Predstavitve                   |
 | 11.30 | Dokumenti                      |
 
-**Danes odnesete:** povratno informacijo, stran učila, banko idej in akcijski načrt.
+**Danes odnesete:** dokončano učilo, banko idej in akcijski načrt.
 
 
 ## Včeraj in danes
@@ -767,92 +767,31 @@ Ocena učila, ki ga preizkušate (0 ne, 1 delno, 2 da):
 [         ] ponovna uporaba
 
 
-## Stran v knjižnici
+## Dokončanje in gradivo za knjižnico
 
-_40 min · vsak svojo_
+_40 min · vsak svoje_
 
-**Rezultat:** stran vašega učila v slovenščini, srbščini in angleščini.
+**Rezultat:** dokončano učilo in mail z gradivom za knjižnico.
 
-Vsa učila iz projekta zbiramo v javni [knjižnici učil](https://pfyber.github.io/DidLib/). Vsako dobi stran z enakimi razdelki, da ga lahko ponovi kateri koli učitelj.
+**1. Izboljšava** · 20 min
 
-![Stran učila v knjižnici](img/shot_knjiznica.png)<!-- style="max-width:600px" -->
+Izboljšava iz ocene, nato končne fotografije: naslovna in po ena za vsak korak izdelave.
 
-**1. Mapa** · 5 min
+**2. Mail** · 20 min
 
-Naredite mapo `priimek-ucilo` s podmapama `slike` in `datoteke`. V `slike` dajte fotografije in jih preimenujte: `naslovna.jpg`, `korak-1.jpg`, `korak-2.jpg` … V `datoteke` dajte STL in SVG.
+Na **luka.colaric@sckr.si**, zadeva _Učilo: priimek, naslov učila_. V svojem jeziku, v alinejah je dovolj.
 
-**2. Stran** · 25 min
+- ime, šola, predmet in letnik,
+- kartica ideje: problem, cilj, ideja (iz `opis.md`),
+- materiali in orodja, kaj je reciklirano,
+- koraki izdelave,
+- kako ga uporabite pri pouku in kako bodo sodelovali dijaki,
+- povezava do digitalnega učila,
+- priponke: fotografije, STL in SVG.
 
-V poziv prilepite `opis.md` iz repozitorija. Kar še manjka, vpraša AI. V rezultatu zbrišite, kar ni res, in dopolnite mesta `[manjka]`. Shranite kot `index.sl.md`.
+Iz tega pripravim stran v [knjižnici učil](https://pfyber.github.io/DidLib/), v slovenščini, srbščini in angleščini.
 
-``` text
-Sem učitelj. Pomagaj mi napisati stran učila za spletno knjižnico učil.
-Stran opisuje moje fizično učilo. Digitalno učilo omeni pri Uporabi pri pouku,
-ostale prototipe pri Nadgradnjah.
-
-Moj opis učila:
-
-
-Najprej me vprašaj, kar še manjka. Eno vprašanje naenkrat, največ 8:
-avtor in šola, materiali (kaj je reciklirano), orodja, koraki izdelave,
-čas izdelave, zahtevnost, kako bodo sodelovali dijaki,
-kaj sem spremenil po oceni, povezava do aplikacije ali zvezka.
-
-Nato izpolni spodnjo predlogo:
-- uporabi samo moje podatke, ne izmišljuj; kjer podatka ni, napiši [manjka],
-- "opis" je en stavek za kartico v knjižnici: kaj je in česa se dijak nauči,
-- pri Izdelavi oštevilči korake in pod vsakega dodaj ![Korak N](slike/korak-N.jpg),
-- kratki stavki, preprost jezik, slovensko,
-- vrni samo izpolnjeno predlogo, brez razlage.
-
-PREDLOGA:
----
-title: ""
-opis: ""
-avtorji: []
-sola: ""
-predmet: ""
-letnik: ""
-cas_izdelave: ""
-tezavnost: ""
-materiali: []
-reciklirano: true
-orodja: []
-naslovna: "slike/naslovna.jpg"
-aplikacija: ""
-zvezek: ""
-licenca: "CC BY-SA 4.0"
----
-
-## Namen
-## Materiali in orodja
-## Izdelava
-## Uporaba pri pouku
-## Kako so sodelovali dijaki
-## Nadgradnje
-```
-
-**3. Prevod in oddaja** · 10 min
-
-Drugi poziv stran prevede. Pod »Stran:« prilepite `index.sl.md`. Shranite `index.sr.md` in `index.en.md`. Partner iz Niša prebere srbski prevod. Mapo naložite v Teams.
-
-``` text
-Prevedi stran učila na koncu v srbščino (latinica, ekavica) in v angleščino.
-Vrni dve ločeni datoteki: najprej index.sr.md, nato index.en.md.
-
-Pravila:
-- Oznak na vrhu (title:, opis:, predmet: …) ne prevajaj, prevedi samo vrednosti.
-- Poti do slik (slike/...), povezave ter imena oseb in šol pusti enake.
-- Naslove razdelkov prevedi tako:
-  srbsko: Svrha, Materijali i alati, Izrada, Upotreba u nastavi,
-          Kako su učestvovali učenici, Nadogradnje
-  angleško: Purpose, Materials and tools, How to make it, Use in class,
-            How students took part, Ideas for later
-- Ničesar ne dodajaj.
-
-Stran:
-
-```
+![Knjižnica učil](img/shot_knjiznica.png)<!-- style="max-width:600px" -->
 
 
 ## Odmor
@@ -919,7 +858,7 @@ V projektu učilo naredijo dijaki, po istih korakih.
 | digitalno učilo z AI         | izdelajo aplikacijo ali zvezek                | januar         |
 | načrt in prototipi           | skice, karton, nato laser in 3D-tisk          | feb – april    |
 | ocena po kriterijih          | učilo preizkusijo sošolci                     | maj            |
-| stran v knjižnici            | fotografije, opis, stran                      | junij          |
+| gradivo za knjižnico         | fotografije in opis za stran v knjižnici      | junij          |
 |                              | predstavitev in tekmovanje v Nišu             | oktober 2027   |
 
 > **Ali ste vedeli?** Ljudje bolj cenijo stvari, ki so jih sestavili sami, tudi če so narejene slabše. Raziskovalci so to poimenovali učinek IKEA (Norton, Mochon in Ariely, 2012). Tudi to, kar si izmislimo sami, si zapomnimo bolje kot to, kar preberemo (Slamecka in Graf, 1978).
@@ -1018,8 +957,6 @@ Vsa so stara več desetletij ali stoletij in vsa jih lahko izdelate v makerspace
 | ---------------- | ---------- | ------------------------------------ | ----------------------------------- |
 | Aplikacija       | 1. dan     | kartica ideje                        | `index.html` in Opis za učitelje    |
 | Digitalni zvezek | 1. dan     | stran iz učbenika ali delovni list   | `README.md` z razdelkom Za učitelja |
-| Stran učila      | 3. dan     | `opis.md` in podatki o izdelavi      | `index.sl.md` za knjižnico          |
-| Prevod strani    | 3. dan     | `index.sl.md`                        | `index.sr.md` in `index.en.md`      |
 
 **Pravila za delo z AI:** konkreten opis, ena sprememba naenkrat, dejstva preverite sami, kar ni res, zbrišite.
 

@@ -21,7 +21,7 @@ Udeleženci imajo odprt tečaj `delavnica.md`, ti ta list. Vloga: ne predavaš, 
 - [ ] laser: nastavitve za vezano ploščo 3 mm in karton, predloga v Inkscapu z oknom za QR kodo
 - [ ] 3D-tiskalniki pripravljeni, PLA naložen, preizkusni tisk narejen
 - [ ] Tinkercad: razred s kodo, če ga želiš
-- [ ] skupna mapa v Teamsu za povezave in mape `priimek-ucilo`
+- [ ] skupna mapa v Teamsu za povezave do digitalnih učil
 - [ ] projektor, podaljški, Wi-Fi geslo na tabli
 
 
@@ -95,14 +95,14 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 | ----- | --------------------- | -------------------------------------------------------- |
 | 9.00  | Včeraj in danes       | razdeliš tiske                                           |
 | 9.10  | Ocena po kriterijih   | četverke: dva iz Kranja, dva iz Niša; vsak pokaže svoje                  |
-| 9.40  | Stran v knjižnici     | najpogosteje manjkajo fotografije korakov                |
+| 9.40  | Dokončanje, gradivo   | izboljšava iz ocene, fotografije, mail z gradivom        |
 | 10.20 | Odmor                 | pripraviš steno za listke, po predmetih                  |
 | 10.35 | Banka idej za leto    | 10 min pisanje, 10 min stena in pike, 5 min izbira       |
 | 11.00 | Z dijaki skozi leto   | pogovor ob tabeli                                        |
 | 11.15 | Predstavitve          | 1 min na učitelja, štoparica                                  |
 | 11.30 | Dokumenti             | pobereš lista 9 in 12, skupinska fotografija pred tem    |
 
-**Stran v knjižnici.** AI rada doda, česar ne ve. Zato pravilo `[manjka]`: vsako tako mesto dopolnijo ali zbrišejo. Partner iz Niša prebere srbski prevod.
+**Gradivo za knjižnico.** Najpogosteje manjkajo fotografije korakov. Preveri, da je vsak mail poslal, preden gre na dokumente.
 
 **Banka idej.** Fotografiraj steno. To je seznam idej za vse leto, pošlji ga v Teams.
 
@@ -111,6 +111,6 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 
 # Po delavnici
 
-1. Mape `priimek-ucilo` iz Teamsa kopiraj v `MAKE_LEARN_knjiznica/content/ucila/`, preveri prevode in potisni v DidLib.
+1. Iz mailov pripravi strani v `MAKE_LEARN_knjiznica/content/ucila/` (sl, sr, en; srbsko preveri partner iz Niša) in potisni v DidLib.
 2. Fotografije stene idej in tabele kriterijev shrani v projektno mapo.
 3. Akcijske načrte skeniraj za poročilo.
