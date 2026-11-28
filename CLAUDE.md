@@ -20,6 +20,10 @@ README.md          LiaScript course for participants, Slovenian (slides, quizzes
 README.sr.md       the same course in Serbian; keep in sync with README.md
 liascript-zmore.md separate LiaScript showcase course (all quiz/survey types, code, Python, 3D, embedded PhET/Falstad/ChemCollective/MolView/Ventusky), linked from the README LiaScript slide
 vodja.md           facilitator script (times, what to say, answers). Not for participants.
+delavnica.md       NEW workshop flow for adults (v2.x, Slovenian): 3 × 9.00–12.00, one learning goal per pair,
+                   coordinator's content (digital aid, sustainable making, criteria), idea bank for the year,
+                   documents (action plan, questionnaire) at the end of day 3. Supersedes README.md for the next run.
+vodja-delavnica.md facilitator script for delavnica.md (prep checklist, timings, answers).
 img/               line-art illustrations (art_*.png), photos for the guessing game (foto_*.jpg, credits in README "O tečaju"), QR codes (qr_*.png), app screenshots (shot_*.png)
 delovni-listi/     printable A4 worksheets as PDF, 01–12 plus 00_vsi_delovni_listi.pdf
 predloga/index.md  copy of the library template (index.sl.md) for reference

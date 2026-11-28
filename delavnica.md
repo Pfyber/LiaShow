@@ -108,7 +108,7 @@ Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
 | ![](img/foto_chladni.jpg)<!-- style="height:55px" -->   | več čutil             | Chladnijeva plošča: zvok vidiš v pesku         |
 | ![](img/art_abak.png)<!-- style="height:55px" -->       | za vse dijake         | abak: deluje brez branja in brez jezika        |
 
-V projektu ocenjujemo tri stvari: **jasen pedagoški namen, deluje, uporabno pri pouku.**
+V projektu ocenjujemo tri stvari: **jasen pedagoški namen, deluje, uporabno pri pouku.** Drugi dan iz njih naredimo svoje kriterije.
 
 **2. Najprej cilj, potem učilo**
 
@@ -314,7 +314,7 @@ Naredi spletno učilo po tem opisu.
 6. Kaj dijak počne, korak za korakom: [ ]
 7. Vsebina, moj seznam vprašanj ali pojmov: [ ]
 8. Kaj vidi dijak, ko je pravilno in ko napačno: [ ]
-9. Videz in jezik: [barve, veliki gumbi, slovensko ali srpsko]
+9. Videz in jezik: [barve, veliki gumbi, velika pisava, slovensko ali srpsko]
 
 Tehnična pravila:
 - Ena sama datoteka index.html (HTML, CSS in JS v njej).
@@ -649,7 +649,7 @@ Na papir narišite učilo, označite dele in materiale. Pri vsakem delu se odlo�
 **3. Datoteka** · 10 min
 
 - **3D-tisk:** model poiščite na [Printables](https://www.printables.com) ali ga narišite v [Tinkercad](https://www.tinkercad.com). Tisk naj traja največ 20 minut. Zaženemo ga **do odmora**.
-- **Laser:** odprite predlogo v Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm. Preizkusite ga s telefonom na zaslonu.
+- **Laser:** odprite predlogo v Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm, za dolgo povezavo do zvezka vsaj 35 mm. Preizkusite ga s telefonom na zaslonu, šele nato režite.
 
 STL in SVG shranite za stran učila.
 
@@ -694,7 +694,7 @@ Spodaj je predlog. Skupaj ga dopolnimo.
 | trajnost                  | Iz česa je, koliko materiala porabi, koliko odpadkov nastane?   |
 | ponovna uporaba           | Ali ga lahko uporabi naslednji razred ali drug učitelj?         |
 
-1. **V paru,** 5 min: kateri kriterij je za vaš predmet najpomembnejši? Kaj manjka?
+1. **V paru,** 5 min: kateri kriterij je za vaš predmet najpomembnejši? Kaj manjka? Projekt posebej poudarja vključevanje: ali učilo lahko uporabi tudi dijak, ki slabše bere, slabše vidi ali ne govori jezika?
 2. **Skupaj,** 10 min: vsak par predlaga eno spremembo. Zapišemo končno tabelo.
 3. **Lestvica:** 0 ne, 1 delno, 2 da.
 
@@ -933,7 +933,12 @@ Vsak par 2 minuti: cilj, učilo v roki, ena ideja iz banke idej, ki jo bo naredi
 | jun 2027  | 10 učil na šolo                   |
 | okt 2027  | predstavitev in tekmovanje v Nišu |
 
-Repozitorij in pozivi ostanejo vaši. Z njimi naredite učilo za katero koli temo.
+**Kaj ostane po delavnici:**
+
+- ta tečaj, na isti povezavi, s pozivi za AI v prilogah,
+- vaš repozitorij z učilom,
+- [knjižnica učil](https://pfyber.github.io/DidLib/), ki bo do junija rasla,
+- banka idej in kolegi z obeh šol.
 
 
 ## Dokumenti
