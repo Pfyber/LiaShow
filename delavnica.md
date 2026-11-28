@@ -26,7 +26,7 @@ Tri dopoldneve nabiramo ideje za učila, ki jih boste do junija naredili z dijak
 ![](img/art_kocka.png)<!-- style="width:110px" -->
 ![](img/art_tangram.png)<!-- style="width:110px" -->
 
-![EU](https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg)<!-- style="height:22px; vertical-align:middle; margin-right:6px" --> Sofinancira Evropska unija · Erasmus+ KA210-VET
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija · Erasmus+ KA210-VET
 
 
 ## Kako delamo
@@ -41,7 +41,7 @@ Tri dopoldneve nabiramo ideje za učila, ki jih boste do junija naredili z dijak
 - Jaz prinesem orodja in navdih. Najboljše ideje pridejo od vas.
 - Ob koncu vsakega dne zapišete eno vrstico v **akcijski načrt** na papirju. Tretji dan ga le dokončate.
 
-**Potrebujete:** prenosnik, ![GitHub](https://cdn.simpleicons.org/github/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
+**Potrebujete:** prenosnik, <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
 
 
 # 1. dan: digitalno učilo
@@ -344,7 +344,7 @@ kaj aplikacija dela, kako jo uporabim v razredu, kaj dijak pri tem vadi.
 
 ### B: digitalni zvezek
 
-![Markdown](https://cdn.simpleicons.org/markdown/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> **LiaScript** iz navadnega besedila naredi interaktivno gradivo: razlaga, slike, video in kvizi, ki se preverijo sami. Brezplačno, v brskalniku, brez prijave. Tudi ta tečaj je narejen tako.
+<img src="https://cdn.simpleicons.org/markdown/3b82f6" alt="Markdown" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **LiaScript** iz navadnega besedila naredi interaktivno gradivo: razlaga, slike, video in kvizi, ki se preverijo sami. Brezplačno, v brskalniku, brez prijave. Tudi ta tečaj je narejen tako.
 
 > **Ali ste vedeli?** Dijaki, ki so snov vadili s kratkimi preizkusi, so si jo po enem tednu zapomnili bolje kot dijaki, ki so jo večkrat prebrali (Roediger in Karpicke, 2006). Kviz ni samo preverjanje, je tudi učenje.
 
@@ -412,7 +412,7 @@ _20 min · skupaj, korak za korakom_
 
 **Rezultat:** učilo na spletu, ki ga odpre vsak telefon.
 
-- ![GitHub](https://cdn.simpleicons.org/github/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> **GitHub** je brezplačen prostor za datoteke na spletu.
+- <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **GitHub** je brezplačen prostor za datoteke na spletu.
 - **Repozitorij** je mapa na spletu. Za učilo naredite enega.
 - Vse delate v brskalniku, s kopiranjem in lepljenjem.
 
@@ -423,7 +423,7 @@ _20 min · skupaj, korak za korakom_
 
    Kliknite **Commit changes**.
 3. **Opis.** **Add file → Create new file**, ime `opis.md`. Prilepite kartico ideje in Opis za učitelje (A) ali razdelek Za učitelja (B). **Commit changes**. Tretji dan iz tega nastane stran učila.
-4. **Samo za A.** ![GitHub Pages](https://cdn.simpleicons.org/githubpages/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
+4. **Samo za A.** <img src="https://cdn.simpleicons.org/githubpages/3b82f6" alt="GitHub Pages" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
 
 | Kaj               | Naslov                                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------------------ |
@@ -662,8 +662,8 @@ Na papir narišite učilo, označite dele in materiale. Pri vsakem delu se odlo�
 
 **3. Datoteka** · 10 min
 
-- **3D-tisk:** model poiščite na ![Printables](https://cdn.simpleicons.org/printables/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> [Printables](https://www.printables.com) ali ga narišite v ![Tinkercad](https://cdn.simpleicons.org/tinkercad/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> [Tinkercad](https://www.tinkercad.com). Tisk naj traja največ 20 minut. Zaženemo ga **do odmora**.
-- **Laser:** odprite predlogo v ![Inkscape](https://cdn.simpleicons.org/inkscape/3b82f6)<!-- style="height:1.1em; vertical-align:-0.2em; margin-right:3px" --> Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm, za dolgo povezavo do zvezka vsaj 35 mm. Preizkusite ga s telefonom na zaslonu, šele nato režite.
+- **3D-tisk:** model poiščite na <img src="https://cdn.simpleicons.org/printables/3b82f6" alt="Printables" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> [Printables](https://www.printables.com) ali ga narišite v <img src="https://cdn.simpleicons.org/tinkercad/3b82f6" alt="Tinkercad" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> [Tinkercad](https://www.tinkercad.com). Tisk naj traja največ 20 minut. Zaženemo ga **do odmora**.
+- **Laser:** odprite predlogo v <img src="https://cdn.simpleicons.org/inkscape/3b82f6" alt="Inkscape" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm, za dolgo povezavo do zvezka vsaj 35 mm. Preizkusite ga s telefonom na zaslonu, šele nato režite.
 
 STL in SVG shranite za stran učila.
 
@@ -1089,7 +1089,7 @@ Vsa so stara več desetletij ali stoletij in vsa jih lahko izdelate v makerspace
 
 Erasmus+ KA210-VET MAKE&LEARN · ŠC Kranj · ETŠ Mija Stanimirović
 
-![EU](https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg)<!-- style="height:22px; vertical-align:middle; margin-right:6px" --> Sofinancira Evropska unija.
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija.
 
 Ta tečaj je odprt (CC BY-SA 4.0). Lahko ga kopirate, prevedete in prilagodite.
 
