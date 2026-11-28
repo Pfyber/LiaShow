@@ -5,7 +5,7 @@ version:  1.2.0
 language: hr
 comment:  MAKE&LEARN. Obuka nastavnika, 28–30. 10. 2026, ŠC Kranj, MladLab.
           Ovaj kurs je ujedno primer: sve što vidite je jedan markdown u LiaScriptu.
-logo:     img/art_tangram.png
+logo:     ../img/art_tangram.png
 tags:     MAKE&LEARN, Erasmus+, nastavna sredstva, LiaScript
 translation: Slovenščina  README.md
 -->
@@ -17,10 +17,10 @@ translation: Slovenščina  README.md
 
 Za tri dana u paru razvijate jedno nastavno sredstvo za svoj predmet. Programiranje nije potrebno.
 
-[Slovenščina](https://liascript.github.io/course/?https://raw.githubusercontent.com/Pfyber/LiaShow/main/README.md) · **Srpski**
+[Slovenščina](https://liascript.github.io/course/?https://raw.githubusercontent.com/Pfyber/LiaShow/main/arhiv/README.md) · **Srpski**
 
-![](img/art_abak.png)<!-- style="width:120px" -->
-![](img/art_kocka.png)<!-- style="width:120px" -->
+![](../img/art_abak.png)<!-- style="width:120px" -->
+![](../img/art_kocka.png)<!-- style="width:120px" -->
 
 
 ## Tri dana, jedna ideja
@@ -61,14 +61,14 @@ _15 min · u paru_
 
 Osam stvarnih sredstava iz istorije. Za svako izaberi ime, zatim ih poređaj od najstarijeg do najnovijeg.
 
-![A](img/foto_jevons.jpg)
-![B](img/foto_quipu.jpg)
-![C](img/foto_planimeter.jpg)
-![D](img/foto_llull.jpg)
-![E](img/foto_genaille.jpg)
-![F](img/foto_chladni.jpg)
-![G](img/foto_pantograf.jpg)
-![H](img/foto_taumatrop.jpg)
+![A](../img/foto_jevons.jpg)
+![B](../img/foto_quipu.jpg)
+![C](../img/foto_planimeter.jpg)
+![D](../img/foto_llull.jpg)
+![E](../img/foto_genaille.jpg)
+![F](../img/foto_chladni.jpg)
+![G](../img/foto_pantograf.jpg)
+![H](../img/foto_taumatrop.jpg)
 
 **A** [[ Hladnijeva ploča | Ženaj–Lukasovi štapići | (Dževonsov logički klavir) | Lulov krug | Pantograf | Planimetar | Kipu | Taumatrop ]]
 
@@ -140,15 +140,15 @@ Učenici i nastavnici zajedno prave nastavna sredstva za redovnu nastavu, što v
 
 ## Istorija nastavnih sredstava
 
-![Abakus](img/art_abak.png)
-![Globus](img/art_globus.png)
-![Mapa slagalica](img/art_zemljevid.png)
-![Frebelovi darovi](img/art_froebel.png)
-![Montesori](img/art_montessori.png)
-![Kizenerovi štapići](img/art_cuisenaire.png)
-![Logo kornjača](img/art_zelva.png)
-![Mikrokontroler](img/art_plosca.png)
-![AI](img/art_ai.png)
+![Abakus](../img/art_abak.png)
+![Globus](../img/art_globus.png)
+![Mapa slagalica](../img/art_zemljevid.png)
+![Frebelovi darovi](../img/art_froebel.png)
+![Montesori](../img/art_montessori.png)
+![Kizenerovi štapići](../img/art_cuisenaire.png)
+![Logo kornjača](../img/art_zelva.png)
+![Mikrokontroler](../img/art_plosca.png)
+![AI](../img/art_ai.png)
 
 | Godina       | Sredstvo                 | Ideja                                          |
 | ------------ | ------------------------ | ---------------------------------------------- |
@@ -191,7 +191,7 @@ Primer: Kako bismo mogli Omov zakon da učinimo opipljivim?
 
 Na kraju izabranu ideju zapišite u tri rečenice: **šta je, šta učenik radi sa njom, šta nauči.** Trebaće vam odmah posle pauze.
 
-[List 1: Traženje ideja (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/01_iskanje_idej.pdf) · [List 2: Mešalnik ideja (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/02_mesalnik_idej.pdf)
+[List 1: Traženje ideja (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/01_iskanje_idej.pdf) · [List 2: Mešalnik ideja (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/02_mesalnik_idej.pdf)
 
 
 ## Pauza
@@ -267,10 +267,10 @@ _35 min_
 
 Svako od ovih sredstava je jedna datoteka koju je napisala AI po kratkom opisu.
 
-![RGB izazov](img/shot_rgb.png)
-![Phishing detektiv](img/shot_phishing.png)
-![ESP32 pinout](img/shot_esp32.png)
-![Galerija vrsta alata](img/shot_galerija.png)
+![RGB izazov](../img/shot_rgb.png)
+![Phishing detektiv](../img/shot_phishing.png)
+![ESP32 pinout](../img/shot_esp32.png)
+![Galerija vrsta alata](../img/shot_galerija.png)
 
 **Vrste:** kviz, razvrstavanje, parovi, kartice, memorija, vremenska linija, klik na sliku, simulacija, slaganje rečenica.
 
@@ -305,7 +305,7 @@ Kada je kod gotov, posebno napiši "Opis za nastavnike" u tri rečenice:
 šta aplikacija radi, kako je koristim u razredu, šta učenik pri tome vežba.
 ```
 
-[List 3 za štampu (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/03_opis_za_ai.pdf)
+[List 3 za štampu (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/03_opis_za_ai.pdf)
 
 ### Rad sa AI
 
@@ -342,7 +342,7 @@ Sve radite u pregledaču, kopiranjem i lepljenjem.
 | Pages nije dostupan     | repozitorijum mora biti Public                              |
 | sveska pokazuje grešku  | zalepi je u LiveEditor i pogledaj gde se prikaz zaustavlja   |
 
-[List 4: GitHub Pages za štampu (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/04_github_pages.pdf)
+[List 4: GitHub Pages za štampu (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/04_github_pages.pdf)
 
 
 ## Danas
@@ -419,7 +419,7 @@ Izvucite karticu sa klasičnim sredstvom i preradite ga sa sedam pitanja. Zatim 
 
 **Primer, abakus:** kuglice zameni rečima (S), abakus za binarni sistem (C), za ceo razred na zidu (M).
 
-[List 5: SCAMPER (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/05_scamper.pdf)
+[List 5: SCAMPER (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/05_scamper.pdf)
 
 
 ## Bezbednost
@@ -473,7 +473,7 @@ Prvo karton i otpadni materijal, zatim odštampani i isečeni delovi. Ne mora bi
 
 Na list 6 nacrtajte skicu i zapišite materijale. Trebaće vam sutra.
 
-[List 6: Prototip (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/06_prototip.pdf)
+[List 6: Prototip (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/06_prototip.pdf)
 
 
 ## Pokaži i ispričaj
@@ -513,7 +513,7 @@ _20 min · na papiru_
 3. Zamenite uloge.
 4. Odlučite šta ćete promeniti.
 
-[List 7: Kritički prijatelj (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/07_kriticni_prijatelj.pdf)
+[List 7: Kritički prijatelj (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/07_kriticni_prijatelj.pdf)
 
 
 ## Veb biblioteka nastavnih sredstava
@@ -522,7 +522,7 @@ _15 min_
 
 Svako sredstvo dobija svoju stranicu, na slovenačkom, srpskom i engleskom. Sve stranice imaju iste odeljke, pa ih je lako uporediti i ponoviti.
 
-![Primer spiska sredstava](img/shot_index.png)
+![Primer spiska sredstava](../img/shot_index.png)
 
 | Odeljak                       | Sadržaj                                         |
 | ----------------------------- | ----------------------------------------------- |
@@ -599,7 +599,7 @@ licenca: "CC BY-SA 4.0"
 Nastalo u projektu Erasmus+ MAKE&LEARN, koji sufinansira Evropska unija.
 ```
 
-Radije prvo na papir? [List 8: Stranica sredstva (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/08_stran_ucila.pdf)
+Radije prvo na papir? [List 8: Stranica sredstva (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/08_stran_ucila.pdf)
 
 
 ## Pauza
@@ -650,7 +650,7 @@ prezime-sredstvo/
 - [ ] na dnu stranice red o Erasmus+ MAKE&LEARN
 - [ ] akcioni plan predat
 
-[List 10: Predaja (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/10_markdown_oddaja.pdf)
+[List 10: Predaja (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/10_markdown_oddaja.pdf)
 
 
 ## Prezentacije
@@ -714,27 +714,27 @@ Repozitorijum ostaje vaš. Istim upitima pravite svesku i aplikaciju za bilo koj
 | 19 | Vezalijusova anatomija         | 1543.      | slojevi tela                 | laser, papir       |
 | 20 | Segenova tabla                 | 1840-ih    | oblici, inkluzija            | laser              |
 
-[List 11 za štampu (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/11_20_klasicnih_ucil.pdf)
+[List 11 za štampu (PDF)](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/11_20_klasicnih_ucil.pdf)
 
 
 ## Radni listovi
 
 | List | Kada    | PDF                                                                                                      |
 | ---- | ------- | -------------------------------------------------------------------------------------------------------- |
-| 1    | 1. dan  | [Traženje ideja](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/01_iskanje_idej.pdf)          |
-| 2    | 1. dan  | [Mešalnik ideja](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/02_mesalnik_idej.pdf)                     |
-| 3    | 1. dan  | [Opis za AI](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/03_opis_za_ai.pdf)                |
-| 4    | 1. dan  | [GitHub Pages](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/04_github_pages.pdf)            |
-| 5    | 2. dan  | [SCAMPER](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/05_scamper.pdf)                      |
-| 6    | 2. dan  | [Prototip](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/06_prototip.pdf)                    |
-| 7    | 3. dan  | [Kritički prijatelj](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/07_kriticni_prijatelj.pdf) |
-| 8    | 3. dan  | [Stranica sredstva](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/08_stran_ucila.pdf)        |
+| 1    | 1. dan  | [Traženje ideja](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/01_iskanje_idej.pdf)          |
+| 2    | 1. dan  | [Mešalnik ideja](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/02_mesalnik_idej.pdf)                     |
+| 3    | 1. dan  | [Opis za AI](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/03_opis_za_ai.pdf)                |
+| 4    | 1. dan  | [GitHub Pages](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/04_github_pages.pdf)            |
+| 5    | 2. dan  | [SCAMPER](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/05_scamper.pdf)                      |
+| 6    | 2. dan  | [Prototip](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/06_prototip.pdf)                    |
+| 7    | 3. dan  | [Kritički prijatelj](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/07_kriticni_prijatelj.pdf) |
+| 8    | 3. dan  | [Stranica sredstva](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/08_stran_ucila.pdf)        |
 | 9    | 3. dan  | [Akcioni plan](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/09_akcijski_nacrt.pdf)          |
-| 10   | 3. dan  | [Markdown i predaja](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/10_markdown_oddaja.pdf)   |
-| 11   | prilog  | [20 klasičnih sredstava](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/11_20_klasicnih_ucil.pdf) |
+| 10   | 3. dan  | [Markdown i predaja](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/10_markdown_oddaja.pdf)   |
+| 11   | prilog  | [20 klasičnih sredstava](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/11_20_klasicnih_ucil.pdf) |
 | 12   | 3. dan  | [Upitnik](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/12_vprasalnik.pdf)                   |
 
-[Svi listovi u jednom PDF-u](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/00_vsi_delovni_listi.pdf)
+[Svi listovi u jednom PDF-u](https://github.com/Pfyber/LiaShow/blob/main/arhiv/delovni-listi/00_vsi_delovni_listi.pdf)
 
 
 ## O kursu

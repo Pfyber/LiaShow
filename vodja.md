@@ -1,160 +1,116 @@
 <!--
 author:   Luka Colarič
 email:    luka.colaric@sckr.si
-version:  1.4.0
-comment:  Scenarij za vodjo delavnice MAKE&LEARN. Ni za udeležence: vsebuje rešitve.
+version:  2.1.0
+comment:  Scenarij za vodjo delavnice MAKE&LEARN, različica za README.md (nova delavnica). Ni za udeležence: vsebuje rešitve.
 -->
 
 # Scenarij za vodjo
 
-Udeleženci imajo odprt tečaj (`README.md`), ti ta dokument. Pri vsakem bloku: kaj pokažeš, kaj rečeš, na kaj paziš. Pred vsakim blokom zaženi odštevalnik.
+Udeleženci imajo odprt tečaj `README.md`, ti ta list. Vloga: ne predavaš, prinašaš navdih in orodja. Govoriš na začetku bloka največ 5 minut, nato hodiš med pari.
 
 
 ## Pred delavnico
 
-- [ ] udeleženci imajo GitHub račun s potrjenim e-naslovom
-- [ ] povezava do tečaja deluje, v obeh jezikih (slovenščina, srpščina); udeleženci iz Niša dobijo povezavo do `README.sr.md`
-- [ ] vse tri pozive iz tečaja enkrat preizkusi z AI, ki jo bodo uporabljali
-- [ ] natisnjeni listi: 1, 2, 5, 6, 7, 9, 12 za vse; 3, 4, 8 nekaj rezervnih
-- [ ] nekaj igralnih kock za list 2 (neobvezno)
-- [ ] nekaj družabnih iger in učil kot izhodišče za SCAMPER (Spomin, Človek ne jezi se, Jenga …), listki, flomastri, pike za glasovanje
-- [ ] prenosniki: Inkscape, rezalnik, Tinkercad
-- [ ] Tinkercad Classes s kodo razreda
-- [ ] nastavitve laserja za 3 mm in karton, predloga za laser z oknom za QR kodo
-- [ ] skupna mapa v Teamsu za povezave in oddajo
-- [ ] karton, odpadni les, lepilne pištole
+- [ ] vsi imajo GitHub račun s **potrjenim** e-naslovom (brez potrditve Pages ne dela)
+- [ ] povezava do tečaja poslana; udeleženci iz Niša dobijo srbsko različico, ko bo
+- [ ] vse štiri pozive enkrat preizkusiš z AI, ki jo bodo uporabljali
+- [ ] natisnjeno za vsakega učitelja: akcijski načrt (list 9) in vprašalnik (list 12); papir A4 za skice
+- [ ] listki, flomastri, pike za glasovanje, lepilni trak za steno idej
+- [ ] karton, odpadni les, lepilne pištole, škarje, olfa noži
+- [ ] laser: nastavitve za vezano ploščo 3 mm in karton, predloga v Inkscapu z oknom za QR kodo
+- [ ] 3D-tiskalniki pripravljeni, PLA naložen, preizkusni tisk narejen
+- [ ] Tinkercad: razred s kodo, če ga želiš
+- [ ] skupna mapa v Teamsu za povezave do digitalnih učil
+- [ ] projektor, podaljški, Wi-Fi geslo na tabli
 
-**Papir ali zaslon.** Na papirju je vse, kar je risanje, glasovanje ali delo v skupini (listi 1, 2, 5, 6, 7) in kar pobereš (9, 12). Na zaslonu je samo to, kar gre v AI: zvezek (poziv), opis učila (list 3), stran učila (list 8).
 
-**Kaj odnesejo.** Tri samostojne stvari, ne trije deli enega učila: spletno aplikacijo (novo digitalno učilo), interaktivni zvezek (izboljšan učbenik ali delovni list, ki ga že imajo) in fizično učilo iz makerspacea. Teme so lahko iste ali različne. QR koda lahko poveže fizično z digitalnim.
+## Rdeča nit
 
-**Rdeča nit.** Iskanje idej da idejo za aplikacijo in listek z ostalimi idejami za jutri. Opis učila gre v poziv za aplikacijo in v `opis.md`. Tretji dan `opis.md`, razdelek Za učitelja in podatki o fizičnem učilu gredo v poziv za stran.
+Vsak učitelj svoj cilj in na koncu svoje učilo, partner iz druge šole pomaga. Cilj iz 1. dne gre v digitalno učilo, v fizično učilo, v oceno, v stran in v akcijski načrt. Ko se kdo izgubi, ga vprašaj: **»Kaj je vaš cilj?«**
+
+Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o izdelavi in preizkusu, 3. dan ga dokončajo. List 9 razdeliš 1. dan in ga vsak dan opomniš.
 
 
 # 1. dan
 
-| Ura   | Blok                      | Ti                                         |
-| ----- | ------------------------- | ------------------------------------------ |
-| 9.00  | Dobrodošli                | diagram treh dni, vprašanja dneva          |
-| 9.10  | Spoznavanje in pari       | začneš ti, 1 minuta; nato pari             |
-| 9.25  | Ugani učilo               | tečaj na projektorju, pari ugibajo         |
-| 9.40  | Projekt, zgodovina        | edini daljši govor, 20 min                 |
-| 10.00 | Iskanje idej              | 4 koraki, brez naglice                     |
-| 10.40 | Odmor                     |                                            |
-| 10.55 | Aplikacija z AI           | odigraš RGB izziv, nato vaja               |
-| 11.30 | GitHub Pages              | skupaj na projektorju                      |
-| 11.55 | Delovni zvezek            | pokažeš LiveEditor, nato vaja              |
-| 12.20 | Zaključek                 | povezave v Teams                           |
+| Ura   | Blok                       | Ti                                                       |
+| ----- | -------------------------- | -------------------------------------------------------- |
+| 9.00  | Dobrodošli in projekt      | tabela treh dni, projekt v dveh minutah                  |
+| 9.10  | Spoznavanje                | začneš ti; partnerji Kranj z Nišem, sorodni predmeti     |
+| 9.25  | Kakovostno učilo           | kviz o ciljih skupaj, nato pogovor                       |
+| 9.50  | Od problema do ideje       | štiri podstrani, ena za drugo, na projektorju            |
+| 10.25 | Odmor                      | preveri, da so vsi v GitHubu                             |
+| 10.40 | Izdelava digitalnega učila | hodiš med pari                                           |
+| 11.30 | Objava                     | skupaj na projektorju, korak za korakom                  |
+| 11.50 | Zaključek                  | vrstica v načrt, povezave v Teams                        |
 
+**Kviz o ciljih:** pravilni so izračuna, pretvori, razvrsti. Spozna in razume nista preverljiva.
 
-## 9.00 Dobrodošli
+**Od problema do ideje.** Najpogostejša napaka je problem, ki je samo tema (»ulomki«). Vprašaj: »Kaj točno naredijo narobe?« Glavno orodje je tabela vrst učil.
 
-Pokaži tabelo Kaj odnesete. Povej, da so to samostojne stvari (zgoraj). Vsi odprejo tečaj na prenosniku; udeleženci iz Niša srbsko različico.
+**Izdelava.** Najpogostejši napaki: točka 7 poziva je prazna ali splošna, in preveč sprememb naenkrat. Kdor ima zvezek (B), ne potrebuje Pages.
 
+**Objava.** Pazi: ime repozitorija z malimi črkami, datoteka točno `index.html`, Public. Kdor nima potrjenega računa, objavi pri partnerju.
 
-## 9.10 Spoznavanje in pari
-
-Začneš ti: ime, šola, predmet, najljubše učilo. Nato pari: Kranj z Nišem, sorodni predmeti. Če se kdo ne najde, pare določiš ti. Pred koncem bloka vsak par pove, za kateri predmet bo učilo.
-
-
-## 9.25 Ugani učilo
-
-Rešitev in vrstni red: **B D G F H C A E**.
-
-| Črka | Učilo                       | Leto        | Za razlago                                          |
-| ---- | --------------------------- | ----------- | --------------------------------------------------- |
-| B    | Quipu                       | 15. stol.   | Inki so števila zapisovali z vozli, desetiško       |
-| D    | Llullov krog                | okoli 1305  | vrteči krogi za kombiniranje pojmov, bral ga je Leibniz |
-| G    | Pantograf                   | 1603        | paralelogram, ki risbo poveča ali pomanjša          |
-| F    | Chladnijeva plošča          | 1787        | pesek na plošči pokaže vzorce zvoka                 |
-| H    | Taumatrop                   | 1825        | dve sliki na dveh straneh diska se zlijeta v eno    |
-| C    | Planimeter                  | 1854        | z obrisom lika izmeri ploščino                      |
-| A    | Jevonsov logični klavir     | 1869        | mehansko reševanje logičnih nalog                   |
-| E    | Genaille–Lucasove palice    | 1891        | Napierjeve palice brez prenašanja                   |
-
-Reci: »Nihče ne pozna vseh. Če ne veste imena, ugibajte, kaj počne.« Igra je hkrati preizkus, ali vsem tečaj deluje. Na koncu vprašanje za pogovor, 2 do 3 odgovori.
-
-
-## 9.40 Projekt in zgodovina
-
-Projekt na kratko: dve šoli, deset učiteljev, dvajset učil, tekmovanje v Nišu oktobra 2027. Merila: jasen namen, deluje, uporabno pri pouku.
-
-Zgodovina: ne beri tabele, izberi tri zgodbe. Prva sestavljanka je bila zemljevid. Montessori: pripomoček sam pokaže napako. Logo: otroci programirajo robota.
-
-Časovno: projekt 5 min, zgodovina 5 min, Konkretno, slikovno, abstraktno 10 min.
-
-Konkretno, slikovno, abstraktno: preberi eno vrstico tabele, ki je najbližja predmetom v sobi. Kviz rešijo v paru, 2 minuti. Nato naloga v paru: ena tema, ki jo dijaki poznajo samo kot formulo. To je prvi listek pri iskanju idej.
-
-
-## 10.00 Iskanje idej
-
-Brez pritiska. Štiri koraki: 10, 5, 15, 10 minut. Povej naslednji korak, ne štej minut na glas.
-
-Mešalnik idej: pari pritiskajo Premešaj v tečaju (ali mečejo kocko po listu 2) in se pogovarjajo. Reci: »Ni pravilnih idej. Kar vam ni všeč, preskočite.« Če kdo obstane, mu pomagaj z enim primerom iz tabele Ohmov zakon.
-
-Pri izbiri pazi, da izbereta idejo, ki deluje na zaslonu, saj iz nje takoj nastane aplikacija. Ostale ideje naj shranijo za 2. dan. Ob koncu preveri, da ima vsak par idejo v treh stavkih.
-
-## 10.55 Aplikacija z AI
-
-Odigraj en krog RGB izziva. Opis učila pišejo kar v poziv. Najpogostejši napaki: preveč splošna Vsebina (točka 6) in preveč sprememb naenkrat.
-
-Opis za učitelje, ki ga AI napiše na koncu, naj kopirajo zraven opisa. Ob 11.30 gre v `opis.md`.
-
-
-## 11.30 GitHub Pages
-
-Skupaj na projektorju, korak za korakom. Vse datoteke ustvarijo v brskalniku (Create new file), nič ne nalagajo. Kdor nima potrjenega računa, objavi pri partnerju.
-
-Pazi na: ime repozitorija z malimi črkami, datoteka točno `index.html`, Public. Vsak na koncu odpre aplikacijo na telefonu.
-
-
-## 11.55 Delovni zvezek
-
-Uvod: aplikacija je novo učilo, zvezek pa izboljša gradivo, ki ga že imajo. Naj imajo pri roki učbenik ali delovni list v PDF ali Wordu. Odpri LiveEditor, prilepi kviz iz tečaja, pokaži, kako se takoj prikaže. Reci: »Ta tečaj je narejen prav tako.«
-
-Če AI pokvari oznake: »Popravi oznake LiaScripta, vsebine ne spreminjaj.« `README.md` dodajo v isti repozitorij.
-
-**Zvečer:** preveri vse povezave v Teamsu. Za rezervo iz njih naredi QR kode (če komu Inkscape ne dela).
+**Zvečer:** preveri povezave v Teamsu. Za rezervo iz njih naredi QR kode.
 
 
 # 2. dan
 
-| Ura   | Blok             | Ti                                   |
-| ----- | ---------------- | ------------------------------------ |
-| 9.00  | Včeraj           | vsak par 30 s na telefonu            |
-| 9.10  | Dobro učilo      | 15 min                               |
-| 9.25  | SCAMPER          | pari izberejo učilo ali igro, list 5 |
-| 9.55  | Varnost, 3D-tisk | ti zaganjaš tiske                    |
-| 10.35 | Odmor            | preveri tiskalnike                   |
-| 10.50 | Laser, QR        | vrstni red parov na tablo            |
-| 11.30 | Prototip         | hodiš med pari, list 6               |
-| 12.15 | Pokaži in povej  | 2 min na par, fotografiraj           |
+| Ura   | Blok                  | Ti                                                       |
+| ----- | --------------------- | -------------------------------------------------------- |
+| 9.00  | Včeraj in danes       | vsak 20 s na telefonu                                |
+| 9.05  | Ugani učilo           | pari ugibajo, ti na koncu razložiš 2 do 3 učila          |
+| 9.15  | Trajnostna izdelava   | pet načel, kviz skupaj, pogovor                          |
+| 9.40  | Spoznavanje strojev   | v živo: od datoteke do izdelka na obeh strojih           |
+| 10.00 | Načrt učila           | do 10.30 morajo biti vsi tiski zagnani                   |
+| 10.30 | Odmor                 | preveri tiskalnike                                       |
+| 10.45 | Prototipi             | vrstni red za laser na tablo, 3 min na osebo; spodbujaj 2 do 3 kartonske različice |
+| 11.35 | Kriteriji             | zapišeš končno tabelo na tablo, fotografiraš             |
 
-Na začetku reci: »Fotografirajte vsak korak.« Brez fotografij jutri ni strani.
+**Ugani učilo:** vrstni red **B D G F H C A E**. Reci: »Nihče ne pozna vseh. Ugibajte, kaj počne.«
 
-**Zvečer:** zaženi daljše tiske čez noč.
+| Črka | Učilo                    | Za razlago                                           |
+| ---- | ------------------------ | ---------------------------------------------------- |
+| B    | Quipu                    | Inki so števila zapisovali z vozli, desetiško        |
+| D    | Llullov krog             | vrteči krogi za kombiniranje pojmov                  |
+| G    | Pantograf                | paralelogram, ki risbo poveča ali pomanjša           |
+| F    | Chladnijeva plošča       | pesek na plošči pokaže vzorce zvoka                  |
+| H    | Taumatrop                | dve sliki na dveh straneh diska se zlijeta v eno     |
+| C    | Planimeter               | z obrisom lika izmeri ploščino                       |
+| A    | Jevonsov logični klavir  | mehansko reševanje logičnih nalog                    |
+| E    | Genaille–Lucasove palice | Napierjeve palice brez prenašanja                    |
+
+**Kviz o strojih:** kartice laser, zobnika 3D-tisk, maketa karton, ravnilo ne izdelam.
+
+**Tiski.** Model naj se natisne v 20 minutah. Daljše tiske zaženi čez noč.
+
+**Kriteriji.** Izhodišče je šest kriterijev koordinatorice. Pari dodajo ali spremenijo, ti zapišeš. Fotografijo table pošlji v Teams, 3. dan jo potrebujejo.
 
 
 # 3. dan
 
-| Ura   | Blok                   | Ti                                      |
-| ----- | ---------------------- | --------------------------------------- |
-| 9.00  | Včeraj                 | razdeliš tiske                          |
-| 9.10  | Kritični prijatelj     | pari v četverke, Kranj z Nišem, list 7  |
-| 9.30  | Knjižnica              | pokažeš primer strani, 15 min           |
-| 9.45  | Priprava gradiva       | mapa, fotografije preimenovane          |
-| 10.05 | Pisanje strani         | najpogosteje manjkajo fotografije korakov |
-| 10.40 | Odmor                  |                                         |
-| 10.55 | Akcijski načrt         | 15 min dokončajo stran, nato list 9     |
-| 11.45 | Oddaja                 | preveriš mape v Teamsu                  |
-| 12.00 | Predstavitve           | 3 min na par, fotografiraj              |
-| 12.20 | Kaj sledi, vprašalnik  | pobereš liste 9 in 12, skupinska fotografija |
+| Ura   | Blok                  | Ti                                                       |
+| ----- | --------------------- | -------------------------------------------------------- |
+| 9.00  | Včeraj in danes       | razdeliš tiske                                           |
+| 9.10  | Ocena po kriterijih   | četverke: dva iz Kranja, dva iz Niša; vsak pokaže svoje                  |
+| 9.40  | Dokončanje, gradivo   | izboljšava iz ocene, fotografije, mail z gradivom        |
+| 10.20 | Odmor                 | pripraviš steno za listke, po predmetih                  |
+| 10.35 | Banka idej za leto    | 10 min pisanje, 10 min stena in pike, 5 min izbira       |
+| 11.00 | Z dijaki skozi leto   | pogovor ob tabeli                                        |
+| 11.15 | Predstavitve          | 1 min na učitelja, štoparica                                  |
+| 11.30 | Dokumenti             | pobereš lista 9 in 12, skupinska fotografija pred tem    |
+
+**Gradivo za knjižnico.** Najpogosteje manjkajo fotografije korakov. Preveri, da je vsak mail poslal, preden gre na dokumente.
+
+**Banka idej.** Fotografiraj steno. To je seznam idej za vse leto, pošlji ga v Teams.
+
+**Dokumenti.** Akcijski načrt je obvezen rezultat projekta. Preveri, da ima vsak izpolnjen cilj in vsaj pet mesecev.
 
 
-## 10.05 Pisanje strani
+# Po delavnici
 
-Poziv že vsebuje predlogo. Prilepijo `opis.md` (odprejo ga v svojem repozitoriju) in razdelek Za učitelja, dopolnijo seznam DOPOLNI. AI rada doda, česar ne ve. Zato pravilo `[manjka]`: vsako tako mesto dopolnijo sami ali zbrišejo.
-
-Nato drugi poziv: prevod v srbščino in angleščino. Partner iz Niša prebere srbski prevod. Oddajo vse tri datoteke.
-
-Akcijski načrt je obljubljen rezultat projekta. Brez njega usposabljanje ni zaključeno.
+1. Iz mailov pripravi strani v `MAKE_LEARN_knjiznica/content/ucila/` (sl, sr, en; srbsko preveri partner iz Niša) in potisni v DidLib.
+2. Fotografije stene idej in tabele kriterijev shrani v projektno mapo.
+3. Akcijske načrte skeniraj za poročilo.

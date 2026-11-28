@@ -1,85 +1,487 @@
 <!--
 author:   Luka Colarič
 email:    luka.colaric@sckr.si
-version:  1.4.0
+version:  2.1.0
 language: sl
-comment:  MAKE&LEARN. Usposabljanje učiteljev, 28.–30. 10. 2026, ŠC Kranj, MladLab.
+comment:  MAKE&LEARN. Usposabljanje učiteljev, tri dopoldneve, 9.00–12.00, ŠC Kranj, MladLab.
           Ta tečaj je hkrati primer: vse, kar vidite, je en sam markdown v LiaScriptu.
 logo:     img/art_tangram.png
 tags:     MAKE&LEARN, Erasmus+, učila, LiaScript
-translation: Srpski  README.sr.md
 -->
 
 # Od ideje do učila
 
 **MAKE&LEARN** · usposabljanje učiteljev
-28.–30. 10. 2026 · ŠC Kranj, MladLab · 9.00–12.30
+ŠC Kranj, MladLab · tri dopoldneve, 9.00–12.00
 
-V treh dneh v paru razvijete eno učilo za svoj predmet. Programiranje ni potrebno.
+Ideje za učila, ki jih boste do junija naredili z dijaki.
 
-**Slovenščina** · [Srpski](https://liascript.github.io/course/?https://raw.githubusercontent.com/Pfyber/LiaShow/main/README.sr.md)
+| Dan | Vprašanje dneva                | Kaj delamo                 | Kaj odnesete                                |
+| --- | ------------------------------ | -------------------------- | ------------------------------------------- |
+| 1   | Kdaj je učilo dobro?           | digitalno učilo            | spletno aplikacijo ali digitalni zvezek     |
+| 2   | Kdaj ga je smiselno izdelati?  | fizično učilo              | prototipe in kriterije za oceno             |
+| 3   | Kako ga naredijo dijaki?       | ocena, ideje, načrt        | svoje učilo, banko idej in načrt za leto    |
 
-![](img/art_abak.png)<!-- style="width:120px" -->
-![](img/art_kocka.png)<!-- style="width:120px" -->
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija · Erasmus+ KA210-VET
 
 
-# 1. dan: od ideje do aplikacije
+## Kako delamo
+
+> Povej mi in bom pozabil. Pokaži mi in si bom morda zapomnil. Vključi me in bom razumel.
+>
+> _verjetno Benjamin Franklin_
+
+- Vsak učitelj ima svoj učni cilj in na koncu svoje učilo. Prototipov je lahko več.
+- Partner iz druge šole pomaga in preizkuša.
+- Kodo napiše AI, vsebina je vaša.
+- **Akcijski načrt** (na papirju) nastaja sproti, vsak dan ena vrstica.
+
+**Potrebujete:** prenosnik, <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
+
+
+# 1. dan: digitalno učilo
 
 | Ura   | Blok                           |
 | ----- | ------------------------------ |
-| 9.00  | Dobrodošli                     |
-| 9.10  | Spoznavanje in pari            |
-| 9.25  | Ugani učilo                    |
-| 9.40  | Projekt in zgodovina učil      |
-| 10.00 | Iskanje idej                   |
-| 10.40 | Odmor                          |
-| 10.55 | Spletna aplikacija             |
-| 11.30 | Objava na GitHub Pages         |
-| 11.55 | Interaktivni delovni zvezek    |
-| 12.20 | Zaključek dneva                |
+| 9.00  | Dobrodošli in projekt          |
+| 9.10  | Spoznavanje                    |
+| 9.25  | Kakovostno učilo               |
+| 9.50  | Od problema do ideje           |
+| 10.25 | Odmor                          |
+| 10.40 | Izdelava digitalnega učila     |
+| 11.30 | Objava                         |
+| 11.50 | Zaključek dneva                |
+
+**Danes odnesete:** učni cilj, idejo in delujoče digitalno učilo na spletu.
 
 
-## Dobrodošli
+## Dobrodošli in projekt
 
 _10 min_
 
-V treh dneh v paru naredite več stvari, ki jih lahko takoj uporabite pri pouku.
+Delavnica je del projekta Erasmus+ **MAKE&LEARN**. Kar poskusite te tri dni, boste do junija ponovili z dijaki.
 
-- Vsaka je uporabna sama zase.
-- Lahko so na isto temo, ni pa nujno.
+| 2                                      | 10                     | 20+                         | 15                 |
+| -------------------------------------- | ---------------------- | --------------------------- | ------------------ |
+| šoli                                   | učiteljev              | učil                        | mesecev            |
+| ŠC Kranj, ETŠ Mija Stanimirović (Niš)  | 5 + 5                  | izdelajo dijaki z učitelji  | 9/2026 – 11/2027   |
+
+| Kdaj                 | Kaj                              | Kje       |
+| -------------------- | -------------------------------- | --------- |
+| zdaj                 | **to usposabljanje**             | Kranj     |
+| nov 2026 – jun 2027  | dijaki izdelajo učila            | obe šoli  |
+| mar – jun 2027       | spletna knjižnica učil           | splet     |
+| okt 2027             | predstavitev in tekmovanje       | Niš       |
+
+Bistvo projekta: **učila naredijo dijaki skupaj z učitelji**, kjer se da iz recikliranih materialov.
 
 
-|                                            | Kaj odnesete                    | Kaj je                                                       | Kdaj   |
-| ------------------------------------------ | ------------------------------- | ------------------------------------------------------------ | ------ |
-| ![](img/shot_rgb.png)<!-- style="height:60px" --> | spletna aplikacija              | digitalno učilo: igra, simulacija ali vaja na spletu         | 1. dan |
-| ![](img/shot_liascript.png)<!-- style="height:60px" --> | interaktivni delovni zvezek     | vaš učbenik ali delovni list, izboljšan s kvizi in razlago   | 1. dan |
-| ![](img/art_kocka.png)<!-- style="height:60px" --> | fizično učilo                   | izdelek iz makerspacea: 3D-tisk, laser, karton               | 2. dan |
-| ![](img/shot_knjiznica.png)<!-- style="height:60px" --> | stran v knjižnici in načrt      | da učilo ponovijo drugi in z njim delajo vaši dijaki         | 3. dan |
-
-Za vse to ne potrebujete znanja programiranja. Kodo napiše AI, vi poskrbite za vsebino.
-
-**Potrebujete:** prenosnik, GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot). Ta tečaj imejte odprt ves čas.
-
-
-## Spoznavanje in pari
+## Spoznavanje
 
 _15 min_
 
-**Rezultat:** par za vse tri dni in predmet, za katerega bosta naredila učilo.
+![Vprašaj](img/art_vprasaj.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-1. **Krog:** ime, šola, predmet in najboljše učilo, ki se ga spomnite iz šole. Ena minuta na osebo.
-2. **Par:** poiščite nekoga iz druge šole, s čim bolj sorodnim predmetom.
-3. **Predmet:** dogovorita se, za čigav predmet bo učilo, ali poiščita temo, ki je skupna obema.
-4. Sedita skupaj in oba odprita ta tečaj.
+**Krog, ena minuta na osebo:**
 
-En par, eno učilo. Akcijski načrt na koncu napiše vsak zase, za svoj razred.
+1. ime, šola, predmet,
+2. **ena snov, ki jo dijaki težko razumejo.**
+
+Snov zapišite na listek.
+
+**Partner:** nekdo iz druge šole, s sorodnim predmetom. Vsak dela svoje učilo, partner pomaga in preizkuša.
+
+
+## Kakovostno učilo
+
+_25 min · pogovor_
+
+Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
+
+**1. Kaj ima dobro učilo?**
+
+|                                                         | Lastnost              | Primer                                         |
+| ------------------------------------------------------- | --------------------- | ---------------------------------------------- |
+| ![](img/art_montessori.png)<!-- style="height:55px" --> | samo pokaže napako    | Montessori: kos se ne prilega, če je narobe    |
+| ![](img/art_cuisenaire.png)<!-- style="height:55px" --> | en pojem              | Cuisenairjeve palčke: števila kot dolžine      |
+| ![](img/foto_chladni.jpg)<!-- style="height:55px" -->   | več čutil             | Chladnijeva plošča: zvok vidiš v pesku         |
+| ![](img/art_abak.png)<!-- style="height:55px" -->       | za vse dijake         | abak: deluje brez branja in brez jezika        |
+
+V projektu ocenjujemo tri stvari: **jasen pedagoški namen, deluje, uporabno pri pouku.**
+
+**2. Najprej cilj, potem učilo**
+
+Učilo je dobro samo glede na cilj. Cilj zapišemo tako:
+
+> Po uporabi dijak zna ______.
+
+Kateri cilji so dovolj konkretni, da jih preverite?
+
+[[X]] Dijak izračuna tok v vezju z enim uporom.
+[[ ]] Dijak spozna Ohmov zakon.
+[[X]] Dijak pretvori dvojiško število v desetiško.
+[[ ]] Dijak razume pomen varnosti pri delu.
+[[X]] Dijak razvrsti dogodke 2. svetovne vojne po vrsti.
+*****************************************************************
+
+»Spozna« in »razume« nista vidna, zato ju ni mogoče preveriti. Z dejanjem: »Dijak našteje tri pravila varnega dela in pokaže, kje so v delavnici.«
+
+*****************************************************************
+
+**3. Od roke do simbola**
+
+![Konkretno, slikovno, abstraktno](img/art_crb.png)<!-- style="float:right; width:130px; margin:0 0 1rem 1.5rem" -->
+
+Psiholog Jerome Bruner je leta 1966 opisal tri stopnje: **konkretno** (z rokami), **slikovno** (s sliko), **abstraktno** (s simboli). Šola pogosto začne kar pri simbolih.
+
+| Predmet         | Konkretno                                | Slikovno               | Abstraktno        |
+| --------------- | ---------------------------------------- | ---------------------- | ----------------- |
+| elektrotehnika  | baterija, žarnica in žice na mizi        | shema vezja            | $U = R \cdot I$   |
+| računalništvo   | obračam kartice z 1, 2, 4 in 8 pikami    | tabela mest 8 4 2 1    | $1011_2 = 11$     |
+| zgodovina       | kartice z dogodki obešam na vrvico       | časovnica              | letnice           |
+
+Učilo je pogosto manjkajoči korak med rokami in simbolom.
+
+**Za pogovor:** katero učilo pri vašem predmetu res deluje? Katero od teh lastnosti ima?
+
+
+## Od problema do ideje
+
+_35 min · vsak svojo kartico, s partnerjem_
+
+![Sestavljanka](img/art_zemljevid.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
+**Rezultat:** kartica ideje: problem, cilj, ideja.
+
+|             | Primer: elektrotehnika, 2. letnik                                                                     |
+| ----------- | ----------------------------------------------------------------------------------------------------- |
+| **Problem** | Dijaki formulo $U = R \cdot I$ znajo na pamet, ne znajo pa napovedati, zakaj žarnica sveti šibkeje.   |
+| **Cilj**    | Po uporabi dijak zna napovedati, kako se tok spremeni, ko povečamo upor.                              |
+| **Ideja**   | Simulator vezja z drsnikom za upor. Dijak premika drsnik in opazuje tok in žarnico. Nauči se, da večji upor pomeni manjši tok. |
+
+Koraki:
+
+| Korak         | Čas    | Vprašanje                                  |
+| ------------- | ------ | ------------------------------------------ |
+| 1. Problem    | 10 min | Kje točno se dijaki zataknejo?             |
+| 2. Cilj       | 5 min  | Kaj dijak zna po uporabi?                  |
+| 3. Ideja      | 15 min | Katera vrsta učila pomaga pri tej težavi?  |
+| 4. Preverba   | 5 min  | Je digitalno res prava izbira?             |
+
+Vrstice vpišite v polja v tečaju. Po kliku **Pošlji** ostanejo shranjene v brskalniku.
+
+
+### 1. Problem
+
+_10 min_
+
+Tema še ni problem. Zapišite, **kaj dijaki naredijo narobe**.
+
+| Preveč splošno       | Dovolj natančno                                                       |
+| -------------------- | --------------------------------------------------------------------- |
+| Ohmov zakon          | formulo znajo, ne znajo pa napovedati, kaj se zgodi z žarnico         |
+| ulomki               | mislijo, da je $\frac{1}{4}$ več kot $\frac{1}{3}$, ker je 4 več kot 3 |
+| podatkovne baze      | pišejo SELECT brez WHERE in ne vedo, zakaj dobijo vse vrstice         |
+| angleški časi        | zamenjujejo present perfect in past simple                            |
+
+Kje v uri se zatakne? Kaj dijak takrat reče ali napiše?
+
+Moj problem:
+
+[[___ ___]]
+
+
+### 2. Cilj
+
+_5 min_
+
+> Po uporabi dijak zna ______.
+
+| Glagoli, ki jih vidite                                             | Glagoli, ki jih ne vidite     |
+| ------------------------------------------------------------------ | ----------------------------- |
+| izračuna, napove, razvrsti, poveže, poišče napako, sestavi, pokaže | spozna, razume, ve, se zaveda |
+
+Cilj, ki ga ni mogoče preveriti v petih minutah, je prevelik.
+
+Moj cilj:
+
+[[___]]
+
+
+### 3. Ideja
+
+_15 min_
+
+Kateri vrstici je vaš problem najbližje?
+
+| Dijaki …                                | Vrsta učila             | Dijak …                                          |
+| --------------------------------------- | ----------------------- | ------------------------------------------------ |
+| ne vidijo, kaj se dogaja v ozadju       | simulacija              | premika drsnik in opazuje posledico              |
+| zamenjujejo podobne pojme               | pari, razvrščanje       | poveže pojem z definicijo, sliko ali primerom    |
+| ne znajo vrstnega reda                  | sestavljanka, časovnica | postavi korake ali dogodke v pravi vrstni red    |
+| delajo vedno iste napake                | detektiv                | poišče napako v rešitvi, vezju ali besedilu      |
+| ne prepoznajo delov                     | klik na sliko           | označi dele na sliki, shemi ali zemljevidu       |
+| premalo vadijo                          | kviz s stopnjami        | rešuje naloge, ki so vsakič drugačne in težje    |
+| ne vidijo, zakaj to potrebujejo         | primer iz poklica       | reši nalogo iz resničnega dela                   |
+
+Idejo opišite v treh stavkih:
+
+1. **Kaj je** to učilo?
+2. **Kaj dijak počne** z njim?
+3. **Česa se nauči?**
+
+Moja ideja:
+
+[[___ ___ ___]]
+
+Ostale ideje na listek.
+
+
+### 4. Preverba
+
+_5 min_
+
+Kaj drži za vašo idejo?
+
+[[a]] Dijak dobi nekaj, česar papir ne da: takojšen odziv, gibanje, naključne naloge.
+[[b]] Deluje v eni minuti, brez prijave in brez navodil.
+[[c]] Dijak razmišlja o snovi, ne o gumbih.
+[[d]] Uporabili bi ga več kot enkrat.
+
+**Manj kot tri:** ideja je verjetno boljša v roki. Shranite jo za 2. dan in izberite drugo.
+
+
+## Odmor
+
+_15 min · nadaljujemo ob 10.40_
+
+Po odmoru potrebujete prijavo v GitHub in AI.
+
+
+## Izdelava digitalnega učila
+
+_50 min · vsak svoje_
+
+![AI](img/art_ai.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
+**Rezultat:** delujoče digitalno učilo za vaš cilj.
+
+Eno od dveh, če ostane čas, še drugo.
+
+|                | A: spletna aplikacija                       | B: digitalni zvezek                                 |
+| -------------- | ------------------------------------------- | --------------------------------------------------- |
+| kaj je         | novo učilo: igra, simulacija, kviz          | vaš učbenik ali delovni list s kvizi in razlago     |
+| kaj vstavite   | kartico ideje                               | stran iz gradiva, ki ga že uporabljate              |
+| kaj dobite     | datoteko `index.html`                       | datoteko `README.md`                                |
+
+Primeri, narejeni z AI, vsak je ena datoteka:
+
+<img src="img/shot_rgb.png" alt="RGB izziv" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_phishing.png" alt="Phishing detektiv" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_pixel.png" alt="Pixel art v dvojiško" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888">
+<img src="img/shot_liascript.png" alt="Zvezek v LiaScriptu" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_freqgen.jpg" alt="Generator frekvence" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_httpvis.jpg" alt="Kako deluje splet" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888">
+
+Zadnja dva sta v knjižnici učil: [Generator frekvence](https://pfyber.github.io/DidLib/ucila/colaric-generator-frekvence/) za fiziko in [Kako deluje splet](https://pfyber.github.io/DidLib/ucila/colaric-kako-deluje-splet/) za računalništvo.
+
+**Pravila za delo z AI**
+
+1. Bolj konkreten opis, boljši rezultat.
+2. Popravljajte eno stvar naenkrat: »Spremeni samo X, ostalo pusti.«
+3. Dejstva preverite sami. Kar ni res, zbrišite.
+4. Pogovor pustite odprt, za popravke.
+
+
+### A: spletna aplikacija
+
+V poziv vpišite predmet in prilepite kartico ideje. Kar še manjka, vpraša AI.
+
+``` text
+Sem učitelj. Pomagaj mi narediti preprosto spletno učilo za dijake.
+
+Predmet in letnik:
+
+Problem:
+
+Cilj:
+
+Ideja:
+
+Preden začneš, mi postavi največ 5 kratkih vprašanj, eno za drugim.
+Vprašaj me tudi, katera vprašanja, pojme ali primere naj učilo vsebuje.
+Če jih nimam, predlagaj 10 in počakaj, da jih preverim.
+
+Ko imaš vse, naredi učilo:
+- ena sama datoteka index.html, ki deluje brez interneta,
+- deluje na telefonu, računalniku in interaktivni tabli,
+- veliki gumbi, velika pisava, jasne barve,
+- dijak takoj vidi, ali je prav, in zakaj,
+- vsa vsebina je v enem seznamu na vrhu kode, da jo lahko spremenim sam,
+- jezik učila: slovenščina.
+
+Na koncu napiši še "Opis za učitelje" v treh stavkih:
+kaj učilo dela, kako ga uporabim v razredu, kaj dijak pri tem vadi.
+```
+
+Za učilo v srbščini v zadnji vrstici pravil napišite _srbščina_.
+
+**Preizkus:**
+
+1. Predogled v AI, ali kodo shranite kot `index.html` in jo odprite z dvoklikom.
+2. Igrajte kot dijak. Ali po uporabi zna to, kar piše v cilju?
+3. Popravljajte z navadnimi stavki: »Gumbi naj bodo večji.« »Dodaj še pet vprašanj.« »Spremeni samo barvo, ostalo pusti.«
+
+
+### B: digitalni zvezek
+
+<img src="https://cdn.simpleicons.org/markdown/3b82f6" alt="Markdown" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **LiaScript** iz navadnega besedila naredi interaktivno gradivo: razlaga, slike, video in kvizi, ki se preverijo sami. Brezplačno, v brskalniku, brez prijave. Tudi ta tečaj je narejen tako.
+
+> **Ali ste vedeli?** Dijaki, ki so snov vadili s kratkimi preizkusi, so si jo po enem tednu zapomnili bolje kot dijaki, ki so jo večkrat prebrali (Roediger in Karpicke, 2006).
+
+Tako je napisan kviz:
+
+``` markdown
+Koliko je tok pri 12 V in 4 Ω?
+
+[( )] 2 A
+[(X)] 3 A
+[( )] 48 A
+```
+
+In tako deluje:
+
+Koliko je tok pri 12 V in 4 Ω?
+
+[( )] 2 A
+[(X)] 3 A
+[( )] 48 A
+
+Oznake napiše AI.
+
+V poziv vpišite predmet in cilj ter prilepite stran iz učbenika ali delovni list. Odgovor preizkusite v [LiveEditorju](https://liascript.github.io/LiveEditor/).
+
+``` text
+Sem učitelj. Iz mojega gradiva naredi interaktivni delovni zvezek
+v LiaScriptu.
+
+Predmet in letnik:
+
+Cilj:
+
+Gradivo:
+
+
+Če ti kaj ni jasno, me vprašaj, preden začneš.
+
+Zvezek naj ima:
+- na vrhu komentar <!-- --> z vrsticami author, email, language: sl, comment,
+- naslov z # in uvod v treh stavkih,
+- "## Razlaga": bistvo gradiva v kratkih stavkih in ena tabela,
+- "## Vprašanja": 5 vprašanj z oznakami LiaScripta:
+  en odgovor [( )] in [(X)], več odgovorov [[ ]] in [[X]],
+  vpiši odgovor [[odgovor]], izbira [[ a | (b) | c ]];
+  pod vsakim vprašanjem namig v vrstici [[?]] in kratka razlaga
+  med dvema vrsticama zvezdic *****,
+- "## Za učitelja": kaj zvezek dela, kako ga uporabim v razredu
+  in česa se dijak nauči.
+
+Uporabi samo dejstva iz gradiva. Piši preprosto, za dijake, slovensko.
+Vrni samo markdown, brez razlage.
+```
+
+Za zvezek v srbščini v predzadnji vrstici napišite _srbsko_.
+
+| Če …                    | Naredite                                                       |
+| ----------------------- | -------------------------------------------------------------- |
+| zvezek kaže napako      | v LiveEditorju poglejte, kje se prikaz ustavi                  |
+| AI pokvari oznake       | »Popravi oznake LiaScripta, vsebine ne spreminjaj.«            |
+
+[Kaj vse zmore LiaScript](https://liascript.github.io/course/?https://raw.githubusercontent.com/Pfyber/LiaShow/main/liascript-zmore.md), od anket do 3D modelov in simulacij.
+
+
+## Objava
+
+_20 min · skupaj, korak za korakom_
+
+![Interaktivna tabla](img/art_tablaint.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
+**Rezultat:** učilo na spletu, ki ga odpre vsak telefon.
+
+- <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **GitHub** je brezplačen prostor za datoteke na spletu.
+- **Repozitorij** je mapa na spletu, ena za vsako učilo.
+
+1. **Repozitorij.** Na [github.com](https://github.com) kliknite **New**. Ime z malimi črkami, brez presledkov, npr. `ohmov-zakon`. Izberite **Public** in **Create repository**.
+2. **Učilo.** Kliknite **creating a new file**.
+   - A: ime `index.html`, prilepite kodo.
+   - B: ime `README.md`, prilepite zvezek.
+
+   Kliknite **Commit changes**.
+3. **Samo za A.** <img src="https://cdn.simpleicons.org/githubpages/3b82f6" alt="GitHub Pages" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
+
+| Kaj               | Naslov                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------ |
+| A: aplikacija     | `https://uporabnik.github.io/ohmov-zakon/`                                                      |
+| B: zvezek         | `https://liascript.github.io/course/?https://raw.githubusercontent.com/uporabnik/ohmov-zakon/main/README.md` |
+
+Namesto `uporabnik` vaše GitHub ime. Preizkus: odprite na telefonu.
+
+| Če …                    | Naredite                                                       |
+| ----------------------- | -------------------------------------------------------------- |
+| stran kaže 404          | počakajte še minuto; ime mora biti točno `index.html`          |
+| Pages ni na voljo       | repozitorij mora biti Public                                   |
+
+
+## Zaključek dneva
+
+_10 min_
+
+- [x] učni cilj in ideja v treh stavkih
+- [x] digitalno učilo na spletu
+- [x] listek z ostalimi idejami
+
+**Kje so dijaki?** Kaj jim je težko, najbolje vedo sami.
+
+- Učitelj postavi cilj.
+- Dijaki v ekipah iščejo, kaj jim je težko, in zbirajo ideje.
+- Dijaki izberejo idejo in jo opišejo v treh stavkih.
+
+**V akcijski načrt zapišite eno vrstico:** kako bodo vaši dijaki iskali ideje in kdaj.
+
+1. Povezavo do učila pošljite v Teams.
+2. Krog: ena stvar, ki jo boste preizkusili že naslednji teden.
+
+**Jutri:** isti cilj, fizično učilo.
+
+
+# 2. dan: fizično učilo
+
+| Ura   | Blok                           |
+| ----- | ------------------------------ |
+| 9.00  | Včeraj in danes                |
+| 9.05  | Ugani učilo                    |
+| 9.15  | Trajnostna izdelava            |
+| 9.40  | Spoznavanje strojev            |
+| 10.00 | Načrt učila                    |
+| 10.30 | Odmor                          |
+| 10.45 | Prototipi                      |
+| 11.35 | Kriteriji za oceno učila       |
+
+**Danes odnesete:** enega ali več prototipov, najboljši s QR kodo, in skupne kriterije za oceno učil.
+
+**Fotografije korakov izdelave** potrebujete za knjižnico učil.
+
+
+## Včeraj in danes
+
+_5 min_
+
+Vsak v 20 sekundah pokaže digitalno učilo na telefonu: cilj in kaj dijak počne.
+
+Fizično učilo: ista ideja kot predmet ali nova z listka. QR koda lahko odpre včerajšnje digitalno učilo.
 
 
 ## Ugani učilo
 
-_15 min · v paru_
+_10 min · v paru · za ogrevanje_
 
-Ogrevanje. Osem resničnih učil iz zgodovine: vsako je nekdo naredil, da bi razložil eno stvar. Za vsako izberite ime, nato vsa razvrstite od najstarejšega do najnovejšega.
+Osem resničnih učil iz zgodovine. Vsako je nekdo naredil, da bi razložil eno stvar. Za vsako izberite ime, nato vsa razvrstite od najstarejšega do najnovejšega.
 
 ![A](img/foto_jevons.jpg)
 ![B](img/foto_quipu.jpg)
@@ -131,800 +533,338 @@ Chladnijeva plošča v živo:
 
 *****************************************************************
 
-**Za pogovor:** katero od osmih bi danes uporabili pri svojem pouku in zakaj?
+Primerno tudi kot uvod v uro z dijaki.
 
 
-## Projekt MAKE&LEARN
+## Trajnostna izdelava
 
-_5 min_
+_25 min · pogovor_
 
-Delavnica je del projekta Erasmus+. Kar naredite te tri dni, boste z dijaki ponovili v svoji šoli.
+**1. Pet načel**
 
-| 2                                      | 10                     | 20+                         | 15                 |
-| -------------------------------------- | ---------------------- | --------------------------- | ------------------ |
-| šoli                                   | učiteljev              | učil                        | mesecev            |
-| ŠC Kranj, ETŠ Mija Stanimirović (Niš)  | 5 + 5                  | izdelajo dijaki z učitelji  | 9/2026 – 11/2027   |
+1. **Najprej poglej, kaj že imamo.** Karton, odpadni les, stare igre, stara elektronika.
+2. **Najprej karton.** Stroj pride na vrsto šele, ko ideja deluje.
+3. **Manj materiala.** Manjši model, manj polnila pri tisku, deli tesno skupaj na plošči.
+4. **Razstavljivo.** Vijaki in utori namesto lepila. Zamenja se en del, ne celo učilo.
+5. **Za več let.** Učilo, ki ga uporabljamo vsako leto, naj bo trpežno.
 
-| Kdaj                 | Kaj                              | Kje       |
-| -------------------- | -------------------------------- | --------- |
-| okt 2026             | **to usposabljanje**             | Kranj     |
-| nov 2026 – jun 2027  | dijaki izdelajo učila            | obe šoli  |
-| mar – jun 2027       | spletna knjižnica načrtov        | splet     |
-| okt 2027             | predstavitev in tekmovanje       | Niš       |
+**2. Materiali**
 
-**Dobro učilo** ima jasen pedagoški namen, deluje in je uporabno pri pouku. Po teh treh merilih bodo ocenjena tudi učila na tekmovanju.
+| Material                    | Za kaj                               | Opomba                                              |
+| --------------------------- | ------------------------------------ | --------------------------------------------------- |
+| karton                      | prototip, prvi poskus                | zastonj, recikliran                                 |
+| odpadni les, ostanki plošč  | podlage, škatle                      | ponovna uporaba                                     |
+| vezana plošča 3 mm          | laser: kartice, škatle, podlage      | trpežna, dobro se reže                              |
+| PLA                         | 3D-tisk: večina delov                | rastlinskega izvora, a v naravi ne razpade          |
+| akril                       | laser: prozorni deli                 | trpežen, dražji                                     |
 
+**Nikoli v laser:** PVC in umetno usnje. Pri rezanju nastaja strupen plin s klorom, ki uniči tudi stroj.
 
-## Zgodovina učil
+**3. Kdaj je stroj smiseln in kdaj ne**
 
-_5 min_
+| 3D-tisk ali laser je smiseln                     | Ni smiseln                                      |
+| ------------------------------------------------ | ----------------------------------------------- |
+| potrebujete več enakih kosov, npr. za ves razred | en kos, ki ga hitro naredite iz kartona         |
+| deli se morajo natančno prilegati                | stvar že obstaja v šoli ali v trgovini          |
+| učilo bo zdržalo več let                         | uporabite ga enkrat                             |
+| dijaki se ob izdelavi kaj naučijo                | stroj je tam samo, ker je zanimiv               |
 
-Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
+**Kaj bi izbrali?**
 
-![Abak](img/art_abak.png)
-![Globus](img/art_globus.png)
-![Zemljevid sestavljanka](img/art_zemljevid.png)
-![Froeblovi darovi](img/art_froebel.png)
-![Montessori](img/art_montessori.png)
-![Cuisenairjeve palčke](img/art_cuisenaire.png)
-![Logo želva](img/art_zelva.png)
-![Mikrokrmilnik](img/art_plosca.png)
-![AI](img/art_ai.png)
+30 enakih ploščatih kartic s simboli za ves razred
 
-| Leto         | Učilo                    | Ideja                                          |
-| ------------ | ------------------------ | ---------------------------------------------- |
-| antika       | abak                     | računanje in mestne vrednosti                  |
-| 15. stol.    | globus                   | Zemlja v roki                                  |
-| okoli 1766   | zemljevid sestavljanka   | prva sestavljanka je bila zemljevid             |
-| 1837         | Froeblovi darovi         | kocke, valji in krogle za prvi vrtec           |
-| 1907         | Montessori pripomočki    | pripomoček sam pokaže napako                   |
-| 1952         | Cuisenairjeve palčke     | števila kot dolžine                            |
-| 1967         | Logo želva               | otroci programirajo robota, ki riše            |
-| 2005         | mikrokrmilniki           | Arduino, kasneje micro:bit in ESP32            |
-| 2022         | umetna inteligenca       | danes z njo sami naredimo spletno učilo        |
+[[ karton | 3D-tisk | (laser) | ne izdelam ]]
 
+Dva zobnika, ki se morata natančno ujemati
 
-## Konkretno, slikovno, abstraktno
+[[ karton | (3D-tisk) | laser | ne izdelam ]]
 
-_10 min_
+Maketa, s katero jutri zjutraj predstavite idejo
 
-![Konkretno, slikovno, abstraktno](img/art_crb.png)<!-- style="float:right; width:150px; margin:0 0 1rem 1.5rem" -->
+[[ (karton) | 3D-tisk | laser | ne izdelam ]]
 
-Psiholog Jerome Bruner je leta 1966 opisal tri stopnje učenja:
+Ravnilo za vsakega dijaka
 
-1. **konkretno:** z rokami,
-2. **slikovno:** s sliko,
-3. **abstraktno:** s simboli.
+[[ karton | 3D-tisk | laser | (ne izdelam) ]]
+*****************************************************************
 
-Šola pogosto začne kar pri simbolih. Dijak, ki zna formulo na pamet, a ne ve, kaj pomeni, je preskočil prvi dve stopnji.
+Laser je najhitrejši za ploščate kose v seriji. 3D-tisk zmore natančne prostorske oblike. Karton je najhitrejši za preizkus ideje. Kar se da kupiti poceni, ne izdelujemo.
 
-!?[Concrete, pictorial, abstract, Oxford Education, 2 min, angleško](https://www.youtube.com/watch?v=VMpu9gVcT5g)<!-- style="max-width:560px" -->
+*****************************************************************
 
-| Predmet           | Konkretno: primem v roke                 | Slikovno: vidim                 | Abstraktno: zapišem   |
-| ----------------- | ---------------------------------------- | ------------------------------- | --------------------- |
-| matematika        | razrežem pico na pol                     | krog s pobarvano polovico       | ½                    |
-| elektrotehnika    | baterija, žarnica in žice na mizi        | shema vezja                     | $U = R \cdot I$       |
-| računalništvo     | obračam kartice z 1, 2, 4 in 8 pikami    | tabela mest 8 4 2 1             | $1011_2 = 11$         |
-| kemija            | model molekule iz kroglic in paličic     | strukturna formula              | $\ce{H2O}$            |
-| strojništvo       | zavrtim dva zobnika različnih velikosti  | risba zobniškega para           | $i = z_2 / z_1$       |
-| zgodovina         | kartice z dogodki obešam na vrvico       | časovnica                       | letnice               |
+**Za pogovor:** katero učilo v vaši šoli je bilo narejeno samo zato, ker je bil stroj na voljo?
 
-Vsa učila iz igre zjutraj so konkretni korak do abstraktne ideje: quipu do desetiškega zapisa, Chladnijeva plošča do valovanja, planimeter do ploščine.
 
-**Preverite se.** Na kateri stopnji je?
+## Spoznavanje strojev
 
-<!-- data-randomize -->
-[[konkretno] [slikovno] [abstraktno]]
-[    (X)        ( )         ( )     ] Dijak s peskom na plošči vidi, kako zveni kovina.
-[    ( )        (X)         ( )     ] Graf hitrosti v odvisnosti od časa.
-[    ( )        ( )         (X)     ] $P = U \cdot I$
-[    (X)        ( )         ( )     ] Dijak z vozli na vrvici zapiše število 352.
-[    ( )        (X)         ( )     ] Zemljevid Evrope.
-[    ( )        ( )         (X)     ] $\ce{2H2 + O2 -> 2H2O}$
+_20 min · v makerspaceu_
 
-**V paru, 2 minuti:** poiščite eno temo, ki jo vaši dijaki spoznajo samo kot formulo ali definicijo. Zapišite jo na prvi listek. Z njo začnemo iskanje idej.
-
-
-## Iskanje idej
-
-_40 min · v paru · brez naglice_
-
-**Rezultat:** nekaj idej za spletno aplikacijo in ena izbrana, opisana v treh stavkih.
-
-Ne iščemo popolne ideje. Iščemo nekaj, kar bi radi preizkusili pri pouku.
-
-![Kocka](img/art_kocka.png)<!-- style="float:right; width:140px; margin:0 0 1rem 1.5rem" -->
-
-**1. Bolečine** · 10 min · vsak sam
-
-- Na listke zapišite snov, ki je dijaki težko razumejo. Ena na listek.
-- Prvi listek že imate s prejšnje prosojnice.
-
-**2. Tema** · 5 min · v paru
-
-- Listke preberita drug drugemu in izberita eno temo.
-- Če želita, jo zapišita kot vprašanje: **Kako bi lahko …?**
-
-**3. Mešalnik idej** · 15 min · v paru
-
-- Pritisnite **Premešaj**. Dobite obliko igre in zasuk.
-- Pogovorite se o vprašanju pod karticama. Ni pravilnih odgovorov.
-- Kar vam je všeč, zapišite. Kar ne, premešajte znova.
-- Dovolj so 3 do 5 idej.
-
-<script input="button" input-always-active>
-var oblike = [
-  ["Milijonar", "4 odgovori, vsako vprašanje malo težje, ena pomoč"],
-  ["Escape room", "pravi odgovori odklepajo ključavnice do izhoda"],
-  ["Spomin", "obračaj kartice in poišči pare, ki spadajo skupaj"],
-  ["Simulator", "premikaj drsnike in opazuj, kaj se zgodi"],
-  ["Detektiv", "na sliki, v vezju ali v izračunu se skriva napaka"],
-  ["Sestavljanka", "povleci dele na pravo mesto ali v pravi vrstni red"]
-];
-var zasuki = [
-  ["Proti uri", "samo 60 sekund", "Kaj, če ima dijak samo 60 sekund?"],
-  ["Brez besed", "samo slike, simboli in zvok", "Kaj, če ni besedila, samo slike, simboli in zvok?"],
-  ["Ves razred", "vsi skupaj na tabli", "Kaj, če igra ves razred skupaj na tabli?"],
-  ["Stopnje", "vsaka stopnja malo težja", "Kaj, če je vsaka stopnja malo težja, kot v igrici?"],
-  ["Iz poklica", "naloga iz resničnega dela", "Kaj, če je naloga iz resničnega dela v poklicu?"],
-  ["Dijak je učitelj", "dijak sestavi nalogo za sošolca", "Kaj, če dijak na koncu sam sestavi nalogo za sošolca?"]
-];
-var o = oblike[Math.floor(Math.random() * oblike.length)];
-var z = zasuki[Math.floor(Math.random() * zasuki.length)];
-var card = "display:inline-block; vertical-align:top; width:270px; padding:14px 18px; margin:6px; border:1px solid #1f4fd1; border-radius:10px; background:#fff";
-var big = "display:block; font-size:24px; font-weight:600; margin-bottom:4px; color:#1a1a1a";
-var small = "display:block; font-size:16px; line-height:1.35; color:#5b6270";
-setTimeout(function () {
-  var el = document.getElementById("mesalnik");
-  if (el) {
-    el.innerHTML = '<span style="' + card + '"><span style="' + big + '">' + o[0] + '</span><span style="' + small + '">' + o[1] + '</span></span>'
-      + '<span style="display:inline-block; font-size:26px; margin:26px 4px 0; color:#5b6270; vertical-align:top">+</span>'
-      + '<span style="' + card + '"><span style="' + big + '">' + z[0] + '</span><span style="' + small + '">' + z[1] + '</span></span>'
-      + '<p style="margin:14px 6px 0; font-size:19px; line-height:1.45"><b>Kako bi vaša tema delovala kot ' + o[0].toLowerCase() + '?</b><br>' + z[2] + '</p>';
-  }
-}, 50);
-"Premešaj"
-</script>
-
-<div id="mesalnik" style="margin:8px 0 24px; min-height:190px"></div>
-
-**4. Izbira** · 10 min · v paru
-
-- Izberita idejo, ki bi jo najraje uporabila pri pouku. Iz nje bo aplikacija.
-- Opišita jo v treh stavkih: **kaj je, kaj dijak počne, česa se nauči.**
-- Ostale ideje shranite. Jutri lahko iz katere nastane fizično učilo.
-
-**Primer: Ohmov zakon**
-
-| Premešaj                          | Ideja                                                                 |
-| --------------------------------- | --------------------------------------------------------------------- |
-| Escape room + Proti uri           | tri ključavnice, za vsako izračunaj tok, vse v 60 sekundah            |
-| Simulator + Stopnje               | najprej ena žarnica, nato dve zaporedno, nato vzporedno               |
-| Detektiv + Iz poklica             | električar je izbral napačen upor in LED je pregorela; poišči napako  |
-| Spomin + Brez besed               | pari: shema vezja in žarnica, ki sveti enako močno                    |
-| **izbrana**                       | **Simulator s stopnjami**                                             |
-
-Brez računalnika gre tudi s kocko: na listu 2 sta obe tabeli.
-
-[List 1: Iskanje idej (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/01_iskanje_idej.pdf) · [List 2: Mešalnik idej (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/02_mesalnik_idej.pdf)
-
-
-## Odmor
-
-_15 min · nadaljujemo ob 10.55_
-
-Med odmorom preverite, da se lahko prijavite v GitHub in v AI. Po odmoru ju potrebujete.
-
-
-## Spletna aplikacija
-
-_35 min_
-
-**Rezultat:** delujoča aplikacija za vašo idejo.
-
-Iz izbrane ideje naredimo spletno učilo. Vsako od teh je ena sama datoteka, ki jo je napisala AI po kratkem opisu:
-
-![RGB izziv](img/shot_rgb.png)
-![Phishing detektiv](img/shot_phishing.png)
-![ESP32 pinout](img/shot_esp32.png)
-![Galerija vrst orodij](img/shot_galerija.png)
-![Pixel art v dvojiško](img/shot_pixel.png)
-![Prepoznaj porte](img/shot_porti.png)
-
-**Vrste:** kviz, razvrščanje, iskanje parov, kartice, spomin, časovnica, klik na sliko, simulacija, sestavljanje stavkov.
-
-### List 3: opis učila
-
-AI zna samo to, kar ji poveste. Bolj ko je opis konkreten, boljša je aplikacija. Najpomembnejša je točka 7: pravi seznam vprašanj ali pojmov, ne samo tema.
-
-Kopirajte, izpolnite in pošljite AI.
-
-``` text
-Naredi spletno učilo po tem opisu.
-
-1. Ideja v treh stavkih: [kaj je, kaj dijak počne, česa se nauči]
-2. Naslov: [ ]
-3. Predmet in letnik: [ ]
-4. Učni cilj, po uporabi dijak zna: [ ]
-5. Vrsta: [kviz / razvrščanje / pari / kartice / spomin / časovnica /
-   klik na sliko / simulacija / sestavljanje stavkov]
-6. Kaj dijak počne, korak za korakom: [ ]
-7. Vsebina, moj seznam vprašanj ali pojmov: [ ]
-8. Kaj vidi dijak, ko je pravilno in ko napačno: [ ]
-9. Videz in jezik: [barve, veliki gumbi, slovensko ali srpsko]
-
-Tehnična pravila:
-- Ena sama datoteka index.html (HTML, CSS in JS v njej).
-- Brez prijave, brez strežnika, brez zunanjih podatkov.
-- Deluje na telefonu, računalniku in interaktivni tabli.
-- Vsa vsebina v enem preglednem seznamu na vrhu kode.
-- Preden napišeš kodo, mi postavi največ 3 vprašanja.
-
-Ko je koda gotova, posebej napiši "Opis za učitelje" v treh stavkih:
-kaj aplikacija dela, kako jo uporabim v razredu, kaj dijak pri tem vadi.
-```
-
-[List 3 za tisk (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/03_opis_za_ai.pdf)
-
-### Delo z AI
-
-1. Odgovorite na vprašanja AI.
-2. Preizkusite aplikacijo v predogledu AI. Če ga ni, kodo shranite kot `index.html` in jo odprite z dvoklikom.
-3. Popravljajte eno stvar naenkrat: »Spremeni samo X, ostalo pusti.«
-4. Pogovor pustite odprt. V naslednjem bloku kodo in opis objavimo.
-
-
-## Objava na GitHub Pages
-
-_25 min_
-
-**Rezultat:** aplikacija na spletu, ki jo odpre vsak telefon.
-
-- **GitHub** je brezplačen prostor za datoteke na spletu.
-- **GitHub Pages** iz teh datotek naredi spletno stran.
-- **Repozitorij** je mapa na spletu. Za učilo naredite enega.
-- Vse delate v brskalniku, s kopiranjem in lepljenjem.
-
-!?[GitHub Pages za začetnike, GitHub, 4 min, angleško](https://www.youtube.com/watch?v=b2r9Cdvssi0)<!-- style="max-width:560px" -->
-
-1. **Repozitorij.** Na [github.com](https://github.com) kliknite **New**. Ime z malimi črkami, brez presledkov, npr. `ohmov-zakon`. Izberite **Public** in **Create repository**.
-2. **Aplikacija.** Kliknite **creating a new file**. Ime `index.html`, prilepite kodo iz AI, **Commit changes**.
-3. **Opis.** **Add file → Create new file**. Ime `opis.md`. Prilepite izpolnjen opis učila in Opis za učitelje iz AI. **Commit changes**. Tretji dan iz tega nastane stran učila.
-4. **Objava.** **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
-
-Vaša aplikacija je na naslovu `https://uporabnik.github.io/ohmov-zakon/` (namesto `uporabnik` vaše GitHub ime). Odprite jo na telefonu.
-
-| Če …                    | Naredite                                                       |
-| ----------------------- | -------------------------------------------------------------- |
-| stran kaže 404          | počakajte še minuto; ime datoteke mora biti točno `index.html` |
-| Pages ni na voljo       | repozitorij mora biti Public                                   |
-
-[List 4: GitHub Pages za tisk (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/04_github_pages.pdf)
-
-
-## Interaktivni delovni zvezek
-
-_25 min_
-
-**Rezultat:** vaš učbenik ali delovni list kot interaktivni zvezek na spletu.
-
-Aplikacija je novo učilo. Večino pouka pa še vedno nosijo učbeniki in delovni listi, ki so na papirju in ne odgovorijo.
-
-**LiaScript** iz navadnega besedila naredi interaktivno gradivo:
-
-- razlaga, slike in video,
-- kvizi, ki se preverijo sami,
-- brezplačno, v brskalniku, brez prijave.
-
-Tudi ta tečaj je narejen tako.
-
-![Besedilo z vrzelmi v LiaScriptu](img/shot_liascript.png)<!-- style="max-width:560px" -->
-
-!?[Hello LiaScript, 3 min, angleško](https://www.youtube.com/watch?v=rbqm6MN0We4)<!-- style="max-width:560px" -->
-
-Tako je napisan kviz:
-
-``` markdown
-Koliko je tok pri 12 V in 4 Ω?
-
-[( )] 2 A
-[(X)] 3 A
-[( )] 48 A
-```
-
-In tako deluje:
-
-Koliko je tok pri 12 V in 4 Ω?
-
-[( )] 2 A
-[(X)] 3 A
-[( )] 48 A
-
-Oznak se ni treba učiti. Napiše jih AI, vi preverite vsebino. [Kaj vse zmore LiaScript](https://liascript.github.io/course/?https://raw.githubusercontent.com/Pfyber/LiaShow/main/liascript-zmore.md)
-
-### Vaja: zvezek z AI
-
-1. Izberite stran iz učbenika ali delovni list, ki ga že uporabljate. Tema je lahko ista kot pri aplikaciji ali druga.
-2. Kopirajte poziv, prilepite svoje gradivo in pošljite AI.
-3. Odgovor prilepite v [LiveEditor](https://liascript.github.io/LiveEditor/) in preizkusite vprašanja. Dejstva preverite, vsaj eno vprašanje popravite sami.
-4. V repozitoriju: **Add file → Create new file**, ime `README.md`, prilepite zvezek, **Commit changes**.
-5. Zvezek je na naslovu `https://liascript.github.io/course/?https://raw.githubusercontent.com/uporabnik/ohmov-zakon/main/README.md`
-
-``` text
-Si učitelj in avtor gradiv v LiaScriptu. Spodnje gradivo predelaj
-v interaktivni delovni zvezek v LiaScriptu.
-
-Predmet in letnik: [npr. Elektrotehnika, 2. letnik]
-Gradivo: [prilepi besedilo iz učbenika ali delovnega lista]
-Povezava do naše aplikacije: [https://uporabnik.github.io/ime/]
-
-Zgradba:
-1. Na vrhu komentar <!-- --> z vrsticami author, email, language: sl, comment.
-2. "# Naslov" in uvod v treh stavkih.
-3. "## Razlaga": bistvo gradiva v največ 10 kratkih stavkih in ena tabela.
-4. "## Vaja": samo vrstica [Odpri aplikacijo](povezava zgoraj).
-5. "## Vprašanja": 5 vprašanj. Uporabi oznake LiaScripta:
-   en odgovor [( )] in [(X)], več odgovorov [[ ]] in [[X]],
-   vpiši odgovor [[odgovor]], izbira [[ a | (b) | c ]].
-   Pod vsako vprašanje dodaj namig v vrstici [[?]] in kratko razlago
-   med dvema vrsticama zvezdic *****.
-6. "## Za učitelja": namen, kako zvezek uporabim v razredu (čas, posamezno
-   ali v paru) in česa se dijak nauči. Vsak del v dveh stavkih.
-
-Uporabi samo dejstva iz gradiva. Piši preprosto, za dijake.
-Vrni samo markdown, brez razlage.
-```
-
-| Če …                    | Naredite                                                       |
-| ----------------------- | -------------------------------------------------------------- |
-| zvezek kaže napako      | prilepite ga v LiveEditor in poglejte, kje se prikaz ustavi    |
-| AI pokvari oznake       | »Popravi oznake LiaScripta, vsebine ne spreminjaj.«            |
-
-
-## Zaključek dneva
-
-_10 min_
-
-- [x] ideja v treh stavkih in listek z ostalimi idejami
-- [x] aplikacija na spletu
-- [x] interaktivni delovni zvezek
-- [x] `opis.md` v repozitoriju
-
-1. **Povezavo do aplikacije pošljite vodji v Teams.**
-2. Aplikacijo in zvezek odprite na partnerjevem telefonu. Delujeta?
-3. Krog: ena stvar, ki vas je danes presenetila.
-
-**Jutri:** v makerspaceu naredite fizično učilo. Preglejte listek z idejami: katera bi bila dobra v roki?
-
-
-# 2. dan: izdelava
-
-| Ura   | Blok                 |
-| ----- | -------------------- |
-| 9.00  | Včeraj               |
-| 9.10  | Kaj je dobro učilo   |
-| 9.25  | SCAMPER              |
-| 9.55  | Varnost in 3D-tisk   |
-| 10.35 | Odmor                |
-| 10.50 | Laser in QR koda     |
-| 11.30 | Prototip             |
-| 12.15 | Pokaži in povej      |
-
-**Danes:** fizično učilo iz makerspacea. Lahko je predmet za isto idejo kot aplikacija ali nova ideja z vašega listka. QR koda na učilu odpre aplikacijo ali zvezek.
-
-**Fotografirajte vsak korak izdelave.** Jutri iz fotografij nastane stran učila.
-
-
-## Včeraj
-
-_10 min_
-
-Vsak par v 30 sekundah pokaže aplikacijo na telefonu in pove, kaj je bilo najtežje.
-
-
-## Kaj je dobro učilo
-
-_15 min_
-
-Pet lastnosti, ki jih imajo učila, ki se obdržijo. Vse smo včeraj videli v zgodovini.
-
-
-|                                              | Lastnost                  | Primer                                           |
-| -------------------------------------------- | ------------------------- | ------------------------------------------------ |
-| ![](img/art_montessori.png)<!-- style="height:60px" --> | 1. Samo pokaže napako     | Montessori: kos se ne prilega, če je narobe      |
-| ![](img/art_cuisenaire.png)<!-- style="height:60px" --> | 2. En pojem               | Cuisenairjeve palčke: samo števila kot dolžine   |
-| ![](img/foto_chladni.jpg)<!-- style="height:60px" --> | 3. Več čutil              | Chladnijeva plošča: zvok vidiš v pesku           |
-| ![](img/art_abak.png)<!-- style="height:60px" --> | 4. Za vse dijake          | abak: deluje brez branja in brez jezika          |
-|  | 5. Iz recikliranega       | karton, odpadni les, stara elektronika           |
-
-Kaj od tega ima vaša ideja že zdaj?
-
-[[1]] samo pokaže napako
-[[2]] en pojem
-[[3]] več čutil
-[[4]] za vse dijake
-[[5]] iz recikliranega
-
-Česar nima, poskusite dodati v naslednjem bloku.
-
-
-## SCAMPER
-
-_30 min · na papirju_
-
-**Rezultat:** ideja za fizično učilo.
-
-![Družabna igra](img/art_kocka.png)<!-- style="float:right; width:150px; margin:0 0 1rem 1.5rem" -->
-
-SCAMPER je sedem vprašanj, s katerimi obstoječo stvar spremenimo v novo. Najprej vadimo na nečem, kar že obstaja, potem uporabimo na svojem.
-
-**Izhodišče izberete sami:**
-
-- učilo, ki ga poznate ali uporabljate pri pouku,
-- družabna igra: Človek ne jezi se, Spomin, Activity, Uno, Jenga, šah …,
-- karkoli iz učilnice ali z zgodovinske prosojnice.
-
-!?[SCAMPER, 2 min, angleško](https://www.youtube.com/watch?v=M2I4PSdt7_8)<!-- style="max-width:560px" -->
-
-1. Izberita izhodišče in odgovorita na vseh sedem vprašanj, 10 minut.
-2. Enako naredite za svojo idejo: izbrano idejo ali drugo idejo z mešalnika, 15 minut.
-3. Odločite se, kakšno bo vaše fizično učilo, 5 minut.
-
-| Črka | Pomen             | Vprašanje                                       |
-| ---- | ----------------- | ----------------------------------------------- |
-| S    | Zamenjaj          | Kaj lahko zamenjam: material, vsebino, obliko?  |
-| C    | Združi            | S čim ga povežem: zvok, luč, QR koda?           |
-| A    | Prilagodi         | Kako ga prilagodim svojemu predmetu?            |
-| M    | Spremeni          | Večje, manjše, druge barve, več kosov?          |
-| P    | Uporabi drugače   | Za kaj drugega bi ga uporabil?                  |
-| E    | Odstrani          | Kaj izpustim, da ostane bistvo?                 |
-| R    | Obrni             | Kaj, če naredim obratno?                        |
-
-**Primer, Spomin:** pare slik zamenjaj s pari pojem in formula (S), na hrbtno stran dodaj QR kodo z razlago (C), velike kartice za ves razred na tabli (M).
-
-**Primer, Človek ne jezi se:** na polja dodaj vprašanja iz snovi (A), namesto kocke kolo z enotami (S), kdor odgovori narobe, gre nazaj (R).
-
-[List 5: SCAMPER (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/05_scamper.pdf)
-
-
-## Varnost
-
-_5 min_
-
-Preden se dotaknemo strojev:
+**Varnost:**
 
 1. Laser ne dela brez nadzora.
 2. Odsesavanje je vedno vklopljeno.
 3. Šoba 3D-tiskalnika je vroča, nad 200 °C.
 4. Ob ognju: pokrov zaprt, stroj ustavi, pokliči.
 
+![Kocka](img/art_kocka.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-## 3D-tisk
-
-_35 min_
-
-**Rezultat:** del učila v tiskalniku in datoteka STL.
-
-![Kocka](img/art_kocka.png)<!-- style="float:right; width:150px; margin:0 0 1rem 1.5rem" -->
-
-- 3D-tiskalnik po računalniškem modelu sloj za slojem zgradi predmet iz plastike.
-- Tisk traja dolgo, zato morajo biti modeli do odmora v tiskalniku.
+**3D-tiskalnik** po računalniškem modelu sloj za slojem zgradi predmet iz plastike. Majhen del je gotov v 20 minutah, večji v nekaj urah.
 
 !?[Kako deluje 3D-tisk, 2 min, angleško](https://www.youtube.com/watch?v=Vx0Z6LplaMU)<!-- style="max-width:560px" -->
 
-1. Najdite model na [Printables](https://www.printables.com) ali ga narišite v [Tinkercad](https://www.tinkercad.com).
-2. Model naj se natisne v največ 20 minutah. Tisk zažene vodja.
-3. STL shranite za stran učila.
-
-**Ne veste, kaj bi tiskali?** Kocka za vaš predmet, na 6 ploskvah besede, simboli ali formule.
-
-!?[Tinkercad za začetnike, 6 min, angleško](https://www.youtube.com/watch?v=lTeE7bIawPM)<!-- style="max-width:560px" -->
-
-
-## Odmor
-
-_15 min · nadaljujemo ob 10.50_
-
-
-## Laser in QR koda
-
-_40 min_
-
-**Rezultat:** vgravirana QR koda, ki odpre vašo aplikacijo ali zvezek.
-
-- Laserski rezalnik po risbi reže in gravira les, karton ali akril.
-- QR koda poveže fizično učilo z digitalnim: dijak jo skenira s telefonom.
+**Laserski rezalnik** po risbi reže in gravira les, karton ali akril. Rez traja nekaj minut.
 
 !?[Kako deluje laserski rez, 2 min, angleško](https://www.youtube.com/watch?v=SIjUVCho_xU)<!-- style="max-width:560px" -->
 
-1. Odprite predlogo za laser v Inkscapu.
-2. **Extensions → Render → Barcode → QR Code**.
-3. Prilepite povezavo do aplikacije ali zvezka.
-4. QR naj bo velik vsaj 25 mm.
-5. Kodo preizkusite s telefonom na zaslonu, šele nato režite. SVG shranite za stran učila.
+> **Ali ste vedeli?** Prvi laser je leta 1960 zgradil Theodore Maiman. Prvi 3D-tiskalnik je leta 1986 patentiral Chuck Hull. Šolam dostopni tiskalniki so prišli šele po letu 2009, ko je potekel patent za tisk s stopljeno nitko, ki ga uporablja tudi naš tiskalnik.
 
-Rez gre po vrsti, 3 minute na par. Kdor čaka, že dela prototip.
+V živo: od datoteke do izdelka.
 
 
-## Prototip
+## Načrt učila
 
-_45 min · na papirju_
+_30 min · vsak svoje_
 
-**Rezultat:** prototip, ki ga lahko primete, s QR kodo.
+![Pantograf](img/art_pantograf.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-![Tangram](img/art_tangram.png)<!-- style="float:right; width:150px; margin:0 0 1rem 1.5rem" -->
+**Rezultat:** skica, izbrana tehnika in datoteka za stroj.
 
-- Prototip ni končni izdelek. Pokaže, ali ideja deluje v roki.
-- Najprej karton in odpadni material.
-- Nato dodajte natisnjene in izrezane dele.
+**1. Ideja** · 10 min
 
-Na list 6 narišite skico in zapišite materiale. Jutri ju potrebujete za stran učila.
+Idejo z listka preoblikujte z dvema ali tremi vprašanji:
 
-[List 6: Prototip (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/06_prototip.pdf)
+| Vprašanje                                          |
+| -------------------------------------------------- |
+| Kaj lahko **zamenjam**: material, vsebino, obliko? |
+| S čim ga **povežem**: zvok, luč, QR koda?          |
+| Kaj **izpustim**, da ostane bistvo?                |
+| Kaj, če ga naredim **večjega** za ves razred?      |
+| Kako ga **uporabim drugače**, npr. kot igro?       |
 
+**Primer:** Spomin. Pare slik zamenjamo s pari pojem in formula. Na hrbtno stran dodamo QR kodo z razlago. Kartice povečamo za ves razred na tabli.
 
-## Pokaži in povej
+Navdih: [20 klasičnih učil](#37) za laser in 3D-tisk.
 
-_15 min_
+**2. Skica** · 10 min
 
-Vsak par 2 minuti: problem, učilo, QR koda. Ostali skenirajo in preizkusijo.
+Na papir narišite dve ali tri različice, z deli in materiali. Pri vsakem delu se odločite: karton, laser ali 3D-tisk.
 
-**Jutri:** prinesite fotografije, datoteki STL in SVG ter list 6.
+**3. Datoteka** · 10 min
 
+- **3D-tisk:** model poiščite na <img src="https://cdn.simpleicons.org/printables/3b82f6" alt="Printables" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> [Printables](https://www.printables.com) ali ga narišite v <img src="https://cdn.simpleicons.org/tinkercad/3b82f6" alt="Tinkercad" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> [Tinkercad](https://www.tinkercad.com). Tisk naj traja največ 20 minut. Zaženemo ga **do odmora**.
+- **Laser:** odprite predlogo v <img src="https://cdn.simpleicons.org/inkscape/3b82f6" alt="Inkscape" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> Inkscapu. QR kodo dodate z **Extensions → Render → Barcode → QR Code**. Prilepite povezavo do včerajšnjega učila. QR naj bo velik vsaj 25 mm, za dolgo povezavo do zvezka vsaj 35 mm. Preizkusite ga s telefonom na zaslonu, šele nato režite.
 
-# 3. dan: knjižnica in načrt
+STL in SVG shranite za knjižnico učil.
 
-| Ura   | Blok                         |
-| ----- | ---------------------------- |
-| 9.00  | Včeraj                       |
-| 9.10  | Kritični prijatelj           |
-| 9.30  | Spletna knjižnica učil       |
-| 9.45  | Priprava gradiva             |
-| 10.05 | Pisanje strani               |
-| 10.40 | Odmor                        |
-| 10.55 | Akcijski načrt               |
-| 11.45 | Oddaja                       |
-| 12.00 | Predstavitve                 |
-| 12.20 | Zaključek                    |
-
-**Danes:** iz vsega, kar imate, nastane stran učila. Vsak napiše še načrt, kako bo učilo izdelal z dijaki.
-
-
-## Včeraj
-
-_10 min_
-
-Prevzemite natisnjene dele in jih dodajte prototipu. Fotografirajte končan prototip.
-
-
-## Kritični prijatelj
-
-_20 min · na papirju_
-
-**Rezultat:** povratna informacija drugega para in ena izboljšava.
-
-Dva para se združita. Kdor učila ni delal, vidi, česar avtor ne vidi več.
-
-1. Par predstavi učilo, 3 minute. Drugi par ga preizkusi.
-2. Drugi par napiše po en stavek v vsako polje: **Všeč mi je … · Želim si … · Kaj če …?**
-3. Zamenjajta vlogi.
-4. Vsak par se odloči, kaj bo spremenil.
-
-[List 7: Kritični prijatelj (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/07_kriticni_prijatelj.pdf)
-
-
-## Spletna knjižnica učil
-
-_15 min_
-
-Učila iz projekta bodo zbrana v javni spletni knjižnici, v slovenščini, srbščini in angleščini. Vsako dobi svojo stran z enakimi razdelki, da ga lahko ponovi vsak učitelj.
-
-![Stran učila v knjižnici](img/shot_knjiznica.png)<!-- style="max-width:640px" -->
-
-- Na vrhu so podatki: predmet, letnik, šola, avtorji, materiali, orodja.
-- Spodaj so razdelki, vedno v istem vrstnem redu.
-- Datoteke za izdelavo (STL, SVG) se na strani pokažejo same, kot seznam za prenos.
-- Vrstica o sofinanciranju Erasmus+ je na vsaki strani samodejno, sami je ne pišete.
-
-| Razdelek                    | Vsebina                                         |
-| --------------------------- | ----------------------------------------------- |
-| Namen                       | kateri problem rešuje, kaj dijak zna po uporabi |
-| Materiali in orodja         | kaj potrebujete, kaj je reciklirano             |
-| Izdelava                    | koraki s fotografijami                          |
-| Uporaba pri pouku           | kako ga uporabite v uri                         |
-| Kako so sodelovali dijaki   | kaj so načrtovali, izdelali in preizkusili      |
-| Nadgradnje                  | ideje za naprej                                 |
-
-Stran je napisana v markdownu, enako kot vaš zvezek. Napiše jo AI iz vaših zapiskov, v slovenščini, srbščini in angleščini.
-
-
-## Priprava gradiva
-
-_20 min_
-
-**Rezultat:** mapa z vsem, kar stran potrebuje.
-
-Na računalniku naredite mapo `priimek-ucilo` in vanjo zložite:
-
-```
-priimek-ucilo/
-   index.sl.md      (nastanejo v naslednjem bloku)
-   index.sr.md
-   index.en.md
-   slike/
-      naslovna.jpg
-      korak-1.jpg
-      korak-2.jpg
-   datoteke/
-      model.stl
-      rezanje.svg
-```
-
-1. Izberite eno naslovno fotografijo in eno za vsak korak izdelave.
-2. Preimenujte jih: `naslovna.jpg`, `korak-1.jpg`, `korak-2.jpg` …
-3. Dodajte STL in SVG.
-4. V svojem repozitoriju odprite `opis.md` in ga kopirajte. Potrebovali ga boste v naslednjem bloku.
-
-
-## Pisanje strani
-
-_35 min_
-
-**Rezultat:** stran v treh jezikih: `index.sl.md`, `index.sr.md`, `index.en.md`.
-
-Stran napiše AI iz vaših podatkov. Vaša naloga je preveriti, ali je vse res.
-
-1. Kopirajte prvi poziv. Prilepite `opis.md` in razdelek Za učitelja iz zvezka. Dopolnite seznam DOPOLNI.
-2. Pošljite AI. Preberite rezultat: kar ni res, zbrišite; dopolnite mesta `[manjka]`.
-3. Rezultat shranite kot `index.sl.md` v mapo `priimek-ucilo`.
-4. Z drugim pozivom ga AI prevede v srbščino in angleščino. Shranite `index.sr.md` in `index.en.md`.
-5. Partner iz Niša prebere srbski prevod in popravi, kar ne zveni prav.
-
-**Poziv 1: stran v slovenščini**
-
-``` text
-Izpolni predlogo strani učila s spodnjimi podatki.
-Stran opisuje fizično učilo. Aplikacijo in zvezek omeni pri Uporabi pri pouku.
-Uporabi samo te podatke, ne izmišljuj. Kjer podatka ni, napiši [manjka].
-Kratki stavki, preprost jezik, slovensko.
-Pri Izdelavi oštevilči korake in pod vsakega dodaj ![Korak N](slike/korak-N.jpg).
-Vrni samo izpolnjeno predlogo, brez razlage.
-
-OPIS UČILA (opis.md):
-[prilepi]
-
-ZA UČITELJA (iz delovnega zvezka):
-[prilepi]
-
-DOPOLNI:
-- Avtorja in šola: [ ]
-- En stavek za kartico v knjižnici: [kaj je in česa se dijak nauči]
-- Čas izdelave: [npr. 4 šolske ure]
-- Zahtevnost: [lahko / srednje / zahtevno]
-- Materiali, označi reciklirane: [ ]
-- Orodja: [laser, 3D-tisk, karton …]
-- Koraki izdelave: [1. … 2. … 3. …]
-- Kako bodo sodelovali dijaki: [ ]
-- Kaj bomo spremenili po kritičnem prijatelju: [ ]
-- Povezava do aplikacije: [ ]
-- Povezava do zvezka: [ ]
-
-PREDLOGA:
----
-title: ""
-opis: ""
-avtorji: []
-sola: ""
-predmet: ""
-letnik: ""
-cas_izdelave: ""
-tezavnost: ""
-materiali: []
-reciklirano: true
-orodja: []
-naslovna: "slike/naslovna.jpg"
-aplikacija: ""
-zvezek: ""
-licenca: "CC BY-SA 4.0"
----
-
-## Namen
-## Materiali in orodja
-## Izdelava
-## Uporaba pri pouku
-## Kako so sodelovali dijaki
-## Nadgradnje
-```
-
-**Poziv 2: prevod v srbščino in angleščino**
-
-``` text
-Prevedi spodnjo stran učila v srbščino (latinica, ekavica) in v angleščino.
-Vrni dve ločeni datoteki: najprej index.sr.md, nato index.en.md.
-
-Pravila:
-- Oznak na vrhu (title:, opis:, predmet: …) ne prevajaj, prevedi samo vrednosti.
-- Poti do slik (slike/...), povezave ter imena oseb in šol pusti enake.
-- Naslove razdelkov prevedi tako:
-  srbsko: Svrha, Materijali i alati, Izrada, Upotreba u nastavi,
-          Kako su učestvovali učenici, Nadogradnje
-  angleško: Purpose, Materials and tools, How to make it, Use in class,
-            How students took part, Ideas for later
-- Ničesar ne dodajaj.
-
-[prilepi index.sl.md]
-```
-
-Raje najprej na papir? [List 8: Stran učila (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/08_stran_ucila.pdf)
+**Hitra ideja:** kocka z besedami, simboli ali formulami iz vašega predmeta.
 
 
 ## Odmor
 
-_15 min · nadaljujemo ob 10.55_
+_15 min · nadaljujemo ob 10.45_
 
 
-## Akcijski načrt
+## Prototipi
 
-_50 min · vsak učitelj svojega · na papirju_
+_50 min · vsak svoje_
 
-**Rezultat:** vaš načrt, kako boste do junija 2027 učilo izdelali z dijaki. To je obvezen rezultat projekta.
+**Rezultat:** eden ali več prototipov, najboljši s QR kodo.
 
-Do zdaj ste učilo naredili vi. V projektu ga naredijo dijaki. Načrt pove, kdaj, s kom in kako.
+![Tangram](img/art_tangram.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-Prvih 15 minut dokončajte stran, nato pišite načrt.
+- Prototip pokaže, ali ideja deluje v roki. Več hitrih prototipov pove več kot en dodelan.
+- Iz kartona dve ali tri različice iste ideje ali druga ideja z listka.
+- Najboljši dobi izrezane in natisnjene dele ter QR kodo.
+- Laser po vrsti, 3 minute na osebo.
 
-1. Predmet, letnik, število dijakov in ekip.
-2. Katero učilo bodo izdelali dijaki in kaj se pri tem naučijo.
-3. Kaj delate vsak mesec od novembra do junija.
-4. Materiali, najprej reciklirani.
-5. Kdaj ga preizkusite v razredu.
-6. Kako boste dijake vprašali po motivaciji.
-
-| Mesec    | Primer vrstice                                          |
-| -------- | ------------------------------------------------------- |
-| november | predstavim projekt, dijaki v ekipah iščejo bolečine     |
-| december | mešalnik idej in izbira ideje, prvi prototip iz kartona |
-
-List oddate vodji.
-
-[List 9: Akcijski načrt (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/09_akcijski_nacrt.pdf)
+**Preizkus:** partner vzame prototipe v roke brez vaših navodil. Kateri deluje? Ali ve, kaj naj počne?
 
 
-## Oddaja
+## Kriteriji za oceno učila
 
-_15 min_
+_25 min · skupaj_
 
-V skupno mapo v Teamsu naložite mapo `priimek-ucilo`:
+![Galtonova deska](img/art_galton.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-```
-priimek-ucilo/
-   index.sl.md
-   index.sr.md
-   index.en.md
-   slike/
-   datoteke/
-```
+**Rezultat:** skupni kriteriji za oceno učil.
 
-- [ ] `index.sl.md`, `index.sr.md` in `index.en.md`, brez oznak `[manjka]`
-- [ ] srbski prevod je prebral partner iz Niša
-- [ ] izpolnjeni `opis`, `aplikacija` in `zvezek` na vrhu strani
-- [ ] naslovna fotografija in fotografije korakov
-- [ ] STL in SVG
-- [ ] akcijski načrt oddan
+Izhodišče:
 
-[List 10: Oddaja (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/10_markdown_oddaja.pdf)
+| Kriterij                  | Vprašanje                                                       |
+| ------------------------- | --------------------------------------------------------------- |
+| povezava z učnim ciljem   | Ali dijak po uporabi zna to, kar piše v cilju?                  |
+| didaktična vrednost       | Ali se z njim nauči več ali lažje kot brez njega?               |
+| funkcionalnost            | Ali deluje vsakič, brez pomoči učitelja?                        |
+| varnost                   | Ali je varno: robovi, majhni deli, elektrika, vročina?          |
+| trajnost                  | Iz česa je, koliko materiala porabi, koliko odpadkov nastane?   |
+| ponovna uporaba           | Ali ga lahko uporabi naslednji razred ali drug učitelj?         |
+
+1. **V paru,** 5 min: kateri kriterij je za vaš predmet najpomembnejši? Kaj manjka? Projekt posebej poudarja vključevanje: ali učilo lahko uporabi tudi dijak, ki slabše bere, slabše vidi ali ne govori jezika?
+2. **Skupaj,** 10 min: vsak par predlaga eno spremembo. Zapišemo končno tabelo.
+3. **Lestvica:** 0 ne, 1 delno, 2 da.
+
+**Kje so dijaki?** Učilo najbolje preizkusijo dijaki, ki ga niso delali, z istimi kriteriji.
+
+**V akcijski načrt zapišite eno vrstico:** kako bodo vaši dijaki izdelali in preizkusili učilo in kdaj.
+
+**Jutri:** dokončate učilo in pošljete gradivo za knjižnico.
+
+
+# 3. dan: ideje in načrt
+
+| Ura   | Blok                           |
+| ----- | ------------------------------ |
+| 9.00  | Včeraj in danes                |
+| 9.10  | Ocena po kriterijih            |
+| 9.40  | Dokončanje in gradivo          |
+| 10.20 | Odmor                          |
+| 10.35 | Banka idej za leto             |
+| 11.00 | Z dijaki skozi leto            |
+| 11.15 | Predstavitve                   |
+| 11.30 | Dokumenti                      |
+
+**Danes odnesete:** dokončano učilo, banko idej in akcijski načrt.
+
+
+## Včeraj in danes
+
+_10 min_
+
+Prevzemite natisnjene dele.
+
+
+## Ocena po kriterijih
+
+_30 min · v četverici, Kranj z Nišem_
+
+**Rezultat:** ocena vašega učila in ena izboljšava.
+
+Kdor učila ni delal, vidi, česar avtor ne vidi več.
+
+1. Eden pokaže svoje učilo, digitalno in fizično, 3 minute. Ne razlaga, ostali preizkušajo.
+2. Ostali ocenijo po kriterijih s 0, 1 ali 2 in povedo po en stavek: **Všeč mi je … · Želim si … · Kaj če …?**
+3. Naslednji.
+4. Vsak se odloči za eno izboljšavo.
+
+Ocena učila, ki ga preizkušate (0 ne, 1 delno, 2 da):
+
+[(0)(1)(2)]
+[         ] povezava z učnim ciljem
+[         ] didaktična vrednost
+[         ] funkcionalnost
+[         ] varnost
+[         ] trajnost
+[         ] ponovna uporaba
+
+
+## Dokončanje in gradivo za knjižnico
+
+_40 min · vsak svoje_
+
+**Rezultat:** dokončano učilo in mail z gradivom za knjižnico.
+
+**1. Izboljšava** · 20 min
+
+Izboljšava iz ocene. Nato fotografije: naslovna, po ena za vsak korak izdelave in ostali prototipi.
+
+**2. Mail** · 20 min
+
+Na **luka.colaric@sckr.si**, zadeva _Učilo: priimek, naslov učila_. V svojem jeziku, v alinejah je dovolj.
+
+- ime, šola, predmet in letnik,
+- kartica ideje: problem, cilj, ideja,
+- materiali in orodja, kaj je reciklirano,
+- koraki izdelave,
+- kako ga uporabite pri pouku in kako bodo sodelovali dijaki,
+- povezava do digitalnega učila,
+- priponke: fotografije, STL in SVG.
+
+Iz tega pripravim stran v [knjižnici učil](https://pfyber.github.io/DidLib/), v slovenščini, srbščini in angleščini.
+
+![Knjižnica učil](img/shot_knjiznica.png)<!-- style="max-width:600px" -->
+
+
+## Odmor
+
+_15 min · nadaljujemo ob 10.35_
+
+
+## Banka idej za leto
+
+_25 min · vsak zase, nato skupaj_
+
+![Llullov krog](img/art_llull.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
+**Rezultat:** 3 do 5 idej za učila, ki jih lahko vaši dijaki naredijo do junija.
+
+Do junija bo na vsaki šoli deset učil. Llullov krog z začetka 14. stoletja je bil prav to: stroj za kombiniranje idej.
+
+**1. Vsak zase** · 10 min
+
+Za vsako idejo en listek: **problem → vrsta učila → digitalno, fizično ali oboje.**
+
+Kje iskati:
+
+- tabela [Dijaki … → vrsta učila](#10),
+- [20 klasičnih učil](#37),
+- listki z ostalimi idejami iz prvega dne.
+
+Dobra kombinacija: predmet v roki in nekaj na zaslonu.
+
+| V roki                         | Na zaslonu                              | Primer                              |
+| ------------------------------ | --------------------------------------- | ----------------------------------- |
+| kartice za spomin              | QR koda z razlago na hrbtni strani      | pojem in formula                    |
+| ploščica z vezjem              | simulator istega vezja                  | Ohmov zakon                         |
+| zobniški par iz 3D-tiskalnika  | zvezek z nalogami o prestavah           | prestavno razmerje                  |
+| časovnica na vrvici            | kviz z letnicami                        | zgodovina                           |
+| kocka s simboli                | aplikacija, ki preveri odgovor          | kemijski elementi                   |
+
+Moje ideje:
+
+[[___ ___ ___ ___]]
+
+**2. Skupaj** · 10 min
+
+Listki na steno, po predmetih. Pika na ideje, ki bi jih prevzeli. Ideje so skupne.
+
+**3. Izbira** · 5 min
+
+Ideja, s katero začnete z dijaki, gre v akcijski načrt.
+
+
+## Z dijaki skozi leto
+
+_15 min · pogovor_
+
+![Logo želva](img/art_zelva.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
+V projektu učilo naredijo dijaki, po istih korakih.
+
+| Kar ste delali vi            | Kar bodo delali dijaki                        | Primer, kdaj   |
+| ---------------------------- | --------------------------------------------- | -------------- |
+| cilj                         | učitelj postavi cilj in ga razloži            | november       |
+| problem in ideje             | v ekipah iščejo, kaj jim je težko, in ideje   | november       |
+| kartica ideje                | izberejo idejo in jo opišejo                  | december       |
+| digitalno učilo z AI         | izdelajo aplikacijo ali zvezek                | januar         |
+| načrt in prototipi           | skice, karton, nato laser in 3D-tisk          | feb – april    |
+| ocena po kriterijih          | učilo preizkusijo sošolci                     | maj            |
+| gradivo za knjižnico         | fotografije in opis za stran v knjižnici      | junij          |
+|                              | predstavitev in tekmovanje v Nišu             | oktober 2027   |
+
+> **Ali ste vedeli?** Ljudje bolj cenijo stvari, ki so jih sestavili sami, tudi če so narejene slabše. Raziskovalci so to poimenovali učinek IKEA (Norton, Mochon in Ariely, 2012). Tudi to, kar si izmislimo sami, si zapomnimo bolje kot to, kar preberemo (Slamecka in Graf, 1978).
+
+**Za pogovor:**
+
+- Kaj v tej tabeli naredi učitelj in kaj dijak?
+- Koliko dijakov je v ekipi in kdo kaj dela?
+- Kako boste vedeli, da učilo deluje?
 
 
 ## Predstavitve
 
-_20 min_
+_15 min_
 
-Vsak par 3 minute: problem, učilo v roki, kako ga bodo izdelali dijaki. Nato eno vprašanje iz publike.
-
-
-## Zaključek
-
-_10 min_
+Vsak 1 minuta: cilj, učilo v roki in ideja iz banke idej, s katero začne z dijaki.
 
 | Kdaj      | Kaj                               |
 | --------- | --------------------------------- |
@@ -932,30 +872,48 @@ _10 min_
 | jun 2027  | 10 učil na šolo                   |
 | okt 2027  | predstavitev in tekmovanje v Nišu |
 
-Repozitorij ostane vaš. Z enakimi pozivi naredite zvezek in aplikacijo za katero koli temo.
+**Kaj ostane po delavnici:**
 
-1. **Vprašalnik** izpolnite na papirju, anonimno, in ga oddajte vodji.
-2. Skupinska fotografija.
+- ta tečaj, na isti povezavi, s pozivi za AI v prilogah,
+- vaš repozitorij z učilom,
+- [knjižnica učil](https://pfyber.github.io/DidLib/), ki bo do junija rasla,
+- banka idej in kolegi z obeh šol.
 
-[List 12: Vprašalnik (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/12_vprasalnik.pdf)
+
+## Dokumenti
+
+_30 min · vsak zase_
+
+Kdor konča, je prost.
+
+**1. Akcijski načrt** · 20 min · vsak učitelj svojega
+
+Obvezen del projekta.
+
+1. Predmet, letnik, število dijakov in ekip.
+2. Učni cilj.
+3. Učilo iz banke idej: digitalno, fizično ali oboje.
+4. Kdo kaj dela: dijaki in vi.
+5. Časovnica od novembra do junija.
+6. Materiali in stroji, najprej reciklirani.
+7. Preizkus v razredu: kdaj, kdo, po katerih kriterijih.
+8. Kaj potrebujete: pomoč, termin v makerspaceu, material.
+
+[Akcijski načrt (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/09_akcijski_nacrt.pdf)
+
+**2. Vprašalnik** · 10 min · anonimno, na papirju
+
+[Vprašalnik (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/12_vprasalnik.pdf)
+
+Oba lista oddate meni. Hvala!
 
 
 # Priloge
 
 
-## Pozivi za AI
-
-| Poziv           | Kdaj       | Kaj vstavite                         | Kaj dobite                        |
-| --------------- | ---------- | ------------------------------------ | --------------------------------- |
-| Aplikacija      | 1. dan     | ideja in opis učila (list 3)         | `index.html` in Opis za učitelje  |
-| Delovni zvezek  | 1. dan     | stran iz učbenika ali delovni list   | `README.md` z razdelkom Za učitelja |
-| Stran učila     | 3. dan     | `opis.md`, Za učitelja, nove podatke | `index.sl.md` za knjižnico        |
-| Prevod strani   | 3. dan     | `index.sl.md`                        | `index.sr.md` in `index.en.md`    |
-
-**Pravila za delo z AI:** konkreten opis, ena sprememba naenkrat, dejstva preverite sami, kar ni res, zbrišite.
-
-
 ## 20 klasičnih učil za navdih
+
+Vsa so stara več desetletij ali stoletij in vsa jih lahko izdelate v makerspaceu.
 
 | 1 | 7 | 14 | 16 | 17 | 20 |
 | - | - | -- | -- | -- | -- |
@@ -984,33 +942,22 @@ Repozitorij ostane vaš. Z enakimi pozivi naredite zvezek in aplikacijo za kater
 | 19 | Vesalijeva anatomija           | 1543       | plasti telesa                | laser, papir      |
 | 20 | Séguinova deska                | 1840-a     | oblike, vključevanje         | laser             |
 
-[List 11 za tisk (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/11_20_klasicnih_ucil.pdf)
 
+## Pozivi za AI
 
-## Delovni listi
+| Poziv            | Kdaj       | Kaj vstavite                         | Kaj dobite                          |
+| ---------------- | ---------- | ------------------------------------ | ----------------------------------- |
+| Aplikacija       | 1. dan     | kartica ideje                        | `index.html` in Opis za učitelje    |
+| Digitalni zvezek | 1. dan     | stran iz učbenika ali delovni list   | `README.md` z razdelkom Za učitelja |
 
-| List | Kdaj    | PDF                                                                                                       |
-| ---- | ------- | --------------------------------------------------------------------------------------------------------- |
-| 1    | 1. dan  | [Iskanje idej](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/01_iskanje_idej.pdf)             |
-| 2    | 1. dan  | [Mešalnik idej](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/02_mesalnik_idej.pdf)           |
-| 3    | 1. dan  | [Opis za AI](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/03_opis_za_ai.pdf)                 |
-| 4    | 1. dan  | [GitHub Pages](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/04_github_pages.pdf)             |
-| 5    | 2. dan  | [SCAMPER](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/05_scamper.pdf)                       |
-| 6    | 2. dan  | [Prototip](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/06_prototip.pdf)                     |
-| 7    | 3. dan  | [Kritični prijatelj](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/07_kriticni_prijatelj.pdf) |
-| 8    | 3. dan  | [Stran učila](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/08_stran_ucila.pdf)               |
-| 9    | 3. dan  | [Akcijski načrt](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/09_akcijski_nacrt.pdf)         |
-| 10   | 3. dan  | [Markdown in oddaja](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/10_markdown_oddaja.pdf)    |
-| 11   | priloga | [20 klasičnih učil](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/11_20_klasicnih_ucil.pdf)   |
-| 12   | 3. dan  | [Vprašalnik](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/12_vprasalnik.pdf)                 |
-
-[Vsi listi v enem PDF](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/00_vsi_delovni_listi.pdf)
+**Pravila za delo z AI:** konkreten opis, ena sprememba naenkrat, dejstva preverite sami, kar ni res, zbrišite.
 
 
 ## O tečaju
 
 Erasmus+ KA210-VET MAKE&LEARN · ŠC Kranj · ETŠ Mija Stanimirović
-Sofinancira Evropska unija.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija.
 
 Ta tečaj je odprt (CC BY-SA 4.0). Lahko ga kopirate, prevedete in prilagodite.
 
