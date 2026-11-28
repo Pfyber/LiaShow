@@ -308,36 +308,46 @@ Zadnja dva sta v knjižnici učil: [Generator frekvence](https://pfyber.github.i
 
 ### A: spletna aplikacija
 
-Kopirajte, izpolnite in pošljite AI. Točke 1, 3 in 4 prepišete s kartice ideje. Najpomembnejša je točka 7: pravi seznam vprašanj ali pojmov, ne samo tema.
+Ničesar vam ni treba izpolnjevati. Prilepite samo svojo kartico ideje, ostalo vas vpraša AI.
+
+1. Kopirajte poziv.
+2. Na označena mesta prilepite problem, cilj in idejo s kartice ter vpišite predmet.
+3. Pošljite in odgovarjajte na vprašanja AI.
 
 ``` text
-Naredi spletno učilo po tem opisu.
+Sem učitelj. Pomagaj mi narediti preprosto spletno učilo za dijake.
 
-1. Ideja v treh stavkih: [kaj je, kaj dijak počne, česa se nauči]
-2. Naslov: [ ]
-3. Predmet in letnik: [ ]
-4. Učni cilj, po uporabi dijak zna: [ ]
-5. Vrsta: [kviz / razvrščanje / pari / kartice / spomin / časovnica /
-   klik na sliko / simulacija / sestavljanje stavkov]
-6. Kaj dijak počne, korak za korakom: [ ]
-7. Vsebina, moj seznam vprašanj ali pojmov: [ ]
-8. Kaj vidi dijak, ko je pravilno in ko napačno: [ ]
-9. Videz in jezik: [barve, veliki gumbi, velika pisava, slovensko ali srpsko]
+Predmet in letnik:
 
-Tehnična pravila:
-- Ena sama datoteka index.html (HTML, CSS in JS v njej).
-- Brez prijave, brez strežnika, brez zunanjih podatkov.
-- Deluje na telefonu, računalniku in interaktivni tabli.
-- Vsa vsebina v enem preglednem seznamu na vrhu kode.
-- Preden napišeš kodo, mi postavi največ 3 vprašanja.
+Problem:
 
-Ko je koda gotova, posebej napiši "Opis za učitelje" v treh stavkih:
-kaj aplikacija dela, kako jo uporabim v razredu, kaj dijak pri tem vadi.
+Cilj:
+
+Ideja:
+
+Preden začneš, mi postavi največ 5 kratkih vprašanj, eno za drugim.
+Vprašaj me tudi, katera vprašanja, pojme ali primere naj učilo vsebuje.
+Če jih nimam, predlagaj 10 in počakaj, da jih preverim.
+
+Ko imaš vse, naredi učilo:
+- ena sama datoteka index.html, ki deluje brez interneta,
+- deluje na telefonu, računalniku in interaktivni tabli,
+- veliki gumbi, velika pisava, jasne barve,
+- dijak takoj vidi, ali je prav, in zakaj,
+- vsa vsebina je v enem seznamu na vrhu kode, da jo lahko spremenim sam,
+- jezik učila: slovenščina.
+
+Na koncu napiši še "Opis za učitelje" v treh stavkih:
+kaj učilo dela, kako ga uporabim v razredu, kaj dijak pri tem vadi.
 ```
 
-1. Odgovorite na vprašanja AI.
-2. Preizkusite aplikacijo v predogledu AI. Če ga ni, kodo shranite kot `index.html` in jo odprite z dvoklikom.
-3. Igrajte kot dijak. Ali po uporabi zna to, kar piše v cilju?
+Za učilo v srbščini v zadnji vrstici pravil napišite _srbščina_.
+
+**Ko je učilo narejeno:**
+
+1. Preizkusite ga v predogledu AI. Če predogleda ni, kodo shranite kot `index.html` in jo odprite z dvoklikom.
+2. Igrajte kot dijak. Ali po uporabi zna to, kar piše v cilju?
+3. Popravljajte z navadnimi stavki: »Gumbi naj bodo večji.« »Dodaj še pet vprašanj.« »Spremeni samo barvo, ostalo pusti.«
 
 
 ### B: digitalni zvezek
