@@ -26,7 +26,7 @@ img/               line-art illustrations (art_*.png), guessing-game photos (fot
                    app screenshots (shot_*.png / .jpg)
 delovni-listi/     only the two sheets still used: 09_akcijski_nacrt (PDF + HTML source, print with Edge headless)
                    and 12_vprasalnik. Both bilingual sl/sr.
-arhiv/             the first workshop version (v1.4, Oct 2026): README.md, README.sr.md, vodja.md, predloga/,
+arhiv/             the first workshop version (v1.4, Oct 2026): README.md, vodja.md, predloga/,
                    delovni-listi/ 00–08, 10, 11. Kept for reference; links inside point to ../img and arhiv/delovni-listi.
 CLAUDE.md          this file
 ```

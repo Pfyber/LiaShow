@@ -7,7 +7,6 @@ comment:  MAKE&LEARN. Usposabljanje učiteljev, 28.–30. 10. 2026, ŠC Kranj, M
           Ta tečaj je hkrati primer: vse, kar vidite, je en sam markdown v LiaScriptu.
 logo:     ../img/art_tangram.png
 tags:     MAKE&LEARN, Erasmus+, učila, LiaScript
-translation: Srpski  README.sr.md
 -->
 
 # Od ideje do učila
@@ -17,10 +16,6 @@ translation: Srpski  README.sr.md
 
 V treh dneh v paru razvijete eno učilo za svoj predmet. Programiranje ni potrebno.
 
-**Slovenščina** · [Srpski](https://liascript.github.io/course/?https://raw.githubusercontent.com/Pfyber/LiaShow/main/arhiv/README.sr.md)
-
-![](../img/art_abak.png)<!-- style="width:120px" -->
-![](../img/art_kocka.png)<!-- style="width:120px" -->
 
 
 # 1. dan: od ideje do aplikacije
