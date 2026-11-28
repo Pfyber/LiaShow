@@ -237,7 +237,7 @@ Naša ideja:
 
 [[___ ___ ___]]
 
-Ostale ideje na listek. Za več idej: [Mešalnik idej](#37).
+Ostale ideje na listek.
 
 
 ### 4. Preverba
@@ -652,7 +652,7 @@ Idejo z listka preoblikujte z dvema ali tremi vprašanji:
 
 **Primer:** Spomin. Pare slik zamenjamo s pari pojem in formula. Na hrbtno stran dodamo QR kodo z razlago. Kartice povečamo za ves razred na tabli.
 
-Navdih: [20 klasičnih učil](#38) za laser in 3D-tisk.
+Navdih: [20 klasičnih učil](#37) za laser in 3D-tisk.
 
 **2. Skica** · 10 min
 
@@ -875,8 +875,7 @@ Za vsako idejo en listek: **problem → vrsta učila → digitalno, fizično ali
 Kje iskati:
 
 - tabela [Dijaki … → vrsta učila](#10),
-- [20 klasičnih učil](#38), ki jih lahko izdelate danes,
-- [Mešalnik idej](#37),
+- [20 klasičnih učil](#37), ki jih lahko izdelate danes,
 - listki z ostalimi idejami iz prvega dne.
 
 Dobra kombinacija: predmet v roki in nekaj na zaslonu.
@@ -977,57 +976,6 @@ Oba lista oddate meni. Hvala!
 
 
 # Priloge
-
-
-## Mešalnik idej
-
-_kadar se zatakne · v paru_
-
-![Skice idej](img/art_crazy8.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
-
-**Premešaj** da obliko igre in zasuk.
-
-<script input="button" input-always-active>
-var oblike = [
-  ["Milijonar", "4 odgovori, vsako vprašanje malo težje, ena pomoč"],
-  ["Escape room", "pravi odgovori odklepajo ključavnice do izhoda"],
-  ["Spomin", "obračaj kartice in poišči pare, ki spadajo skupaj"],
-  ["Simulator", "premikaj drsnike in opazuj, kaj se zgodi"],
-  ["Detektiv", "na sliki, v vezju ali v izračunu se skriva napaka"],
-  ["Sestavljanka", "povleci dele na pravo mesto ali v pravi vrstni red"]
-];
-var zasuki = [
-  ["Proti uri", "samo 60 sekund", "Kaj, če ima dijak samo 60 sekund?"],
-  ["Brez besed", "samo slike, simboli in zvok", "Kaj, če ni besedila, samo slike, simboli in zvok?"],
-  ["Ves razred", "vsi skupaj na tabli", "Kaj, če igra ves razred skupaj na tabli?"],
-  ["Stopnje", "vsaka stopnja malo težja", "Kaj, če je vsaka stopnja malo težja, kot v igrici?"],
-  ["Iz poklica", "naloga iz resničnega dela", "Kaj, če je naloga iz resničnega dela v poklicu?"],
-  ["Dijak je učitelj", "dijak sestavi nalogo za sošolca", "Kaj, če dijak na koncu sam sestavi nalogo za sošolca?"]
-];
-var o = oblike[Math.floor(Math.random() * oblike.length)];
-var z = zasuki[Math.floor(Math.random() * zasuki.length)];
-var card = "display:inline-block; vertical-align:top; width:270px; padding:14px 18px; margin:6px; border:1px solid #1f4fd1; border-radius:10px; background:#fff";
-var big = "display:block; font-size:24px; font-weight:600; margin-bottom:4px; color:#1a1a1a";
-var small = "display:block; font-size:16px; line-height:1.35; color:#5b6270";
-setTimeout(function () {
-  var el = document.getElementById("mesalnik");
-  if (el) {
-    el.innerHTML = '<span style="' + card + '"><span style="' + big + '">' + o[0] + '</span><span style="' + small + '">' + o[1] + '</span></span>'
-      + '<span style="display:inline-block; font-size:26px; margin:26px 4px 0; color:#5b6270; vertical-align:top">+</span>'
-      + '<span style="' + card + '"><span style="' + big + '">' + z[0] + '</span><span style="' + small + '">' + z[1] + '</span></span>'
-      + '<p style="margin:14px 6px 0; font-size:19px; line-height:1.45"><b>Kako bi vaša tema delovala kot ' + o[0].toLowerCase() + '?</b><br>' + z[2] + '</p>';
-  }
-}, 50);
-"Premešaj"
-</script>
-
-<div id="mesalnik" style="margin:8px 0 24px; min-height:190px"></div>
-
-| Premešaj, primer Ohmov zakon      | Ideja                                                                 |
-| --------------------------------- | --------------------------------------------------------------------- |
-| Escape room + Proti uri           | tri ključavnice, za vsako izračunaj tok, vse v 60 sekundah            |
-| Simulator + Stopnje               | najprej ena žarnica, nato dve zaporedno, nato vzporedno               |
-| Detektiv + Iz poklica             | električar je izbral napačen upor in LED je pregorela; poišči napako  |
 
 
 ## 20 klasičnih učil za navdih

@@ -47,7 +47,7 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 
 **Kviz o ciljih:** pravilni so izračuna, pretvori, razvrsti. Spozna in razume nista preverljiva.
 
-**Od problema do ideje.** Najpogostejša napaka je problem, ki je samo tema (»ulomki«). Vprašaj: »Kaj točno naredijo narobe?« Tabela vrst učil je glavno orodje, mešalnik samo za tiste, ki obstanejo.
+**Od problema do ideje.** Najpogostejša napaka je problem, ki je samo tema (»ulomki«). Vprašaj: »Kaj točno naredijo narobe?« Glavno orodje je tabela vrst učil.
 
 **Izdelava.** Najpogostejši napaki: točka 7 poziva je prazna ali splošna, in preveč sprememb naenkrat. Kdor ima zvezek (B), ne potrebuje Pages.
 
