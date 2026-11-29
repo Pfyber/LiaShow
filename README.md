@@ -158,7 +158,6 @@ Učilo je pogosto manjkajoči korak med konkretnim in abstraktnim.
 
 _35 min · vsak svojo kartico_
 
-
 **Rezultat:** kartica ideje: problem, cilj, ideja.
 
 |             | Primer: elektrotehnika, 2. letnik                                                                     |
@@ -167,20 +166,7 @@ _35 min · vsak svojo kartico_
 | **Cilj**    | Po uporabi dijak zna napovedati, kako se tok spremeni, ko povečamo upor.                              |
 | **Ideja**   | Simulator vezja z drsnikom za upor. Dijak premika drsnik in opazuje tok in žarnico. Nauči se, da večji upor pomeni manjši tok. |
 
-Koraki:
-
-| Korak         | Čas    | Vprašanje                                  |
-| ------------- | ------ | ------------------------------------------ |
-| 1. Problem    | 10 min | Kje točno se dijaki zataknejo?             |
-| 2. Cilj       | 5 min  | Kaj dijak zna po uporabi?                  |
-| 3. Ideja      | 15 min | Katera vrsta učila pomaga pri tej težavi?  |
-| 4. Preverba   | 5 min  | Je digitalno res prava izbira?             |
-
-
-
-### 1. Problem
-
-_10 min_
+**1. Problem** · 10 min
 
 Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
@@ -193,12 +179,7 @@ Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
 **Vprašanje:** Kje v uri se zatakne? 
 
-
-
-
-### 2. Cilj
-
-_5 min_
+**2. Cilj** · 5 min
 
 Vzemite cilj iz učnega načrta ali kataloga znanja, ki sodi k vašemu problemu, in ga zožite.
 
@@ -210,10 +191,7 @@ Vzemite cilj iz učnega načrta ali kataloga znanja, ki sodi k vašemu problemu,
 
 **Preizkus cilja:** kako bi v petih minutah preverili, ali ga dijak zna? Če ne veste, je cilj preširok ali premalo konkreten.
 
-
-### 3. Ideja
-
-_15 min_
+**3. Ideja** · 15 min
 
 Nekaj predlogov glede na problem.
 
@@ -233,11 +211,7 @@ Idejo opišite v treh stavkih:
 2. **Kaj dijak počne** z njim?
 3. **Česa se nauči?**
 
-
-
-### 4. Preveri digitalno idejo
-
-_5 min_
+**4. Preveri digitalno idejo** · 5 min
 
 Kaj drži za vašo idejo?
 

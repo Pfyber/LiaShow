@@ -39,7 +39,7 @@ Akcijski načrt pišemo skupaj na koncu 3. dne. List 9 razdeliš takrat.
 | 9.00  | Dobrodošli in projekt      | tabela treh dni, projekt v dveh minutah                  |
 | 9.10  | Spoznavanje                | začneš ti; partnerji Kranj z Nišem, sorodni predmeti     |
 | 9.25  | Kakovostno učilo           | kviz o ciljih skupaj, nato pogovor                       |
-| 9.50  | Od problema do ideje       | štiri podstrani, ena za drugo, na projektorju            |
+| 9.50  | Od problema do ideje       | ena prosojnica, štirje koraki po vrsti                   |
 | 10.25 | Odmor                      | preveri, da so vsi v GitHubu                             |
 | 10.40 | Izdelava digitalnega učila | hodiš med pari                                           |
 | 11.30 | Objava                     | skupaj na projektorju, korak za korakom                  |
