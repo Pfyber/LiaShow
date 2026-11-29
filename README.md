@@ -33,7 +33,6 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 
 - Vsak učitelj ima svoj učni cilj in na koncu svoje učilo. Prototipov je lahko več.
 - Kodo napiše AI, osnova je vaša.
-- **Akcijski načrt** (na papirju) nastaja sproti, vsak dan ena vrstica.
 
 **Potrebujete:** prenosnik, <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
 
@@ -51,7 +50,7 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 | 11.30 | Objava                         |
 | 11.50 | Zaključek dneva                |
 
-**Danešnji plan:**  idejo in delujoče digitalno učilo na spletu.
+**Danes:** učni cilj, ideja in delujoče digitalno učilo na spletu.
 
 
 ## Dobrodošli in projekt
@@ -85,7 +84,7 @@ _15 min_
 1. ime, predmet,
 2. **ena snov, ki jo dijaki težko razumejo.**
 
-DObre ideje zapišite na listek.
+Dobre ideje zapišite na listek.
 
 **Partner:** nekdo iz druge šole, s sorodnim predmetom. Vsak dela svoje učilo, partner pomaga in preizkuša.
 
@@ -107,11 +106,24 @@ Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
 
 V projektu ocenjujemo tri stvari: **jasen pedagoški namen, prenaša informacije, uporabno pri pouku.**
 
-**2. Najprej cilj, potem učilo**
+**2. Učni cilj**
 
-Učilo je dobro samo glede na cilj. Cilj zapišemo tako:
+Učni cilj pove, kaj dijak po uporabi učila **zna narediti**, česar prej ni znal. Ne opisuje snovi in ne tega, kar dela učitelj, ampak znanje, ki ga pri dijaku vidite.
 
 > Po uporabi dijak zna ______.
+
+Na prazno mesto pride glagol, ki ga lahko opazite, in vsebina.
+
+| To še ni cilj                                  | To je cilj                                                          |
+| ---------------------------------------------- | ------------------------------------------------------------------- |
+| tema: Ohmov zakon                              | Dijak izračuna tok v vezju z enim uporom.                           |
+| dejavnost: dijaki gledajo simulacijo           | Dijak napove, kako se tok spremeni, ko povečamo upor.               |
+| namen učitelja: razložim varnost pri delu      | Dijak našteje tri pravila varnega dela in jih pokaže v delavnici.  |
+| ni ga mogoče videti: dijak razume ulomke       | Dijak razvrsti ulomke po velikosti.                                 |
+
+Izhodišče je cilj iz učnega načrta ali kataloga znanja. Ti so široki, zato ga za učilo zožite na enega, ki ga učilo doseže.
+
+**Zakaj je pomemben:** iz cilja veste, kaj mora učilo narediti. Po njem tudi preverite, ali učilo deluje. Prvi kriterij za oceno učila je prav povezava z učnim ciljem.
 
 Kateri cilji so dovolj konkretni, da jih preverite?
 
@@ -122,7 +134,7 @@ Kateri cilji so dovolj konkretni, da jih preverite?
 [[X]] Dijak razvrsti dogodke 2. svetovne vojne po vrsti.
 *****************************************************************
 
-»Spozna« in »razume« nista vidna, zato ju ni mogoče preveriti. 
+»Spozna« in »razume« se dogajata v glavi in ju ni mogoče videti. Isti cilj z dejanjem: »Dijak našteje tri pravila varnega dela in jih pokaže v delavnici.«
 
 *****************************************************************
 
@@ -144,7 +156,7 @@ Učilo je pogosto manjkajoči korak med konkretnim in abstraktnim.
 
 ## Od problema do ideje
 
-_35 min · vsak svojo kartico
+_35 min · vsak svojo kartico_
 
 
 **Rezultat:** kartica ideje: problem, cilj, ideja.
@@ -188,15 +200,15 @@ Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
 _5 min_
 
+Vzemite cilj iz učnega načrta ali kataloga znanja, ki sodi k vašemu problemu, in ga zožite.
+
 > Po uporabi dijak zna ____________.
 
 | Glagoli, ki jih vidite                                             | Glagoli, ki jih ne vidite     |
 | ------------------------------------------------------------------ | ----------------------------- |
 | izračuna, napove, razvrsti, poveže, poišče napako, sestavi, pokaže | spozna, razume, ve, se zaveda |
 
-Cilj, ki ga ni mogoče preveriti v petih minutah, je prevelik.
-
-**Vprašanje:** Kaj bo cilj?
+**Preizkus cilja:** kako bi v petih minutah preverili, ali ga dijak zna? Če ne veste, je cilj preširok ali premalo konkreten.
 
 
 ### 3. Ideja
@@ -416,8 +428,6 @@ _10 min_
 - [x] digitalno učilo na spletu
 - [x] listek z ostalimi idejami
 
-**V akcijski načrt zapišite eno vrstico:** kako bodo vaši dijaki iskali ideje in kdaj.
-
 1. Povezavo do učila pošljite v Teams.
 2. Krog: ena stvar, ki jo boste preizkusili sami z več časa.
 
@@ -632,8 +642,6 @@ Izhodišče:
 
 **Dijaki:** Učilo najbolje preizkusijo dijaki, ki ga niso delali, z istimi kriteriji.
 
-**V akcijski načrt zapišite eno vrstico:** kako bodo vaši dijaki izdelali in preizkusili učilo in kdaj.
-
 **Jutri:** dokončate učilo in pošljete gradivo za knjižnico.
 
 
@@ -648,7 +656,7 @@ Izhodišče:
 | 10.35 | Banka idej za leto             |
 | 11.00 | Z dijaki skozi leto            |
 | 11.15 | Predstavitve                   |
-| 11.30 | Dokumenti                      |
+| 11.30 | Akcijski načrt in vprašalnik   |
 
 **Danes odnesete:** dokončano učilo, banko idej in akcijski načrt.
 
@@ -790,24 +798,26 @@ Vsak 1 minuta: cilj, učilo v roki in ideja iz banke idej, s katero začne z dij
 - banka idej in kolegi z obeh šol.
 
 
-## Dokumenti
+## Akcijski načrt in vprašalnik
 
-_30 min · vsak zase_
+_30 min_
 
-Kdor konča, je prost.
+**Rezultat:** akcijski načrt za vaš razred, od novembra do junija. Obvezen del projekta.
 
-**1. Akcijski načrt** · 20 min · vsak učitelj svojega
+**1. Akcijski načrt** · 20 min · skupaj, polje za poljem, vsak za svoj razred
 
-Obvezen del projekta.
+Na papirju (list 9) je osem polj, v istem vrstnem redu kot spodaj. Primer je za elektrotehniko, 2. letnik.
 
-1. Predmet, letnik, število dijakov in ekip.
-2. Učni cilj.
-3. Učilo iz banke idej: digitalno, fizično ali oboje.
-4. Kdo kaj dela: dijaki in vi.
-5. Časovnica od novembra do junija.
-6. Materiali in stroji, najprej reciklirani.
-7. Preizkus v razredu: kdaj, kdo, po katerih kriterijih.
-8. Kaj potrebujete: pomoč, termin v makerspaceu, material.
+| Polje                    | Kaj zapišete                                         | Primer                                                                        |
+| ------------------------ | ---------------------------------------------------- | ----------------------------------------------------------------------------- |
+| 1. Razred                | predmet, letnik, število dijakov in ekip             | elektrotehnika, 2. letnik, 24 dijakov v 6 ekipah                              |
+| 2. Učni cilj             | Po uporabi učila dijak zna …                         | … napovedati, kako se tok spremeni, ko povečamo upor.                         |
+| 3. Učilo                 | ideja iz banke idej; digitalno, fizično ali oboje     | ploščica z žarnico in tremi upori ter simulator istega vezja                  |
+| 4. Kdo kaj dela          | kaj naredijo dijaki in kaj vi                        | dijaki: ideje, prototip, izdelava, preizkus; jaz: cilj, varnost, termini     |
+| 5. Časovnica             | en stavek za vsak mesec                              | nov ideje · dec skica · jan simulator z AI · feb–apr prototip in laser · maj preizkus · jun gradivo za knjižnico |
+| 6. Materiali in stroji   | najprej reciklirano                                  | odpadna vezana plošča, stare žarnice in upori iz delavnice; laser             |
+| 7. Preizkus v razredu    | kdaj, kdo preizkusi, po katerih kriterijih           | maj, vzporedni razred, kriteriji iz delavnice z lestvico 0–2                  |
+| 8. Kaj potrebujem        | pomoč, termini v makerspaceu, material               | štirje termini v makerspaceu, deset plošč vezane plošče                       |
 
 [Akcijski načrt (PDF)](https://github.com/Pfyber/LiaShow/blob/main/delovni-listi/09_akcijski_nacrt.pdf)
 

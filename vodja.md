@@ -29,7 +29,7 @@ Udeleženci imajo odprt tečaj `README.md`, ti ta list. Vloga: ne predavaš, pri
 
 Vsak učitelj svoj cilj in na koncu svoje učilo, partner iz druge šole pomaga. Cilj iz 1. dne gre v digitalno učilo, v fizično učilo, v oceno, v stran in v akcijski načrt. Ko se kdo izgubi, ga vprašaj: **»Kaj je vaš cilj?«**
 
-Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o izdelavi in preizkusu, 3. dan ga dokončajo. List 9 razdeliš 1. dan in ga vsak dan opomniš.
+Akcijski načrt pišemo skupaj na koncu 3. dne. List 9 razdeliš takrat.
 
 
 # 1. dan
@@ -43,7 +43,7 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 | 10.25 | Odmor                      | preveri, da so vsi v GitHubu                             |
 | 10.40 | Izdelava digitalnega učila | hodiš med pari                                           |
 | 11.30 | Objava                     | skupaj na projektorju, korak za korakom                  |
-| 11.50 | Zaključek                  | vrstica v načrt, povezave v Teams                        |
+| 11.50 | Zaključek                  | povezave v Teams, krog                                   |
 
 **Kviz o ciljih:** pravilni so izračuna, pretvori, razvrsti. Spozna in razume nista preverljiva.
 
@@ -89,13 +89,13 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 | 10.35 | Banka idej za leto    | 10 min pisanje, 10 min stena in pike, 5 min izbira       |
 | 11.00 | Z dijaki skozi leto   | pogovor ob tabeli                                        |
 | 11.15 | Predstavitve          | 1 min na učitelja, štoparica                                  |
-| 11.30 | Dokumenti             | pobereš lista 9 in 12, skupinska fotografija pred tem    |
+| 11.30 | Akcijski načrt        | skupaj, polje za poljem; nato vprašalnik, pobereš lista 9 in 12 |
 
 **Gradivo za knjižnico.** Najpogosteje manjkajo fotografije korakov. Preveri, da je vsak mail poslal, preden gre na dokumente.
 
 **Banka idej.** Fotografiraj steno. To je seznam idej za vse leto, pošlji ga v Teams.
 
-**Dokumenti.** Akcijski načrt je obvezen rezultat projekta. Preveri, da ima vsak izpolnjen cilj in vsaj pet mesecev.
+**Akcijski načrt.** Obvezen rezultat projekta. Pišemo skupaj: prosojnico pokažeš na projektorju, pri vsakem polju na kratko razložiš primer, nato imajo 2 do 3 minute. Pri učnem cilju preveri, da je glagol viden. Na koncu preveri, da ima vsak izpolnjen cilj in vsaj pet mesecev časovnice.
 
 
 # Po delavnici
