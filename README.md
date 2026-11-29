@@ -593,6 +593,46 @@ _50 min · vsak svoje_
 
 **Preizkus:** partner vzame prototipe v roke brez vaših navodil. Ali ve, kaj naj počne?
 
+**Ideje: AI pri izdelavi**
+
+AI ne piše samo spletnih strani. Zna tudi risbe za laser, modele za 3D-tiskalnik in kodo za elektroniko.
+
+| Kaj potrebujete                    | Kaj prosite AI                                         | Kam to nesete                                 |
+| ---------------------------------- | ------------------------------------------------------ | --------------------------------------------- |
+| kartice, ploščice, škale za laser  | SVG v milimetrih: rez in gravura v ločenih barvah      | shranite kot `.svg`, odprete v Inkscapu        |
+| 3D model z merami                  | kodo za OpenSCAD                                       | brezplačni OpenSCAD: Render, nato izvoz STL    |
+| model iz skice                     | fotografijo skice na papirju, nato SVG ali OpenSCAD    | AI zna brati slike                             |
+| vsebina za 30 kartic               | pare pojmov, vprašanja, oznake za vaš cilj             | v SVG mrežo kartic, gravura na vsaki           |
+| risba za gravuro                   | preprosto črno-belo ilustracijo                        | Inkscape: Path → Trace Bitmap                  |
+| mere in prileganje                 | izračun mer, prestavnega razmerja, zračnosti           | v skico ali kodo                               |
+| učilo, ki zasveti ali zapiska      | kodo za ESP32 ali Arduino: tipka, LED, senzor, zvok    | Arduino IDE, na ploščico                       |
+
+Primer za laser:
+
+``` text
+Naredi SVG v milimetrih za laserski rez na vezani plošči 3 mm.
+12 kartic 50 × 70 mm v mreži 4 × 3, med karticami 2 mm.
+Obris kartic rdeča črta debeline 0,1 mm (rez), besedilo črno (gravura).
+Na vsaki kartici en pojem iz seznama: [vaš seznam].
+Vrni samo SVG kodo.
+```
+
+Primer za 3D-tisk:
+
+``` text
+Napiši OpenSCAD kodo za kocko s stranico 30 mm.
+Na vsaki ploskvi vgraviran en simbol, globina 1 mm: U, I, R, P, Ω, A.
+Mere naj bodo na vrhu kode kot spremenljivke, da jih lahko spremenim.
+```
+
+**Dobro je vedeti**
+
+- Vedno zahtevajte milimetre in preverite mere v Inkscapu ali OpenSCAD, preden pošljete na stroj.
+- Laser odreže 0,1 do 0,2 mm materiala. Za dele, ki se morajo prilegati, naj AI to upošteva.
+- Pri 3D-tisku pustite med deli, ki se prilegajo, 0,2 do 0,3 mm zračnosti.
+- STL, ki ga AI napiše neposredno, je pogosto pokvarjen. OpenSCAD je zanesljivejša pot.
+- Barve in debeline črt za rez in gravuro določa vaš laser. Napišite jih v poziv.
+
 
 ## Kriteriji za oceno učila
 
