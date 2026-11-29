@@ -32,8 +32,7 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 > _verjetno Benjamin Franklin_
 
 - Vsak učitelj ima svoj učni cilj in na koncu svoje učilo. Prototipov je lahko več.
-- Partner iz druge šole pomaga in preizkuša.
-- Kodo napiše AI, vsebina je vaša.
+- Kodo napiše AI, osnova je vaša.
 - **Akcijski načrt** (na papirju) nastaja sproti, vsak dan ena vrstica.
 
 **Potrebujete:** prenosnik, <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
@@ -52,7 +51,7 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 | 11.30 | Objava                         |
 | 11.50 | Zaključek dneva                |
 
-**Danes odnesete:** učni cilj, idejo in delujoče digitalno učilo na spletu.
+**Danešnji plan:**  idejo in delujoče digitalno učilo na spletu.
 
 
 ## Dobrodošli in projekt
@@ -68,7 +67,7 @@ Delavnica je del projekta Erasmus+ **MAKE&LEARN**. Kar poskusite te tri dni, bos
 
 | Kdaj                 | Kaj                              | Kje       |
 | -------------------- | -------------------------------- | --------- |
-| zdaj                 | **to usposabljanje**             | Kranj     |
+| danes                 | **to usposabljanje**             | Kranj     |
 | nov 2026 – jun 2027  | dijaki izdelajo učila            | obe šoli  |
 | mar – jun 2027       | spletna knjižnica učil           | splet     |
 | okt 2027             | predstavitev in tekmovanje       | Niš       |
@@ -80,14 +79,13 @@ Bistvo projekta: **učila naredijo dijaki skupaj z učitelji**, kjer se da iz re
 
 _15 min_
 
-![Vprašaj](img/art_vprasaj.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Krog, ena minuta na osebo:**
 
-1. ime, šola, predmet,
+1. ime, predmet,
 2. **ena snov, ki jo dijaki težko razumejo.**
 
-Snov zapišite na listek.
+DObre ideje zapišite na listek.
 
 **Partner:** nekdo iz druge šole, s sorodnim predmetom. Vsak dela svoje učilo, partner pomaga in preizkuša.
 
@@ -102,12 +100,12 @@ Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
 
 |                                                         | Lastnost              | Primer                                         |
 | ------------------------------------------------------- | --------------------- | ---------------------------------------------- |
-| ![](img/art_montessori.png)<!-- style="height:55px" --> | samo pokaže napako    | Montessori: kos se ne prilega, če je narobe    |
+| ![](img/art_montessori.png)<!-- style="height:55px" --> |     pokaže napako    | Montessori: kos se ne prilega, če je narobe    |
 | ![](img/art_cuisenaire.png)<!-- style="height:55px" --> | en pojem              | Cuisenairjeve palčke: števila kot dolžine      |
 | ![](img/foto_chladni.jpg)<!-- style="height:55px" -->   | več čutil             | Chladnijeva plošča: zvok vidiš v pesku         |
 | ![](img/art_abak.png)<!-- style="height:55px" -->       | za vse dijake         | abak: deluje brez branja in brez jezika        |
 
-V projektu ocenjujemo tri stvari: **jasen pedagoški namen, deluje, uporabno pri pouku.**
+V projektu ocenjujemo tri stvari: **jasen pedagoški namen, prenaša informacije, uporabno pri pouku.**
 
 **2. Najprej cilj, potem učilo**
 
@@ -124,13 +122,12 @@ Kateri cilji so dovolj konkretni, da jih preverite?
 [[X]] Dijak razvrsti dogodke 2. svetovne vojne po vrsti.
 *****************************************************************
 
-»Spozna« in »razume« nista vidna, zato ju ni mogoče preveriti. Z dejanjem: »Dijak našteje tri pravila varnega dela in pokaže, kje so v delavnici.«
+»Spozna« in »razume« nista vidna, zato ju ni mogoče preveriti. 
 
 *****************************************************************
 
 **3. Od roke do simbola**
 
-![Konkretno, slikovno, abstraktno](img/art_crb.png)<!-- style="float:right; width:130px; margin:0 0 1rem 1.5rem" -->
 
 Psiholog Jerome Bruner je leta 1966 opisal tri stopnje: **konkretno** (z rokami), **slikovno** (s sliko), **abstraktno** (s simboli). Šola pogosto začne kar pri simbolih.
 
@@ -140,16 +137,15 @@ Psiholog Jerome Bruner je leta 1966 opisal tri stopnje: **konkretno** (z rokami)
 | računalništvo   | obračam kartice z 1, 2, 4 in 8 pikami    | tabela mest 8 4 2 1    | $1011_2 = 11$     |
 | zgodovina       | kartice z dogodki obešam na vrvico       | časovnica              | letnice           |
 
-Učilo je pogosto manjkajoči korak med rokami in simbolom.
+Učilo je pogosto manjkajoči korak med konkretnim in abstraktnim.
 
-**Za pogovor:** katero učilo pri vašem predmetu res deluje? Katero od teh lastnosti ima?
+**Vprašanje:** katero učilo pri vašem predmetu res deluje? 
 
 
 ## Od problema do ideje
 
-_35 min · vsak svojo kartico, s partnerjem_
+_35 min · vsak svojo kartico
 
-![Sestavljanka](img/art_zemljevid.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Rezultat:** kartica ideje: problem, cilj, ideja.
 
@@ -168,14 +164,13 @@ Koraki:
 | 3. Ideja      | 15 min | Katera vrsta učila pomaga pri tej težavi?  |
 | 4. Preverba   | 5 min  | Je digitalno res prava izbira?             |
 
-Vrstice vpišite v polja v tečaju. Po kliku **Pošlji** ostanejo shranjene v brskalniku.
 
 
 ### 1. Problem
 
 _10 min_
 
-Tema še ni problem. Zapišite, **kaj dijaki naredijo narobe**.
+Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
 | Preveč splošno       | Dovolj natančno                                                       |
 | -------------------- | --------------------------------------------------------------------- |
@@ -184,18 +179,16 @@ Tema še ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 | podatkovne baze      | pišejo SELECT brez WHERE in ne vedo, zakaj dobijo vse vrstice         |
 | angleški časi        | zamenjujejo present perfect in past simple                            |
 
-Kje v uri se zatakne? Kaj dijak takrat reče ali napiše?
+**Vprašanje:** Kje v uri se zatakne? 
 
-Moj problem:
 
-[[___ ___]]
 
 
 ### 2. Cilj
 
 _5 min_
 
-> Po uporabi dijak zna ______.
+> Po uporabi dijak zna ____________.
 
 | Glagoli, ki jih vidite                                             | Glagoli, ki jih ne vidite     |
 | ------------------------------------------------------------------ | ----------------------------- |
@@ -203,16 +196,14 @@ _5 min_
 
 Cilj, ki ga ni mogoče preveriti v petih minutah, je prevelik.
 
-Moj cilj:
-
-[[___]]
+**Vprašanje:** Kaj bo cilj?
 
 
 ### 3. Ideja
 
 _15 min_
 
-Kateri vrstici je vaš problem najbližje?
+Nekaj predlogov glede na problem.
 
 | Dijaki …                                | Vrsta učila             | Dijak …                                          |
 | --------------------------------------- | ----------------------- | ------------------------------------------------ |
@@ -230,14 +221,9 @@ Idejo opišite v treh stavkih:
 2. **Kaj dijak počne** z njim?
 3. **Česa se nauči?**
 
-Moja ideja:
-
-[[___ ___ ___]]
-
-Ostale ideje na listek.
 
 
-### 4. Preverba
+### 4. Preveri digitalno idejo
 
 _5 min_
 
@@ -247,8 +233,6 @@ Kaj drži za vašo idejo?
 [[b]] Deluje v eni minuti, brez prijave in brez navodil.
 [[c]] Dijak razmišlja o snovi, ne o gumbih.
 [[d]] Uporabili bi ga več kot enkrat.
-
-**Manj kot tri:** ideja je verjetno boljša v roki. Shranite jo za 2. dan in izberite drugo.
 
 
 ## Odmor
@@ -262,11 +246,10 @@ Po odmoru potrebujete prijavo v GitHub in AI.
 
 _50 min · vsak svoje_
 
-![AI](img/art_ai.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Rezultat:** delujoče digitalno učilo za vaš cilj.
 
-Eno od dveh, če ostane čas, še drugo.
+Eno od dveh, če ostane čas, lahko še drugo.
 
 |                | A: spletna aplikacija                       | B: digitalni zvezek                                 |
 | -------------- | ------------------------------------------- | --------------------------------------------------- |
@@ -279,22 +262,21 @@ Primeri, narejeni z AI, vsak je ena datoteka:
 <img src="img/shot_rgb.png" alt="RGB izziv" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_phishing.png" alt="Phishing detektiv" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_pixel.png" alt="Pixel art v dvojiško" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888">
 <img src="img/shot_liascript.png" alt="Zvezek v LiaScriptu" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_freqgen.jpg" alt="Generator frekvence" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888"><img src="img/shot_httpvis.jpg" alt="Kako deluje splet" style="width:31%; margin:0 1% 8px 0; border-radius:6px; border:1px solid #888">
 
-Zadnja dva sta v knjižnici učil: [Generator frekvence](https://pfyber.github.io/DidLib/ucila/colaric-generator-frekvence/) za fiziko in [Kako deluje splet](https://pfyber.github.io/DidLib/ucila/colaric-kako-deluje-splet/) za računalništvo.
+Knjižnici učil: [Generator frekvence](https://pfyber.github.io/DidLib/ucila/colaric-generator-frekvence/) za fiziko in [Kako deluje splet](https://pfyber.github.io/DidLib/ucila/colaric-kako-deluje-splet/) za računalništvo.
 
 **Pravila za delo z AI**
 
 1. Bolj konkreten opis, boljši rezultat.
-2. Popravljajte eno stvar naenkrat: »Spremeni samo X, ostalo pusti.«
-3. Dejstva preverite sami. Kar ni res, zbrišite.
-4. Pogovor pustite odprt, za popravke.
+2. Popravi eno stvar naenkrat: »Spremeni samo X«
+3. Dejstva preverite sami.
 
 
 ### A: spletna aplikacija
 
-V poziv vpišite predmet in prilepite kartico ideje. Kar še manjka, vpraša AI.
+V poziv vpišite predmet in prilepite "AI prompot" ideje. Kar še manjka, vpraša AI.
 
 ``` text
-Sem učitelj. Pomagaj mi narediti preprosto spletno učilo za dijake.
+Sem učitelj. Pomagaj mi narediti spletno učilo za dijake.
 
 Predmet in letnik:
 
@@ -314,19 +296,18 @@ Ko imaš vse, naredi učilo:
 - veliki gumbi, velika pisava, jasne barve,
 - dijak takoj vidi, ali je prav, in zakaj,
 - vsa vsebina je v enem seznamu na vrhu kode, da jo lahko spremenim sam,
-- jezik učila: slovenščina.
+- jezik učila: slovenščina. srbiščina, angleščina.
 
 Na koncu napiši še "Opis za učitelje" v treh stavkih:
 kaj učilo dela, kako ga uporabim v razredu, kaj dijak pri tem vadi.
 ```
 
-Za učilo v srbščini v zadnji vrstici pravil napišite _srbščina_.
 
 **Preizkus:**
 
-1. Predogled v AI, ali kodo shranite kot `index.html` in jo odprite z dvoklikom.
-2. Igrajte kot dijak. Ali po uporabi zna to, kar piše v cilju?
-3. Popravljajte z navadnimi stavki: »Gumbi naj bodo večji.« »Dodaj še pet vprašanj.« »Spremeni samo barvo, ostalo pusti.«
+1. Predogled v AI, ali kodo shranite kot `index.html` in jo odprite.
+2. Testira naj nekdo, ki ne pozna teme. Ali po uporabi zna to, kar piše v cilju?
+3. Popravljajte z navadnimi stavki: »Gumbi naj bodo večji.« »Dodaj še pet vprašanj.« »Spremeni barvo«
 
 
 ### B: digitalni zvezek
@@ -367,6 +348,7 @@ Cilj:
 
 Gradivo:
 
+Jezik: 
 
 Če ti kaj ni jasno, me vprašaj, preden začneš.
 
@@ -382,11 +364,10 @@ Zvezek naj ima:
 - "## Za učitelja": kaj zvezek dela, kako ga uporabim v razredu
   in česa se dijak nauči.
 
-Uporabi samo dejstva iz gradiva. Piši preprosto, za dijake, slovensko.
+Uporabi samo dejstva iz gradiva. Piši preprosto, za dijake.
 Vrni samo markdown, brez razlage.
 ```
 
-Za zvezek v srbščini v predzadnji vrstici napišite _srbsko_.
 
 | Če …                    | Naredite                                                       |
 | ----------------------- | -------------------------------------------------------------- |
@@ -400,9 +381,8 @@ Za zvezek v srbščini v predzadnji vrstici napišite _srbsko_.
 
 _20 min · skupaj, korak za korakom_
 
-![Interaktivna tabla](img/art_tablaint.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-**Rezultat:** učilo na spletu, ki ga odpre vsak telefon.
+**Rezultat:** učilo na spletu, ki ga odpre vsak brskalnik.
 
 - <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **GitHub** je brezplačen prostor za datoteke na spletu.
 - **Repozitorij** je mapa na spletu, ena za vsako učilo.
@@ -436,16 +416,10 @@ _10 min_
 - [x] digitalno učilo na spletu
 - [x] listek z ostalimi idejami
 
-**Kje so dijaki?** Kaj jim je težko, najbolje vedo sami.
-
-- Učitelj postavi cilj.
-- Dijaki v ekipah iščejo, kaj jim je težko, in zbirajo ideje.
-- Dijaki izberejo idejo in jo opišejo v treh stavkih.
-
 **V akcijski načrt zapišite eno vrstico:** kako bodo vaši dijaki iskali ideje in kdaj.
 
 1. Povezavo do učila pošljite v Teams.
-2. Krog: ena stvar, ki jo boste preizkusili že naslednji teden.
+2. Krog: ena stvar, ki jo boste preizkusili sami z več časa.
 
 **Jutri:** isti cilj, fizično učilo.
 
@@ -455,7 +429,7 @@ _10 min_
 | Ura   | Blok                           |
 | ----- | ------------------------------ |
 | 9.00  | Včeraj in danes                |
-| 9.05  | Ugani učilo                    |
+| 9.05  | Zgodovinska učila              |
 | 9.15  | Trajnostna izdelava            |
 | 9.40  | Spoznavanje strojev            |
 | 10.00 | Načrt učila                    |
@@ -471,69 +445,33 @@ _10 min_
 ## Včeraj in danes
 
 _5 min_
+Včeraj: podlaga za digitalno učilo.
 
-Vsak v 20 sekundah pokaže digitalno učilo na telefonu: cilj in kaj dijak počne.
-
-Fizično učilo: ista ideja kot predmet ali nova z listka. QR koda lahko odpre včerajšnje digitalno učilo.
+Danes: fizično učilo
 
 
-## Ugani učilo
+## Zgodovinska učila
 
-_10 min · v paru · za ogrevanje_
+_10 min_
 
-Osem resničnih učil iz zgodovine. Vsako je nekdo naredil, da bi razložil eno stvar. Za vsako izberite ime, nato vsa razvrstite od najstarejšega do najnovejšega.
+Osem učil, ki jih je nekdo naredil, ker ene stvari ni znal razložiti z besedami.
 
-![A](img/foto_jevons.jpg)
-![B](img/foto_quipu.jpg)
-![C](img/foto_planimeter.jpg)
-![D](img/foto_llull.jpg)
-![E](img/foto_genaille.jpg)
-![F](img/foto_chladni.jpg)
-![G](img/foto_pantograf.jpg)
-![H](img/foto_taumatrop.jpg)
-
-**A** [[ Chladnijeva plošča | Genaille–Lucasove palice | (Jevonsov logični klavir) | Llullov krog | Pantograf | Planimeter | Quipu | Taumatrop ]]
-
-**B** [[ Chladnijeva plošča | Genaille–Lucasove palice | Jevonsov logični klavir | Llullov krog | Pantograf | Planimeter | (Quipu) | Taumatrop ]]
-
-**C** [[ Chladnijeva plošča | Genaille–Lucasove palice | Jevonsov logični klavir | Llullov krog | Pantograf | (Planimeter) | Quipu | Taumatrop ]]
-
-**D** [[ Chladnijeva plošča | Genaille–Lucasove palice | Jevonsov logični klavir | (Llullov krog) | Pantograf | Planimeter | Quipu | Taumatrop ]]
-
-**E** [[ Chladnijeva plošča | (Genaille–Lucasove palice) | Jevonsov logični klavir | Llullov krog | Pantograf | Planimeter | Quipu | Taumatrop ]]
-
-**F** [[ (Chladnijeva plošča) | Genaille–Lucasove palice | Jevonsov logični klavir | Llullov krog | Pantograf | Planimeter | Quipu | Taumatrop ]]
-
-**G** [[ Chladnijeva plošča | Genaille–Lucasove palice | Jevonsov logični klavir | Llullov krog | (Pantograf) | Planimeter | Quipu | Taumatrop ]]
-
-**H** [[ Chladnijeva plošča | Genaille–Lucasove palice | Jevonsov logični klavir | Llullov krog | Pantograf | Planimeter | Quipu | (Taumatrop) ]]
-
-Vrstni red od najstarejšega do najnovejšega, vpišite črke (npr. A B C …):
-
-[[B D G F H C A E]]
-<script>
-  "@input".toUpperCase().replace(/[^A-H]/g, "") == "BDGFHCAE"
-</script>
-*****************************************************************
-
-| Črka | Učilo                          | Kaj uči                                  | Leto        |
-| ---- | ------------------------------ | ---------------------------------------- | ----------- |
-| B    | Quipu, vozlana vrvica Inkov     | zapis števil v desetiškem sistemu        | 15. stol.   |
-| D    | Llullov krog (Ars magna)        | kombinatorika, kombiniranje pojmov       | okoli 1305  |
-| G    | Pantograf                       | povečava risbe, podobnost, razmerja      | 1603        |
-| F    | Chladnijeva plošča              | zvočno valovanje, stojno valovanje       | 1787        |
-| H    | Taumatrop                       | zaznavanje slike, začetek animacije      | 1825        |
-| C    | Polarni planimeter (Amsler)     | ploščina nepravilnega lika               | 1854        |
-| A    | Jevonsov logični klavir         | logično sklepanje, Boolova logika        | 1869        |
-| E    | Genaille–Lucasove palice        | množenje brez prenašanja                 | 1891        |
+| | | |
+| - | - | - |
+| <img src="img/foto_quipu.jpg" alt="Quipu" style="width:120px; border-radius:6px"> | **15. stol.** · **Quipu** | Inki niso imeli pisave, imeli pa so vozle. Vozel na višini enic, desetic ali stotic je zapisal število. Tako so vodili davke in popise prebivalstva. |
+| <img src="img/foto_llull.jpg" alt="Llullov krog" style="width:120px; border-radius:6px"> | **okoli 1305** · **Llullov krog** | Ramon Llull je na vrteče kroge zapisal pojme. Z vrtenjem si dobil vse kombinacije. Leibniz je na njem gradil svojo kombinatoriko. |
+| <img src="img/foto_pantograf.jpg" alt="Pantograf" style="width:120px; border-radius:6px"> | **1603** · **Pantograf** | Christoph Scheiner je sestavil paralelogram iz letev. Z eno konico slediš risbi, druga jo nariše povečano ali pomanjšano. Podobni liki v roki. |
+| <img src="img/foto_chladni.jpg" alt="Chladnijeva plošča" style="width:120px; border-radius:6px"> | **1787** · **Chladnijeva plošča** | Ernst Chladni je kovinsko ploščo posul s peskom in jo vzbudil z violinskim lokom. Pesek se zbere tam, kjer plošča miruje. Napoleon je razpisal nagrado za razlago; leta 1816 jo je dobila Sophie Germain. |
+| <img src="img/foto_taumatrop.jpg" alt="Taumatrop" style="width:120px; border-radius:6px"> | **1825** · **Taumatrop** | Ptica na eni strani ploščice, kletka na drugi. Ko jo zavrtiš, je ptica v kletki. Igrača, ki pokaže, da oko sliki zlije v eno: začetek animacije. |
+| <img src="img/foto_planimeter.jpg" alt="Planimeter" style="width:120px; border-radius:6px"> | **1854** · **Polarni planimeter** | Jakob Amsler: s konico obkrožiš lik poljubne oblike, kolesce pokaže njegovo ploščino. Brez formule. |
+| <img src="img/foto_jevons.jpg" alt="Jevonsov logični klavir" style="width:120px; border-radius:6px"> | **1869** · **Jevonsov logični klavir** | William Stanley Jevons je s tipkami vnašal izjave, stroj pa je sam izpeljal sklepe. Eden prvih strojev, ki je računal z logiko, ne s števili. |
+| <img src="img/foto_genaille.jpg" alt="Genaille–Lucasove palice" style="width:120px; border-radius:6px"> | **1891** · **Genaille–Lucasove palice** | Izboljšane Napierjeve palice. Trikotniki vodijo oko do prave števke, zato pri množenju ni treba ničesar prenašati. |
 
 Chladnijeva plošča v živo:
 
 !?[Chladnijeva plošča, 2 min](https://www.youtube.com/watch?v=tFAcYruShow)<!-- style="max-width:560px" -->
 
-*****************************************************************
-
-Primerno tudi kot uvod v uro z dijaki.
+Več takih: [20 klasičnih učil](#36) v prilogah.
 
 
 ## Trajnostna izdelava
@@ -542,10 +480,10 @@ _25 min · pogovor_
 
 **1. Pet načel**
 
-1. **Najprej poglej, kaj že imamo.** Karton, odpadni les, stare igre, stara elektronika.
+1. **Poglej, kaj že imamo.** Karton, odpadni les, stare igre, stara elektronika.
 2. **Najprej karton.** Stroj pride na vrsto šele, ko ideja deluje.
 3. **Manj materiala.** Manjši model, manj polnila pri tisku, deli tesno skupaj na plošči.
-4. **Razstavljivo.** Vijaki in utori namesto lepila. Zamenja se en del, ne celo učilo.
+4. **Razstavljivo.** Vijaki in utori namesto lepila. Zamenja se en del.
 5. **Za več let.** Učilo, ki ga uporabljamo vsako leto, naj bo trpežno.
 
 **2. Materiali**
@@ -558,9 +496,9 @@ _25 min · pogovor_
 | PLA                         | 3D-tisk: večina delov                | rastlinskega izvora, a v naravi ne razpade          |
 | akril                       | laser: prozorni deli                 | trpežen, dražji                                     |
 
-**Nikoli v laser:** PVC in umetno usnje. Pri rezanju nastaja strupen plin s klorom, ki uniči tudi stroj.
 
-**3. Kdaj je stroj smiseln in kdaj ne**
+
+**3. Kdaj je stroj smiseln**
 
 | 3D-tisk ali laser je smiseln                     | Ni smiseln                                      |
 | ------------------------------------------------ | ----------------------------------------------- |
@@ -569,7 +507,7 @@ _25 min · pogovor_
 | učilo bo zdržalo več let                         | uporabite ga enkrat                             |
 | dijaki se ob izdelavi kaj naučijo                | stroj je tam samo, ker je zanimiv               |
 
-**Kaj bi izbrali?**
+**Kaj izbrati?**
 
 30 enakih ploščatih kartic s simboli za ves razred
 
@@ -586,13 +524,6 @@ Maketa, s katero jutri zjutraj predstavite idejo
 Ravnilo za vsakega dijaka
 
 [[ karton | 3D-tisk | laser | (ne izdelam) ]]
-*****************************************************************
-
-Laser je najhitrejši za ploščate kose v seriji. 3D-tisk zmore natančne prostorske oblike. Karton je najhitrejši za preizkus ideje. Kar se da kupiti poceni, ne izdelujemo.
-
-*****************************************************************
-
-**Za pogovor:** katero učilo v vaši šoli je bilo narejeno samo zato, ker je bil stroj na voljo?
 
 
 ## Spoznavanje strojev
@@ -604,9 +535,8 @@ _20 min · v makerspaceu_
 1. Laser ne dela brez nadzora.
 2. Odsesavanje je vedno vklopljeno.
 3. Šoba 3D-tiskalnika je vroča, nad 200 °C.
-4. Ob ognju: pokrov zaprt, stroj ustavi, pokliči.
 
-![Kocka](img/art_kocka.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+
 
 **3D-tiskalnik** po računalniškem modelu sloj za slojem zgradi predmet iz plastike. Majhen del je gotov v 20 minutah, večji v nekaj urah.
 
@@ -616,7 +546,7 @@ _20 min · v makerspaceu_
 
 !?[Kako deluje laserski rez, 2 min, angleško](https://www.youtube.com/watch?v=SIjUVCho_xU)<!-- style="max-width:560px" -->
 
-> **Ali ste vedeli?** Prvi laser je leta 1960 zgradil Theodore Maiman. Prvi 3D-tiskalnik je leta 1986 patentiral Chuck Hull. Šolam dostopni tiskalniki so prišli šele po letu 2009, ko je potekel patent za tisk s stopljeno nitko, ki ga uporablja tudi naš tiskalnik.
+
 
 V živo: od datoteke do izdelka.
 
@@ -625,13 +555,11 @@ V živo: od datoteke do izdelka.
 
 _30 min · vsak svoje_
 
-![Pantograf](img/art_pantograf.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
-
 **Rezultat:** skica, izbrana tehnika in datoteka za stroj.
 
 **1. Ideja** · 10 min
 
-Idejo z listka preoblikujte z dvema ali tremi vprašanji:
+Idejo preoblikujte z dvema ali tremi vprašanji:
 
 | Vprašanje                                          |
 | -------------------------------------------------- |
@@ -642,8 +570,6 @@ Idejo z listka preoblikujte z dvema ali tremi vprašanji:
 | Kako ga **uporabim drugače**, npr. kot igro?       |
 
 **Primer:** Spomin. Pare slik zamenjamo s pari pojem in formula. Na hrbtno stran dodamo QR kodo z razlago. Kartice povečamo za ves razred na tabli.
-
-Navdih: [20 klasičnih učil](#37) za laser in 3D-tisk.
 
 **2. Skica** · 10 min
 
@@ -668,23 +594,19 @@ _15 min · nadaljujemo ob 10.45_
 
 _50 min · vsak svoje_
 
-**Rezultat:** eden ali več prototipov, najboljši s QR kodo.
-
-![Tangram](img/art_tangram.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
+**Rezultat:** eden ali več prototipov
 
 - Prototip pokaže, ali ideja deluje v roki. Več hitrih prototipov pove več kot en dodelan.
 - Iz kartona dve ali tri različice iste ideje ali druga ideja z listka.
 - Najboljši dobi izrezane in natisnjene dele ter QR kodo.
 - Laser po vrsti, 3 minute na osebo.
 
-**Preizkus:** partner vzame prototipe v roke brez vaših navodil. Kateri deluje? Ali ve, kaj naj počne?
+**Preizkus:** partner vzame prototipe v roke brez vaših navodil. Ali ve, kaj naj počne?
 
 
 ## Kriteriji za oceno učila
 
 _25 min · skupaj_
-
-![Galtonova deska](img/art_galton.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Rezultat:** skupni kriteriji za oceno učil.
 
@@ -703,7 +625,7 @@ Izhodišče:
 2. **Skupaj,** 10 min: vsak par predlaga eno spremembo. Zapišemo končno tabelo.
 3. **Lestvica:** 0 ne, 1 delno, 2 da.
 
-**Kje so dijaki?** Učilo najbolje preizkusijo dijaki, ki ga niso delali, z istimi kriteriji.
+**Dijaki:** Učilo najbolje preizkusijo dijaki, ki ga niso delali, z istimi kriteriji.
 
 **V akcijski načrt zapišite eno vrstico:** kako bodo vaši dijaki izdelali in preizkusili učilo in kdaj.
 
@@ -726,11 +648,6 @@ Izhodišče:
 **Danes odnesete:** dokončano učilo, banko idej in akcijski načrt.
 
 
-## Včeraj in danes
-
-_10 min_
-
-Prevzemite natisnjene dele.
 
 
 ## Ocena po kriterijih
@@ -793,21 +710,15 @@ _15 min · nadaljujemo ob 10.35_
 
 _25 min · vsak zase, nato skupaj_
 
-![Llullov krog](img/art_llull.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
 **Rezultat:** 3 do 5 idej za učila, ki jih lahko vaši dijaki naredijo do junija.
 
-Do junija bo na vsaki šoli deset učil. Llullov krog z začetka 14. stoletja je bil prav to: stroj za kombiniranje idej.
+Do junija bo na vsaki šoli deset učil.
 
 **1. Vsak zase** · 10 min
 
 Za vsako idejo en listek: **problem → vrsta učila → digitalno, fizično ali oboje.**
 
-Kje iskati:
-
-- tabela [Dijaki … → vrsta učila](#10),
-- [20 klasičnih učil](#37),
-- listki z ostalimi idejami iz prvega dne.
 
 Dobra kombinacija: predmet v roki in nekaj na zaslonu.
 
@@ -819,13 +730,10 @@ Dobra kombinacija: predmet v roki in nekaj na zaslonu.
 | časovnica na vrvici            | kviz z letnicami                        | zgodovina                           |
 | kocka s simboli                | aplikacija, ki preveri odgovor          | kemijski elementi                   |
 
-Moje ideje:
-
-[[___ ___ ___ ___]]
 
 **2. Skupaj** · 10 min
 
-Listki na steno, po predmetih. Pika na ideje, ki bi jih prevzeli. Ideje so skupne.
+Listki na steno, po predmetih. Pika na ideje, ki bi jih prevzeli. 
 
 **3. Izbira** · 5 min
 
@@ -834,11 +742,11 @@ Ideja, s katero začnete z dijaki, gre v akcijski načrt.
 
 ## Z dijaki skozi leto
 
-_15 min · pogovor_
+_15 min · premislek_
 
-![Logo želva](img/art_zelva.png)<!-- style="float:right; width:120px; margin:0 0 1rem 1.5rem" -->
 
-V projektu učilo naredijo dijaki, po istih korakih.
+
+V projektu učilo naredijo dijaki.
 
 | Kar ste delali vi            | Kar bodo delali dijaki                        | Primer, kdaj   |
 | ---------------------------- | --------------------------------------------- | -------------- |
@@ -851,7 +759,6 @@ V projektu učilo naredijo dijaki, po istih korakih.
 | gradivo za knjižnico         | fotografije in opis za stran v knjižnici      | junij          |
 |                              | predstavitev in tekmovanje v Nišu             | oktober 2027   |
 
-> **Ali ste vedeli?** Ljudje bolj cenijo stvari, ki so jih sestavili sami, tudi če so narejene slabše. Raziskovalci so to poimenovali učinek IKEA (Norton, Mochon in Ariely, 2012). Tudi to, kar si izmislimo sami, si zapomnimo bolje kot to, kar preberemo (Slamecka in Graf, 1978).
 
 **Za pogovor:**
 
@@ -943,14 +850,6 @@ Vsa so stara več desetletij ali stoletij in vsa jih lahko izdelate v makerspace
 | 20 | Séguinova deska                | 1840-a     | oblike, vključevanje         | laser             |
 
 
-## Pozivi za AI
-
-| Poziv            | Kdaj       | Kaj vstavite                         | Kaj dobite                          |
-| ---------------- | ---------- | ------------------------------------ | ----------------------------------- |
-| Aplikacija       | 1. dan     | kartica ideje                        | `index.html` in Opis za učitelje    |
-| Digitalni zvezek | 1. dan     | stran iz učbenika ali delovni list   | `README.md` z razdelkom Za učitelja |
-
-**Pravila za delo z AI:** konkreten opis, ena sprememba naenkrat, dejstva preverite sami, kar ni res, zbrišite.
 
 
 ## O tečaju
@@ -961,7 +860,7 @@ Erasmus+ KA210-VET MAKE&LEARN · ŠC Kranj · ETŠ Mija Stanimirović
 
 Ta tečaj je odprt (CC BY-SA 4.0). Lahko ga kopirate, prevedete in prilagodite.
 
-**Fotografije pri igri Ugani učilo** (Wikimedia Commons)
+**Fotografije zgodovinskih učil** (Wikimedia Commons)
 
 - A: Nelson, en.wikipedia, [CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:William_Stanley_Jevons_Logic_Piano.jpg)
 - B: Claus Ableiter, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Inca_Quipu.jpg)

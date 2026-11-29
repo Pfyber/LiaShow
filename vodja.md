@@ -61,7 +61,7 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 | Ura   | Blok                  | Ti                                                       |
 | ----- | --------------------- | -------------------------------------------------------- |
 | 9.00  | Včeraj in danes       | vsak 20 s na telefonu                                |
-| 9.05  | Ugani učilo           | pari ugibajo, ti na koncu razložiš 2 do 3 učila          |
+| 9.05  | Zgodovinska učila     | sprehod po tabeli, video Chladnijeve plošče              |
 | 9.15  | Trajnostna izdelava   | pet načel, kviz skupaj, pogovor                          |
 | 9.40  | Spoznavanje strojev   | v živo: od datoteke do izdelka na obeh strojih           |
 | 10.00 | Načrt učila           | do 10.30 morajo biti vsi tiski zagnani                   |
@@ -69,18 +69,7 @@ Akcijski načrt nastaja sproti: 1. dan vrstica o iskanju idej, 2. dan vrstica o 
 | 10.45 | Prototipi             | vrstni red za laser na tablo, 3 min na osebo; spodbujaj 2 do 3 kartonske različice |
 | 11.35 | Kriteriji             | zapišeš končno tabelo na tablo, fotografiraš             |
 
-**Ugani učilo:** vrstni red **B D G F H C A E**. Reci: »Nihče ne pozna vseh. Ugibajte, kaj počne.«
-
-| Črka | Učilo                    | Za razlago                                           |
-| ---- | ------------------------ | ---------------------------------------------------- |
-| B    | Quipu                    | Inki so števila zapisovali z vozli, desetiško        |
-| D    | Llullov krog             | vrteči krogi za kombiniranje pojmov                  |
-| G    | Pantograf                | paralelogram, ki risbo poveča ali pomanjša           |
-| F    | Chladnijeva plošča       | pesek na plošči pokaže vzorce zvoka                  |
-| H    | Taumatrop                | dve sliki na dveh straneh diska se zlijeta v eno     |
-| C    | Planimeter               | z obrisom lika izmeri ploščino                       |
-| A    | Jevonsov logični klavir  | mehansko reševanje logičnih nalog                    |
-| E    | Genaille–Lucasove palice | Napierjeve palice brez prenašanja                    |
+**Zgodovinska učila.** Brez naloge, samo zgodbe. Če je čas kratek, izberi tri: quipu, Chladnijeva plošča (z videom), taumatrop.
 
 **Kviz o strojih:** kartice laser, zobnika 3D-tisk, maketa karton, ravnilo ne izdelam.
 
