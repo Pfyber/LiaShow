@@ -454,24 +454,29 @@ Danes: fizično učilo
 
 _10 min_
 
-Osem učil, ki jih je nekdo naredil, ker ene stvari ni znal razložiti z besedami.
+Vsako od teh učil je nastalo, ker nekdo ene stvari ni znal razložiti z besedami.
 
-| | | |
-| - | - | - |
-| <img src="img/foto_quipu.jpg" alt="Quipu" style="width:120px; border-radius:6px"> | **15. stol.** · **Quipu** | Inki niso imeli pisave, imeli pa so vozle. Vozel na višini enic, desetic ali stotic je zapisal število. Tako so vodili davke in popise prebivalstva. |
-| <img src="img/foto_llull.jpg" alt="Llullov krog" style="width:120px; border-radius:6px"> | **okoli 1305** · **Llullov krog** | Ramon Llull je na vrteče kroge zapisal pojme. Z vrtenjem si dobil vse kombinacije. Leibniz je na njem gradil svojo kombinatoriko. |
-| <img src="img/foto_pantograf.jpg" alt="Pantograf" style="width:120px; border-radius:6px"> | **1603** · **Pantograf** | Christoph Scheiner je sestavil paralelogram iz letev. Z eno konico slediš risbi, druga jo nariše povečano ali pomanjšano. Podobni liki v roki. |
-| <img src="img/foto_chladni.jpg" alt="Chladnijeva plošča" style="width:120px; border-radius:6px"> | **1787** · **Chladnijeva plošča** | Ernst Chladni je kovinsko ploščo posul s peskom in jo vzbudil z violinskim lokom. Pesek se zbere tam, kjer plošča miruje. Napoleon je razpisal nagrado za razlago; leta 1816 jo je dobila Sophie Germain. |
-| <img src="img/foto_taumatrop.jpg" alt="Taumatrop" style="width:120px; border-radius:6px"> | **1825** · **Taumatrop** | Ptica na eni strani ploščice, kletka na drugi. Ko jo zavrtiš, je ptica v kletki. Igrača, ki pokaže, da oko sliki zlije v eno: začetek animacije. |
-| <img src="img/foto_planimeter.jpg" alt="Planimeter" style="width:120px; border-radius:6px"> | **1854** · **Polarni planimeter** | Jakob Amsler: s konico obkrožiš lik poljubne oblike, kolesce pokaže njegovo ploščino. Brez formule. |
-| <img src="img/foto_jevons.jpg" alt="Jevonsov logični klavir" style="width:120px; border-radius:6px"> | **1869** · **Jevonsov logični klavir** | William Stanley Jevons je s tipkami vnašal izjave, stroj pa je sam izpeljal sklepe. Eden prvih strojev, ki je računal z logiko, ne s števili. |
-| <img src="img/foto_genaille.jpg" alt="Genaille–Lucasove palice" style="width:120px; border-radius:6px"> | **1891** · **Genaille–Lucasove palice** | Izboljšane Napierjeve palice. Trikotniki vodijo oko do prave števke, zato pri množenju ni treba ničesar prenašati. |
+| Slika | Kdaj | Učilo |
+| ----- | ---- | ----- |
+| <img src="img/art_abak.png" alt="Abak" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **antika** | **Abak.** Kamenčki v žlebovih: vsak žleb je eno mesto, enice, desetice, stotice. Na Japonskem se računanja s sorobanom še danes učijo v osnovni šoli. |
+| <img src="img/foto_llull.jpg" alt="Llullov krog" style="width:110px; border-radius:6px"> | **okoli 1305** | **Llullov krog.** Ramon Llull je pojme zapisal na vrteče kroge. Z vrtenjem si dobil vse kombinacije. Leibniz je na tem gradil svojo kombinatoriko. |
+| <img src="img/foto_quipu.jpg" alt="Quipu" style="width:110px; border-radius:6px"> | **15. stol.** | **Quipu.** Inki niso imeli pisave, imeli pa so vozle. Vozel na višini enic, desetic ali stotic je zapisal število: davki, popisi, pridelek. |
+| <img src="img/foto_pantograf.jpg" alt="Pantograf" style="width:110px; border-radius:6px"> | **1603** | **Pantograf.** Paralelogram iz letev, ki ga je sestavil Christoph Scheiner. Z eno konico slediš risbi, druga jo nariše povečano ali pomanjšano. Podobni liki v roki. |
+| <img src="img/art_zemljevid.png" alt="Zemljevid sestavljanka" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **okoli 1766** | **Zemljevid sestavljanka.** John Spilsbury je zemljevid nalepil na les in ga razrezal po mejah držav. Prva sestavljanka na svetu je bila učilo za zemljepis. |
+| <img src="img/foto_chladni.jpg" alt="Chladnijeva plošča" style="width:110px; border-radius:6px"> | **1787** | **Chladnijeva plošča.** Ernst Chladni je ploščo posul s peskom in jo vzbudil z violinskim lokom. Pesek se zbere tam, kjer plošča miruje. Napoleon je razpisal nagrado za razlago, leta 1816 jo je dobila Sophie Germain. |
+| <img src="img/foto_taumatrop.jpg" alt="Taumatrop" style="width:110px; border-radius:6px"> | **1825** | **Taumatrop.** Ptica na eni strani ploščice, kletka na drugi. Ko jo zavrtiš, je ptica v kletki. Igrača, iz katere se je razvila animacija. |
+| <img src="img/art_froebel.png" alt="Froeblovi darovi" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **1837** | **Froeblovi darovi.** Friedrich Fröbel je odprl prvi vrtec in otrokom dal kroglo, valj in kocko. Igra je postala del pouka. |
+| <img src="img/foto_planimeter.jpg" alt="Planimeter" style="width:110px; border-radius:6px"> | **1854** | **Polarni planimeter.** Jakob Amsler: s konico obkrožiš lik poljubne oblike, kolesce pokaže njegovo ploščino. Brez formule. |
+| <img src="img/foto_jevons.jpg" alt="Jevonsov logični klavir" style="width:110px; border-radius:6px"> | **1869** | **Logični klavir.** William Stanley Jevons je s tipkami vnašal izjave, stroj pa je sam izpeljal sklepe. Eden prvih strojev, ki je računal z logiko, ne s števili. |
+| <img src="img/foto_genaille.jpg" alt="Genaille–Lucasove palice" style="width:110px; border-radius:6px"> | **1883, 1891** | **Édouard Lucas.** Najprej je izumil Hanojski stolp, uganko za rekurzijo, ki jo še danes rešujejo programerji. Na njegovo pobudo je Henri Genaille izboljšal Napierjeve palice: trikotniki vodijo oko do prave števke, zato pri množenju ni prenašanja. |
+| <img src="img/art_montessori.png" alt="Montessori" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **1907** | **Montessori.** Maria Montessori je naredila pripomočke, ki sami pokažejo napako: valj se prilega samo v svojo luknjo. Učitelju ni treba popravljati. |
+| <img src="img/art_cuisenaire.png" alt="Cuisenairjeve palčke" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **1952** | **Cuisenairjeve palčke.** Belgijski učitelj Georges Cuisenaire je števila spremenil v barvne palčke različnih dolžin. Seštevanje postane polaganje palčk drugo za drugo. |
+| <img src="img/art_zelva.png" alt="Logo želva" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **1967** | **Logo.** Seymour Papert in sodelavci so otrokom dali jezik, v katerem programirajo želvo, ki riše. Papertova ideja: otrok se najbolje uči, ko nekaj izdela. |
+| <img src="img/art_plosca.png" alt="Mikrokrmilnik" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **danes** | **Mikrokrmilniki in AI.** Arduino (2005) in micro:bit (2016) sta elektroniko prinesla v razred. Danes AI v nekaj minutah napiše spletno učilo. Učilo lahko naredi vsak učitelj ali dijak. |
 
 Chladnijeva plošča v živo:
 
 !?[Chladnijeva plošča, 2 min](https://www.youtube.com/watch?v=tFAcYruShow)<!-- style="max-width:560px" -->
-
-Več takih: [20 klasičnih učil](#36) v prilogah.
 
 
 ## Trajnostna izdelava
@@ -656,8 +661,6 @@ _30 min · v četverici, Kranj z Nišem_
 
 **Rezultat:** ocena vašega učila in ena izboljšava.
 
-Kdor učila ni delal, vidi, česar avtor ne vidi več.
-
 1. Eden pokaže svoje učilo, digitalno in fizično, 3 minute. Ne razlaga, ostali preizkušajo.
 2. Ostali ocenijo po kriterijih s 0, 1 ali 2 in povedo po en stavek: **Všeč mi je … · Želim si … · Kaj če …?**
 3. Naslednji.
@@ -816,40 +819,6 @@ Oba lista oddate meni. Hvala!
 
 
 # Priloge
-
-
-## 20 klasičnih učil za navdih
-
-Vsa so stara več desetletij ali stoletij in vsa jih lahko izdelate v makerspaceu.
-
-| 1 | 7 | 14 | 16 | 17 | 20 |
-| - | - | -- | -- | -- | -- |
-| ![](img/art_napier.png)<!-- style="height:70px" --> | ![](img/art_hanoi.png)<!-- style="height:70px" --> | ![](img/art_zoetrop.png)<!-- style="height:70px" --> | ![](img/art_sifra.png)<!-- style="height:70px" --> | ![](img/art_jacquard.png)<!-- style="height:70px" --> | ![](img/art_seguin.png)<!-- style="height:70px" --> |
-
-| #  | Učilo                          | Leto       | Kaj uči                      | Izdelava          |
-| -- | ------------------------------ | ---------- | ---------------------------- | ----------------- |
-| 1  | Napierjeve palice              | 1617       | množenje                     | laser             |
-| 2  | logaritemsko računalo          | ok. 1630   | logaritmi                    | laser             |
-| 3  | geoplošča                      | 1950-a     | liki, ploščina, koti         | laser, zatiči     |
-| 4  | Dienesove kocke                | 1960-a     | mestne vrednosti, dvojiško   | 3D-tisk           |
-| 5  | Montessori zlate perle         | zač. 1900  | enice, desetice, stotice     | perle, žica       |
-| 6  | Soma kocka                     | 1933       | prostorska predstava         | les, 3D-tisk      |
-| 7  | Hanojski stolp                 | 1883       | rekurzija, algoritmi         | laser, palice     |
-| 8  | Keplerjeva telesa              | 1596       | geometrijska telesa          | laser, 3D-tisk    |
-| 9  | astrolab                       | antika     | zvezde, čas, koti            | laser             |
-| 10 | planetarij (orrery)            | ok. 1704   | gibanje planetov             | 3D-tisk, zobniki  |
-| 11 | mehanski števec                | 1642       | prenos pri seštevanju        | 3D-tisk           |
-| 12 | camera obscura                 | antika     | optika, oko                  | karton, leča      |
-| 13 | stereoskop                     | 1838       | 3D vid                       | laser, leči       |
-| 14 | zoetrop                        | 1834       | animacija                    | karton, laser     |
-| 15 | laterna magika                 | 17. stol.  | projekcija                   | škatla, LED       |
-| 16 | Albertijev disk                | 1467       | šifriranje                   | laser             |
-| 17 | Jacquardove luknjane kartice   | 1804       | programiranje                | laser             |
-| 18 | Morsejev telegraf              | 1830-a     | kodiranje signalov           | les, ESP32        |
-| 19 | Vesalijeva anatomija           | 1543       | plasti telesa                | laser, papir      |
-| 20 | Séguinova deska                | 1840-a     | oblike, vključevanje         | laser             |
-
-
 
 
 ## O tečaju

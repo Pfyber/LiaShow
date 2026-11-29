@@ -22,7 +22,7 @@ README.md          the workshop course (v2.x, Slovenian, LiaScript). Each teache
                    when 3D/laser makes sense, criteria), idea bank for the year, documents at the end of day 3.
 vodja.md           facilitator script for README.md (prep checklist, timings, answers). Not for participants.
 liascript-zmore.md LiaScript showcase course, linked from the README notebook slide; "Nazaj na delavnico" links to README.md
-img/               line-art illustrations (art_*.png), guessing-game photos (foto_*.jpg, credits in README "O tečaju"),
+img/               line-art illustrations (art_*.png), photos of historical aids (foto_*.jpg, credits in README "O tečaju"),
                    app screenshots (shot_*.png / .jpg)
 delovni-listi/     only the two sheets still used: 09_akcijski_nacrt (PDF + HTML source, print with Edge headless)
                    and 12_vprasalnik. Both bilingual sl/sr.
@@ -41,7 +41,7 @@ Course URL: `https://liascript.github.io/course/?https://raw.githubusercontent.c
   (problem-to-aid-type table, idea card stored in LiaScript survey fields, "is digital worth it" check), break,
   build a web app (prompt A) or a LiaScript notebook (prompt B) with AI, publish on GitHub (Pages for A), close
   with one line in the action plan.
-- Day 2, physical aid: show apps, guessing game (Ugani učilo), sustainable making (principles, materials, never PVC
+- Day 2, physical aid: show apps, history walk (Zgodovinska učila, no task), sustainable making (principles, materials, never PVC
   in the laser, when 3D/laser makes sense + quiz), machines (safety, demo), plan (2–3 sketches, file for printer or
   laser with QR), break, prototypes (several cardboard versions, best gets printed/cut parts + QR), shared criteria
   (coordinator's six as start, scale 0/1/2), one line in the action plan.
@@ -57,12 +57,12 @@ Course URL: `https://liascript.github.io/course/?https://raw.githubusercontent.c
 - Prompts for AI: participants paste what they have into labelled empty lines; the AI asks for the rest. No bracket forms to fill in.
 - Design: minimal. In LiaScript dark mode, image galleries crop pictures on black; prefer inline `<img>` with fixed width, or no image.
 - Facts about the project come only from the Erasmus+ application. Do not invent numbers or dates.
-- Historical facts in the guessing game and the 20-aids table must stay accurate. Check before changing years.
+- Historical facts on the Zgodovinska učila slide must stay accurate. Check before changing years.
 
 ## LiaScript conventions used
 
 - Header comment block at the top (author, email, version, comment, logo).
-- `#` = day/chapter, `##` = slide, `###` = sub-page. Internal links use slide numbers (`#10` = 3. Ideja, `#37` = 20 klasičnih učil); recheck them after adding or removing slides.
+- `#` = day/chapter, `##` = slide, `###` = sub-page. Internal links, if any, use slide numbers; recheck them after adding or removing slides.
 - Quizzes: `[( )]`/`[(X)]` single choice, `[[ ]]`/`[[X]]` multiple, `[[answer]]` text, `[[ a | (b) | c ]]` dropdown, solution block between lines of `*`.
 - Survey answers stay in the participant's browser, so never use surveys for anything the facilitator must collect.
 - Inline icons (simpleicons CDN, EU flag from Wikimedia) must be HTML `<img>`; markdown images inside text break the line.
