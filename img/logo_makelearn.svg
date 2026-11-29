@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200">
+  <rect width="640" height="200" fill="#ffffff"/>
+  <rect x="40" y="40" width="120" height="120" rx="22" fill="#1f4fd1"/>
+  <text x="100" y="98" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="36" fill="#ffffff">M&amp;L</text>
+  <rect x="66" y="112" width="68" height="6" rx="3" fill="#f2b705"/>
+  <text x="190" y="112" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="56" fill="#1f4fd1">MAKE&amp;LEARN</text>
+  <text x="192" y="148" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#555555">Erasmus+ · ŠC Kranj · ETŠ Mija Stanimirović</text>
+</svg>

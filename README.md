@@ -5,7 +5,8 @@ version:  2.1.0
 language: sl
 comment:  MAKE&LEARN. Usposabljanje učiteljev, tri dopoldneve, 9.00–12.00, ŠC Kranj, MladLab.
           Ta tečaj je hkrati primer: vse, kar vidite, je en sam markdown v LiaScriptu.
-logo:     img/art_tangram.png
+logo:     img/logo_makelearn.svg
+icon:     img/logo_makelearn_icon.svg
 tags:     MAKE&LEARN, Erasmus+, učila, LiaScript
 -->
 
