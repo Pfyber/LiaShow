@@ -625,13 +625,7 @@ Na vsaki ploskvi vgraviran en simbol, globina 1 mm: U, I, R, P, Ω, A.
 Mere naj bodo na vrhu kode kot spremenljivke, da jih lahko spremenim.
 ```
 
-**Dobro je vedeti**
 
-- Vedno zahtevajte milimetre in preverite mere v Inkscapu ali OpenSCAD, preden pošljete na stroj.
-- Laser odreže 0,1 do 0,2 mm materiala. Za dele, ki se morajo prilegati, naj AI to upošteva.
-- Pri 3D-tisku pustite med deli, ki se prilegajo, 0,2 do 0,3 mm zračnosti.
-- STL, ki ga AI napiše neposredno, je pogosto pokvarjen. OpenSCAD je zanesljivejša pot.
-- Barve in debeline črt za rez in gravuro določa vaš laser. Napišite jih v poziv.
 
 
 ## Kriteriji za oceno učila
