@@ -58,6 +58,8 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 
 _10 min_
 
+**Luka Colarič** · učitelj računalništva, ŠC Kranj · [luka.colaric@sckr.si](mailto:luka.colaric@sckr.si)
+
 Delavnica je del projekta Erasmus+ **MAKE&LEARN**. Kar poskusite te tri dni, boste do junija ponovili z dijaki.
 
 | 2                                      | 10                     | 20+                         | 15                 |
