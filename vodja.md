@@ -1,7 +1,7 @@
 <!--
 author:   Luka Colarič
 email:    luka.colaric@sckr.si
-version:  2.1.0
+version:  2.2.0
 comment:  Scenarij za vodjo delavnice MAKE&LEARN, različica za README.md (nova delavnica). Ni za udeležence: vsebuje rešitve.
 -->
 

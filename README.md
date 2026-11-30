@@ -1,7 +1,7 @@
 <!--
 author:   Luka Colarič
 email:    luka.colaric@sckr.si
-version:  2.1.0
+version:  2.2.0
 language: sl
 comment:  MAKE&LEARN. Usposabljanje učiteljev, tri dopoldneve, 9.00–12.00, ŠC Kranj, MladLab.
           Ta tečaj je hkrati primer: vse, kar vidite, je en sam markdown v LiaScriptu.
