@@ -26,14 +26,10 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Europe.svg" alt="EU" style="height:22px; vertical-align:middle; margin-right:6px"> Sofinancira Evropska unija · Erasmus+ KA210-VET
 
 
-## Kako delamo
+## kaj delamo
 
-> Povej mi in bom pozabil. Pokaži mi in si bom morda zapomnil. Vključi me in bom razumel.
->
-> _verjetno Benjamin Franklin_
-
-- Vsak učitelj ima svoj učni cilj in na koncu svoje učilo. Prototipov je lahko več.
-- Kodo napiše AI, osnova je vaša.
+- Rad bi,da vsak učitelj najde svoj učni cilj in na koncu svoje učilo. Prototipov je lahko več.
+- Kodo napiše AI, učni cilji, ideje, koncepti so vaši.
 
 **Potrebujete:** prenosnik, <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
 
@@ -51,7 +47,7 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 | 11.30 | Objava                         |
 | 11.50 | Zaključek dneva                |
 
-**Danes:** učni cilj, ideja in delujoče digitalno učilo na spletu.
+**Danes:** učni cilj, ideja in digitalno učilo na spletu.
 
 
 ## Dobrodošli in projekt
@@ -60,7 +56,7 @@ _10 min_
 
 **Luka Colarič** · učitelj računalništva, ŠC Kranj · [luka.colaric@sckr.si](mailto:luka.colaric@sckr.si)
 
-Delavnica je del projekta Erasmus+ **MAKE&LEARN**. Kar poskusite te tri dni, boste do junija ponovili z dijaki.
+Delavnica je del projekta Erasmus+ **MAKE&LEARN**. 
 
 | 2                                      | 10                     | 20+                         | 15                 |
 | -------------------------------------- | ---------------------- | --------------------------- | ------------------ |
@@ -82,14 +78,13 @@ Bistvo projekta: **učila naredijo dijaki skupaj z učitelji**, kjer se da iz re
 _15 min_
 
 
-**Krog, ena minuta na osebo:**
+**Debata - ena minuta na osebo:**
 
-1. ime, predmet,
-2. **ena snov, ki jo dijaki težko razumejo.**
+1. ime, predmet
+2. snov, ki jo dijaki težko razumejo.
 
-Dobre ideje zapišite na listek.
 
-**Partner:** nekdo iz druge šole, s sorodnim predmetom. Vsak dela svoje učilo, partner pomaga in preizkuša.
+**Partner:** nekdo iz druge šole. Vsak dela svoje učilo, partner pomaga in preizkuša.
 
 
 ## Kakovostno učilo
@@ -107,26 +102,22 @@ Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
 | ![](img/foto_chladni.jpg)<!-- style="height:55px" -->   | več čutil             | Chladnijeva plošča: zvok vidiš v pesku         |
 | ![](img/art_abak.png)<!-- style="height:55px" -->       | za vse dijake         | abak: deluje brez branja in brez jezika        |
 
-V projektu ocenjujemo tri stvari: **jasen pedagoški namen, prenaša informacije, uporabno pri pouku.**
+Pri učilih so pomembne vsaj te tri stvari: **jasen pedagoški namen, prenašanje informacije, uporabno pri pouku.**
 
 **2. Učni cilj**
 
-Učni cilj pove, kaj dijak po uporabi učila **zna narediti**, česar prej ni znal. Ne opisuje snovi in ne tega, kar dela učitelj, ampak znanje, ki ga pri dijaku vidite.
+Učni cilj pove, kaj dijak po uporabi učila **zna narediti**. 
 
 > Po uporabi dijak zna ______.
 
-Na prazno mesto pride glagol, ki ga lahko opazite, in vsebina.
-
-| To še ni cilj                                  | To je cilj                                                          |
+| Ni cilj                                  | Cilj                                                          |
 | ---------------------------------------------- | ------------------------------------------------------------------- |
 | tema: Ohmov zakon                              | Dijak izračuna tok v vezju z enim uporom.                           |
 | dejavnost: dijaki gledajo simulacijo           | Dijak napove, kako se tok spremeni, ko povečamo upor.               |
 | namen učitelja: razložim varnost pri delu      | Dijak našteje tri pravila varnega dela in jih pokaže v delavnici.  |
 | ni ga mogoče videti: dijak razume ulomke       | Dijak razvrsti ulomke po velikosti.                                 |
 
-Izhodišče je cilj iz učnega načrta ali kataloga znanja. Ti so široki, zato ga za učilo zožite na enega, ki ga učilo doseže.
-
-**Zakaj je pomemben:** iz cilja veste, kaj mora učilo narediti. Po njem tudi preverite, ali učilo deluje. Prvi kriterij za oceno učila je prav povezava z učnim ciljem.
+Izhodišče je lahko cilj iz učnega načrta ali kataloga znanja.
 
 Kateri cilji so dovolj konkretni, da jih preverite?
 
@@ -135,16 +126,14 @@ Kateri cilji so dovolj konkretni, da jih preverite?
 [[X]] Dijak pretvori dvojiško število v desetiško.
 [[ ]] Dijak razume pomen varnosti pri delu.
 [[X]] Dijak razvrsti dogodke 2. svetovne vojne po vrsti.
-*****************************************************************
-
-»Spozna« in »razume« se dogajata v glavi in ju ni mogoče videti. Isti cilj z dejanjem: »Dijak našteje tri pravila varnega dela in jih pokaže v delavnici.«
-
-*****************************************************************
-
-**3. Od roke do simbola**
 
 
-Psiholog Jerome Bruner je leta 1966 opisal tri stopnje: **konkretno** (z rokami), **slikovno** (s sliko), **abstraktno** (s simboli). Šola pogosto začne kar pri simbolih.
+**3. Konkretno, slikovno, abstraktno**
+
+
+Psiholog Jerome Bruner (1966) opisal tri stopnje: **konkretno** (z rokami), **slikovno** (s sliko), **abstraktno** (s simboli). Šola pogosto začne kar pri simbolih.
+
+![alt text](image.png)
 
 | Predmet         | Konkretno                                | Slikovno               | Abstraktno        |
 | --------------- | ---------------------------------------- | ---------------------- | ----------------- |
@@ -159,15 +148,17 @@ Učilo je pogosto manjkajoči korak med konkretnim in abstraktnim.
 
 ## Od problema do ideje
 
-_35 min · vsak svojo kartico_
+_35 min · vsak zase_
 
-**Rezultat:** kartica ideje: problem, cilj, ideja.
+**Rezultat:** definiran problem, cilj in ideja.
 
-|             | Primer: elektrotehnika, 2. letnik                                                                     |
-| ----------- | ----------------------------------------------------------------------------------------------------- |
-| **Problem** | Dijaki formulo $U = R \cdot I$ znajo na pamet, ne znajo pa napovedati, zakaj žarnica sveti šibkeje.   |
-| **Cilj**    | Po uporabi dijak zna napovedati, kako se tok spremeni, ko povečamo upor.                              |
-| **Ideja**   | Simulator vezja z drsnikom za upor. Dijak premika drsnik in opazuje tok in žarnico. Nauči se, da večji upor pomeni manjši tok. |
+Trije primeri iz različnih predmetov:
+
+|             | Elektrotehnika                                                        | Matematika                                                      | Zgodovina                                                          |
+| ----------- | --------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------ |
+| **Problem** | Formulo $U = R \cdot I$ znajo, ne vedo pa, zakaj žarnica sveti šibkeje. | Mislijo, da je $\frac{1}{4}$ več kot $\frac{1}{3}$, ker je 4 več kot 3. | Letnice znajo na pamet, ne vedo pa, kaj je bilo prej in kaj pozneje. |
+| **Cilj**    | Po uporabi dijak zna napovedati, kako se tok spremeni, ko povečamo upor. | Po uporabi dijak zna razvrstiti ulomke po velikosti.            | Po uporabi dijak zna razvrstiti ključne dogodke obdobja po vrsti.  |
+| **Ideja**   | Simulator vezja: dijak premika drsnik za upor in opazuje žarnico.     | Ulomki kot deli kroga: dijak jih polaga drugega ob drugega in primerja. | Časovnica: dijak dogodke povleče na pravo mesto, učilo pokaže napake. |
 
 **1. Problem** · 10 min
 
@@ -175,8 +166,8 @@ Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
 | Preveč splošno       | Dovolj natančno                                                       |
 | -------------------- | --------------------------------------------------------------------- |
-| Ohmov zakon          | formulo znajo, ne znajo pa napovedati, kaj se zgodi z žarnico         |
-| ulomki               | mislijo, da je $\frac{1}{4}$ več kot $\frac{1}{3}$, ker je 4 več kot 3 |
+| zobniški prenos      | ne vedo, kateri zobnik se vrti hitreje in zakaj                       |
+| mol                  | zamenjujejo maso snovi in množino snovi                               |
 | podatkovne baze      | pišejo SELECT brez WHERE in ne vedo, zakaj dobijo vse vrstice         |
 | angleški časi        | zamenjujejo present perfect in past simple                            |
 
