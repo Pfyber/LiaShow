@@ -52,7 +52,6 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 
 ## Dobrodošli in projekt
 
-_10 min_
 
 **Luka Colarič** · učitelj računalništva, ŠC Kranj · [luka.colaric@sckr.si](mailto:luka.colaric@sckr.si)
 
@@ -75,8 +74,6 @@ Bistvo projekta: **učila naredijo dijaki skupaj z učitelji**, kjer se da iz re
 
 ## Spoznavanje
 
-_15 min_
-
 
 **Debata - ena minuta na osebo:**
 
@@ -89,8 +86,6 @@ _15 min_
 
 ## Kakovostno učilo
 
-_25 min · pogovor_
-
 Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
 
 **1. Kaj ima dobro učilo?**
@@ -98,7 +93,7 @@ Vsako učilo je nastalo, ker nekdo nečesa ni znal razložiti samo z besedami.
 |                                                         | Lastnost              | Primer                                         |
 | ------------------------------------------------------- | --------------------- | ---------------------------------------------- |
 | ![](img/art_montessori.png)<!-- style="height:55px" --> |     pokaže napako    | Montessori: kos se ne prilega, če je narobe    |
-| ![](img/art_cuisenaire.png)<!-- style="height:55px" --> | en pojem              | Cuisenairjeve palčke: števila kot dolžine      |
+| ![](img/art_cuisenaire.png)<!-- style="height:55px" --> | en koncept              | Cuisenairjeve palčke: števila kot dolžine      |
 | ![](img/foto_chladni.jpg)<!-- style="height:55px" -->   | več čutil             | Chladnijeva plošča: zvok vidiš v pesku         |
 | ![](img/art_abak.png)<!-- style="height:55px" -->       | za vse dijake         | abak: deluje brez branja in brez jezika        |
 
@@ -131,7 +126,7 @@ Kateri cilji so dovolj konkretni, da jih preverite?
 **3. Konkretno, slikovno, abstraktno**
 
 
-Psiholog Jerome Bruner (1966) opisal tri stopnje: **konkretno** (z rokami), **slikovno** (s sliko), **abstraktno** (s simboli). Šola pogosto začne kar pri simbolih.
+Psiholog Jerome Bruner(1966) opisal tri stopnje: **konkretno** (z rokami), **slikovno** (s sliko), **abstraktno** (s simboli). Šola pogosto začne kar pri simbolih.
 
 ![alt text](image.png)
 
@@ -148,8 +143,6 @@ Učilo je pogosto manjkajoči korak med konkretnim in abstraktnim.
 
 ## Od problema do ideje
 
-_35 min · vsak zase_
-
 **Rezultat:** definiran problem, cilj in ideja.
 
 Trije primeri iz različnih predmetov:
@@ -160,7 +153,7 @@ Trije primeri iz različnih predmetov:
 | **Cilj**    | Po uporabi dijak zna napovedati, kako se tok spremeni, ko povečamo upor. | Po uporabi dijak zna razvrstiti ulomke po velikosti.            | Po uporabi dijak zna razvrstiti ključne dogodke obdobja po vrsti.  |
 | **Ideja**   | Simulator vezja: dijak premika drsnik za upor in opazuje žarnico.     | Ulomki kot deli kroga: dijak jih polaga drugega ob drugega in primerja. | Časovnica: dijak dogodke povleče na pravo mesto, učilo pokaže napake. |
 
-**1. Problem** · 10 min
+**1. Problem** · 
 
 Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
@@ -173,19 +166,13 @@ Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
 
 **Vprašanje:** Kje v uri se zatakne? 
 
-**2. Cilj** · 5 min
+**2. Cilj** ·
 
-Vzemite cilj iz učnega načrta ali kataloga znanja, ki sodi k vašemu problemu, in ga zožite.
+Vzemite cilj iz učnega načrta ali kataloga znanja.
 
 > Po uporabi dijak zna ____________.
 
-| Glagoli, ki jih vidite                                             | Glagoli, ki jih ne vidite     |
-| ------------------------------------------------------------------ | ----------------------------- |
-| izračuna, napove, razvrsti, poveže, poišče napako, sestavi, pokaže | spozna, razume, ve, se zaveda |
-
-**Preizkus cilja:** kako bi v petih minutah preverili, ali ga dijak zna? Če ne veste, je cilj preširok ali premalo konkreten.
-
-**3. Ideja** · 15 min
+**3. Ideja** ·
 
 Nekaj predlogov glede na problem.
 
@@ -205,27 +192,15 @@ Idejo opišite v treh stavkih:
 2. **Kaj dijak počne** z njim?
 3. **Česa se nauči?**
 
-**4. Preveri digitalno idejo** · 5 min
-
-Kaj drži za vašo idejo?
-
-[[a]] Dijak dobi nekaj, česar papir ne da: takojšen odziv, gibanje, naključne naloge.
-[[b]] Deluje v eni minuti, brez prijave in brez navodil.
-[[c]] Dijak razmišlja o snovi, ne o gumbih.
-[[d]] Uporabili bi ga več kot enkrat.
-
 
 ## Odmor
 
-_15 min · nadaljujemo ob 10.40_
+_15 min_
 
 Po odmoru potrebujete prijavo v GitHub in AI.
 
 
 ## Izdelava digitalnega učila
-
-_50 min · vsak svoje_
-
 
 **Rezultat:** delujoče digitalno učilo za vaš cilj.
 
@@ -247,7 +222,7 @@ Knjižnici učil: [Generator frekvence](https://pfyber.github.io/DidLib/ucila/co
 **Pravila za delo z AI**
 
 1. Bolj konkreten opis, boljši rezultat.
-2. Popravi eno stvar naenkrat: »Spremeni samo X«
+2. Popravi eno stvar naenkrat.
 3. Dejstva preverite sami.
 
 
@@ -359,9 +334,6 @@ Vrni samo markdown, brez razlage.
 
 ## Objava
 
-_20 min · skupaj, korak za korakom_
-
-
 **Rezultat:** učilo na spletu, ki ga odpre vsak brskalnik.
 
 - <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **GitHub** je brezplačen prostor za datoteke na spletu.
@@ -375,31 +347,17 @@ _20 min · skupaj, korak za korakom_
    Kliknite **Commit changes**.
 3. **Samo za A.** <img src="https://cdn.simpleicons.org/githubpages/3b82f6" alt="GitHub Pages" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **Settings → Pages**: Branch **main**, **/ (root)**, **Save**. Počakajte 1 do 2 minuti.
 
-| Kaj               | Naslov                                                                                           |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| A: aplikacija     | `https://uporabnik.github.io/ohmov-zakon/`                                                      |
-| B: zvezek         | `https://liascript.github.io/course/?https://raw.githubusercontent.com/uporabnik/ohmov-zakon/main/README.md` |
-
-Namesto `uporabnik` vaše GitHub ime. Preizkus: odprite na telefonu.
-
-| Če …                    | Naredite                                                       |
-| ----------------------- | -------------------------------------------------------------- |
-| stran kaže 404          | počakajte še minuto; ime mora biti točno `index.html`          |
-| Pages ni na voljo       | repozitorij mora biti Public                                   |
-
 
 ## Zaključek dneva
-
-_10 min_
 
 - [x] učni cilj in ideja v treh stavkih
 - [x] digitalno učilo na spletu
 - [x] listek z ostalimi idejami
 
-1. Povezavo do učila pošljite v Teams.
-2. Krog: ena stvar, ki jo boste preizkusili sami z več časa.
+1. Povezavo do učila shranite.
+2. Debata: ena stvar, ki jo boste preizkusili sami z več časa.
 
-**Jutri:** isti cilj, fizično učilo.
+**Jutri:** nov ali isti cilj, fizično učilo.
 
 
 # 2. dan: fizično učilo
@@ -415,23 +373,18 @@ _10 min_
 | 10.45 | Prototipi                      |
 | 11.35 | Kriteriji za oceno učila       |
 
-**Danes odnesete:** enega ali več prototipov, najboljši s QR kodo, in skupne kriterije za oceno učil.
+**Danes odnesete:** enega ali več prototipov.
 
 **Fotografije korakov izdelave** potrebujete za knjižnico učil.
 
 
 ## Včeraj in danes
 
-_5 min_
 Včeraj: podlaga za digitalno učilo.
-
-Danes: fizično učilo
+Danes: fizično učilo.
 
 
 ## Zgodovinska učila
-
-_10 min_
-
 Vsako od teh učil je nastalo, ker nekdo ene stvari ni znal razložiti z besedami.
 
 | Slika | Kdaj | Učilo |
@@ -452,19 +405,12 @@ Vsako od teh učil je nastalo, ker nekdo ene stvari ni znal razložiti z besedam
 | <img src="img/art_zelva.png" alt="Logo želva" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **1967** | **Logo.** Seymour Papert in sodelavci so otrokom dali jezik, v katerem programirajo želvo, ki riše. Papertova ideja: otrok se najbolje uči, ko nekaj izdela. |
 | <img src="img/art_plosca.png" alt="Mikrokrmilnik" style="width:110px; background:#fff; border-radius:6px; padding:4px"> | **danes** | **Mikrokrmilniki in AI.** Arduino (2005) in micro:bit (2016) sta elektroniko prinesla v razred. Danes AI v nekaj minutah napiše spletno učilo. Učilo lahko naredi vsak učitelj ali dijak. |
 
-Chladnijeva plošča v živo:
-
-!?[Chladnijeva plošča, 2 min](https://www.youtube.com/watch?v=tFAcYruShow)<!-- style="max-width:560px" -->
-
 
 ## Trajnostna izdelava
-
-_25 min · pogovor_
 
 **1. Pet načel**
 
 1. **Poglej, kaj že imamo.** Karton, odpadni les, stare igre, stara elektronika.
-2. **Najprej karton.** Stroj pride na vrsto šele, ko ideja deluje.
 3. **Manj materiala.** Manjši model, manj polnila pri tisku, deli tesno skupaj na plošči.
 4. **Razstavljivo.** Vijaki in utori namesto lepila. Zamenja se en del.
 5. **Za več let.** Učilo, ki ga uporabljamo vsako leto, naj bo trpežno.
@@ -483,12 +429,12 @@ _25 min · pogovor_
 
 **3. Kdaj je stroj smiseln**
 
-| 3D-tisk ali laser je smiseln                     | Ni smiseln                                      |
-| ------------------------------------------------ | ----------------------------------------------- |
-| potrebujete več enakih kosov, npr. za ves razred | en kos, ki ga hitro naredite iz kartona         |
-| deli se morajo natančno prilegati                | stvar že obstaja v šoli ali v trgovini          |
-| učilo bo zdržalo več let                         | uporabite ga enkrat                             |
-| dijaki se ob izdelavi kaj naučijo                | stroj je tam samo, ker je zanimiv               |
+| 3D-tisk ali laser je smiseln                     | 
+| ------------------------------------------------ | 
+| potrebujete več enakih kosov, npr. za ves razred | 
+| deli se morajo natančno prilegati                | 
+| učilo bo zdržalo več let                         | 
+| dijaki se ob izdelavi kaj naučijo                |           
 
 **Kaj izbrati?**
 
@@ -500,10 +446,6 @@ Dva zobnika, ki se morata natančno ujemati
 
 [[ karton | (3D-tisk) | laser | ne izdelam ]]
 
-Maketa, s katero jutri zjutraj predstavite idejo
-
-[[ (karton) | 3D-tisk | laser | ne izdelam ]]
-
 Ravnilo za vsakega dijaka
 
 [[ karton | 3D-tisk | laser | (ne izdelam) ]]
@@ -511,12 +453,9 @@ Ravnilo za vsakega dijaka
 
 ## Spoznavanje strojev
 
-_20 min · v makerspaceu_
-
 **Varnost:**
-
-1. Laser ne dela brez nadzora.
-2. Odsesavanje je vedno vklopljeno.
+1. Laser vedno pod nadzorom.
+2. Odsesavanje naj bo vedno vklopljeno.
 3. Šoba 3D-tiskalnika je vroča, nad 200 °C.
 
 
@@ -536,13 +475,12 @@ V živo: od datoteke do izdelka.
 
 ## Načrt učila
 
-_30 min · vsak svoje_
 
 **Rezultat:** skica, izbrana tehnika in datoteka za stroj.
 
-**1. Ideja** · 10 min
+**1. Ideja** ·
 
-Idejo preoblikujte z dvema ali tremi vprašanji:
+Znano idejo preoblikujte z dvema ali tremi vprašanji:
 
 | Vprašanje                                          |
 | -------------------------------------------------- |
@@ -554,9 +492,9 @@ Idejo preoblikujte z dvema ali tremi vprašanji:
 
 **Primer:** Spomin. Pare slik zamenjamo s pari pojem in formula. Na hrbtno stran dodamo QR kodo z razlago. Kartice povečamo za ves razred na tabli.
 
-**2. Skica** · 10 min
+**2. Skica** · 
 
-Na papir narišite dve ali tri različice, z deli in materiali. Pri vsakem delu se odločite: karton, laser ali 3D-tisk.
+Na papir narišite dve ali tri različice, z deli in materiali. 
 
 **3. Datoteka** · 10 min
 
@@ -570,21 +508,16 @@ STL in SVG shranite za knjižnico učil.
 
 ## Odmor
 
-_15 min · nadaljujemo ob 10.45_
+_15 min_
 
 
 ## Prototipi
 
-_50 min · vsak svoje_
-
 **Rezultat:** eden ali več prototipov
 
-- Prototip pokaže, ali ideja deluje v roki. Več hitrih prototipov pove več kot en dodelan.
-- Iz kartona dve ali tri različice iste ideje ali druga ideja z listka.
-- Najboljši dobi izrezane in natisnjene dele ter QR kodo.
-- Laser po vrsti, 3 minute na osebo.
+- Prototip pokaže, ali ideja deluje v roki.
 
-**Preizkus:** partner vzame prototipe v roke brez vaših navodil. Ali ve, kaj naj počne?
+**Preizkus:** partner vzame prototipe v roke brez vaših navodil.
 
 **Ideje: AI pri izdelavi**
 
@@ -623,28 +556,25 @@ Mere naj bodo na vrhu kode kot spremenljivke, da jih lahko spremenim.
 
 ## Kriteriji za oceno učila
 
-_25 min · skupaj_
-
 **Rezultat:** skupni kriteriji za oceno učil.
 
 Izhodišče:
 
 | Kriterij                  | Vprašanje                                                       |
 | ------------------------- | --------------------------------------------------------------- |
-| povezava z učnim ciljem   | Ali dijak po uporabi zna to, kar piše v cilju?                  |
+| povezava z učnim ciljem   | Ali dijak po uporabi zna, kar piše v cilju?                  |
 | didaktična vrednost       | Ali se z njim nauči več ali lažje kot brez njega?               |
 | funkcionalnost            | Ali deluje vsakič, brez pomoči učitelja?                        |
-| varnost                   | Ali je varno: robovi, majhni deli, elektrika, vročina?          |
-| trajnost                  | Iz česa je, koliko materiala porabi, koliko odpadkov nastane?   |
-| ponovna uporaba           | Ali ga lahko uporabi naslednji razred ali drug učitelj?         |
+| varnost                   | Ali je varno?          |
+| trajnost                  | Koliko materiala porabi, koliko odpadkov nastane?   |
 
-1. **V paru,** 5 min: kateri kriterij je za vaš predmet najpomembnejši? Kaj manjka? Projekt posebej poudarja vključevanje: ali učilo lahko uporabi tudi dijak, ki slabše bere, slabše vidi ali ne govori jezika?
-2. **Skupaj,** 10 min: vsak par predlaga eno spremembo. Zapišemo končno tabelo.
+1. **Debata** kateri kriterij je za vaš predmet najpomembnejši?Kaj manjka?
+Projekt poudarja vključevanje: ali učilo lahko uporabi tudi dijak, ki slabše bere, slabše vidi ali ne govori jezika?
 3. **Lestvica:** 0 ne, 1 delno, 2 da.
 
 **Dijaki:** Učilo najbolje preizkusijo dijaki, ki ga niso delali, z istimi kriteriji.
 
-**Jutri:** dokončate učilo in pošljete gradivo za knjižnico.
+**Jutri:** Pošljete gradivo za knjižnico.
 
 
 # 3. dan: ideje in načrt
@@ -667,8 +597,6 @@ Izhodišče:
 
 ## Ocena po kriterijih
 
-_30 min · v četverici, Kranj z Nišem_
-
 **Rezultat:** ocena vašega učila in ena izboljšava.
 
 1. Eden pokaže svoje učilo, digitalno in fizično, 3 minute. Ne razlaga, ostali preizkušajo.
@@ -684,20 +612,19 @@ Ocena učila, ki ga preizkušate (0 ne, 1 delno, 2 da):
 [         ] funkcionalnost
 [         ] varnost
 [         ] trajnost
-[         ] ponovna uporaba
+
 
 
 ## Dokončanje in gradivo za knjižnico
 
-_40 min · vsak svoje_
 
 **Rezultat:** dokončano učilo in mail z gradivom za knjižnico.
 
-**1. Izboljšava** · 20 min
+**1. Izboljšava** · 
 
 Izboljšava iz ocene. Nato fotografije: naslovna, po ena za vsak korak izdelave in ostali prototipi.
 
-**2. Mail** · 20 min
+**2. Mail** · 
 
 Na **luka.colaric@sckr.si**, zadeva _Učilo: priimek, naslov učila_. V svojem jeziku, v alinejah je dovolj.
 
@@ -716,19 +643,17 @@ Iz tega pripravim stran v [knjižnici učil](https://pfyber.github.io/DidLib/), 
 
 ## Odmor
 
-_15 min · nadaljujemo ob 10.35_
+_15 min_
 
 
 ## Banka idej za leto
-
-_25 min · vsak zase, nato skupaj_
 
 
 **Rezultat:** 3 do 5 idej za učila, ki jih lahko vaši dijaki naredijo do junija.
 
 Do junija bo na vsaki šoli deset učil.
 
-**1. Vsak zase** · 10 min
+**1. Vsak zase**
 
 Za vsako idejo en listek: **problem → vrsta učila → digitalno, fizično ali oboje.**
 
@@ -744,9 +669,9 @@ Dobra kombinacija: predmet v roki in nekaj na zaslonu.
 | kocka s simboli                | aplikacija, ki preveri odgovor          | kemijski elementi                   |
 
 
-**2. Skupaj** · 10 min
+**2. Skupaj**
 
-Listki na steno, po predmetih. Pika na ideje, ki bi jih prevzeli. 
+Listki na steno, po predmetih. Pika na ideje, ki so vam všeč. 
 
 **3. Izbira** · 5 min
 
@@ -755,25 +680,22 @@ Ideja, s katero začnete z dijaki, gre v akcijski načrt.
 
 ## Z dijaki skozi leto
 
-_15 min · premislek_
-
-
 
 V projektu učilo naredijo dijaki.
 
 | Kar ste delali vi            | Kar bodo delali dijaki                        | Primer, kdaj   |
 | ---------------------------- | --------------------------------------------- | -------------- |
-| cilj                         | učitelj postavi cilj in ga razloži            | november       |
-| problem in ideje             | v ekipah iščejo, kaj jim je težko, in ideje   | november       |
-| kartica ideje                | izberejo idejo in jo opišejo                  | december       |
-| digitalno učilo z AI         | izdelajo aplikacijo ali zvezek                | januar         |
+| cilj                         | učitelj postavi cilj in ga razloži            | januar  2027     |
+| problem in ideje             | v ekipah iščejo, kaj jim je težko, in ideje   | januar       |
+| kartica ideje                | izberejo idejo in jo opišejo                  | januar       |
+| digitalno učilo z AI         | izdelajo aplikacijo ali zvezek                | feb – april         |
 | načrt in prototipi           | skice, karton, nato laser in 3D-tisk          | feb – april    |
-| ocena po kriterijih          | učilo preizkusijo sošolci                     | maj            |
+| ocena po kriterijih          | učilo preizkusijo sošolci                     | junij            |
 | gradivo za knjižnico         | fotografije in opis za stran v knjižnici      | junij          |
-|                              | predstavitev in tekmovanje v Nišu             | oktober 2027   |
+|                              | predstavitev in tekmovanje v Nišu             | oktober    |
 
 
-**Za pogovor:**
+**Debata**
 
 - Kaj v tej tabeli naredi učitelj in kaj dijak?
 - Koliko dijakov je v ekipi in kdo kaj dela?
@@ -782,13 +704,11 @@ V projektu učilo naredijo dijaki.
 
 ## Predstavitve
 
-_15 min_
-
 Vsak 1 minuta: cilj, učilo v roki in ideja iz banke idej, s katero začne z dijaki.
 
 | Kdaj      | Kaj                               |
 | --------- | --------------------------------- |
-| nov 2026  | začetek z dijaki                  |
+| jan 2027  | začetek z dijaki                  |
 | jun 2027  | 10 učil na šolo                   |
 | okt 2027  | predstavitev in tekmovanje v Nišu |
 
@@ -797,22 +717,21 @@ Vsak 1 minuta: cilj, učilo v roki in ideja iz banke idej, s katero začne z dij
 - ta tečaj, na isti povezavi, s pozivi za AI v prilogah,
 - vaš repozitorij z učilom,
 - [knjižnica učil](https://pfyber.github.io/DidLib/), ki bo do junija rasla,
-- banka idej in kolegi z obeh šol.
+- kolegi z obeh šol.
 
 
 ## Akcijski načrt in vprašalnik
 
-_30 min_
 
-**Rezultat:** akcijski načrt za vaš razred, od novembra do junija. Obvezen del projekta.
 
-**1. Akcijski načrt** · 20 min · skupaj, polje za poljem, vsak za svoj razred
+**Rezultat:** akcijski načrt za vaš razred, od januarja do junija. Obvezen del projekta.
 
-Na papirju (list 9) je osem polj, v istem vrstnem redu kot spodaj. Primer je za elektrotehniko, 2. letnik.
+**1. Akcijski načrt** · 
+
 
 | Polje                    | Kaj zapišete                                         | Primer                                                                        |
 | ------------------------ | ---------------------------------------------------- | ----------------------------------------------------------------------------- |
-| 1. Razred                | predmet, letnik, število dijakov in ekip             | elektrotehnika, 2. letnik, 24 dijakov v 6 ekipah                              |
+| 1. Razred                | predmet, letnik, število dijakov in ekip             | elektrotehnika, 2. letnik, 8 dijakov v 2 ekipah                              |
 | 2. Učni cilj             | Po uporabi učila dijak zna …                         | … napovedati, kako se tok spremeni, ko povečamo upor.                         |
 | 3. Učilo                 | ideja iz banke idej; digitalno, fizično ali oboje     | ploščica z žarnico in tremi upori ter simulator istega vezja                  |
 | 4. Kdo kaj dela          | kaj naredijo dijaki in kaj vi                        | dijaki: ideje, prototip, izdelava, preizkus; jaz: cilj, varnost, termini     |
