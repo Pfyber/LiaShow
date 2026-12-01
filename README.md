@@ -147,24 +147,24 @@ Učilo je pogosto manjkajoči korak med konkretnim in abstraktnim.
 
 Trije primeri iz različnih predmetov:
 
-|             | Elektrotehnika                                                        | Matematika                                                      | Zgodovina                                                          |
-| ----------- | --------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------ |
-| **Problem** | Formulo $U = R \cdot I$ znajo, ne vedo pa, zakaj žarnica sveti šibkeje. | Mislijo, da je $\frac{1}{4}$ več kot $\frac{1}{3}$, ker je 4 več kot 3. | Letnice znajo na pamet, ne vedo pa, kaj je bilo prej in kaj pozneje. |
-| **Cilj**    | Po uporabi dijak zna napovedati, kako se tok spremeni, ko povečamo upor. | Po uporabi dijak zna razvrstiti ulomke po velikosti.            | Po uporabi dijak zna razvrstiti ključne dogodke obdobja po vrsti.  |
-| **Ideja**   | Simulator vezja: dijak premika drsnik za upor in opazuje žarnico.     | Ulomki kot deli kroga: dijak jih polaga drugega ob drugega in primerja. | Časovnica: dijak dogodke povleče na pravo mesto, učilo pokaže napake. |
+|             | Elektrotehnika                              | Matematika                                    | Zgodovina                                  |
+| ----------- | ------------------------------------------- | --------------------------------------------- | ------------------------------------------ |
+| **Problem** | »Upor ne vpliva na žarnico.«                | »1/4 je več kot 1/3, ker je 4 več kot 3.«     | »Napoleon je bil po Hitlerju.«             |
+| **Cilj**    | Dijak napove, kako upor spremeni tok.       | Dijak razvrsti ulomke po velikosti.           | Dijak razvrsti dogodke po vrsti.           |
+| **Učilo**   | Drsnik za upor, žarnica temni.              | Krogi, razrezani na kose, ki jih primerja.    | Časovnica, kamor povleče dogodke.          |
 
 **1. Problem** · 
 
-Tema ponavadi ni problem. Zapišite, **kaj dijaki naredijo narobe**.
+Tema še ni problem. Zapišite, **kaj dijak reče ali naredi narobe**.
 
-| Preveč splošno       | Dovolj natančno                                                       |
-| -------------------- | --------------------------------------------------------------------- |
-| zobniški prenos      | ne vedo, kateri zobnik se vrti hitreje in zakaj                       |
-| mol                  | zamenjujejo maso snovi in množino snovi                               |
-| podatkovne baze      | pišejo SELECT brez WHERE in ne vedo, zakaj dobijo vse vrstice         |
-| angleški časi        | zamenjujejo present perfect in past simple                            |
+| Tema            | Problem                                 |
+| --------------- | --------------------------------------- |
+| zobniški prenos | »Večji zobnik se vrti hitreje.«         |
+| mol             | »Mol vode in mol soli tehtata enako.«   |
+| podatkovne baze | Išče enega kupca, dobi vse.             |
+| angleški časi   | »I have seen him yesterday.«            |
 
-**Vprašanje:** Kje v uri se zatakne? 
+**Vprašanje:** kaj vaš dijak reče, ko se zatakne?
 
 **2. Cilj** ·
 
@@ -269,7 +269,7 @@ kaj učilo dela, kako ga uporabim v razredu, kaj dijak pri tem vadi.
 
 <img src="https://cdn.simpleicons.org/markdown/3b82f6" alt="Markdown" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> **LiaScript** iz navadnega besedila naredi interaktivno gradivo: razlaga, slike, video in kvizi, ki se preverijo sami. Brezplačno, v brskalniku, brez prijave. Tudi ta tečaj je narejen tako.
 
-> **Ali ste vedeli?** Dijaki, ki so snov vadili s kratkimi preizkusi, so si jo po enem tednu zapomnili bolje kot dijaki, ki so jo večkrat prebrali (Roediger in Karpicke, 2006).
+
 
 Tako je napisan kviz:
 
