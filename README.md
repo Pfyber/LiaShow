@@ -1,7 +1,7 @@
 <!--
 author:   Luka Colarič
 email:    luka.colaric@sckr.si
-version:  2.2.1
+version:  2.2.2
 language: sl
 comment:  MAKE&LEARN. Usposabljanje učiteljev, tri dopoldneve, 9.00–12.00, ŠC Kranj, MladLab.
           Ta tečaj je hkrati primer: vse, kar vidite, je en sam markdown v LiaScriptu.
@@ -29,6 +29,7 @@ Ideje za učila, ki jih boste do junija naredili z dijaki.
 ## kaj delamo
 
 - Rad bi,da vsak učitelj najde svoj učni cilj in na koncu svoje učilo. Prototipov je lahko več.
+- Da si sproti zapisujete ideje (zadnji dan banka idej).
 - Kodo napiše AI, učni cilji, ideje, koncepti so vaši.
 
 **Potrebujete:** prenosnik, <img src="https://cdn.simpleicons.org/github/3b82f6" alt="GitHub" style="height:1.1em; vertical-align:-0.2em; margin-right:3px"> GitHub račun s potrjenim e-naslovom, dostop do AI (ChatGPT, Claude, Gemini ali Copilot).
@@ -155,7 +156,6 @@ Trije primeri iz različnih predmetov:
 
 **1. Problem** · 
 
-Tema še ni problem. Zapišite, **kaj dijak reče ali naredi narobe**.
 
 | Tema            | Problem                                 |
 | --------------- | --------------------------------------- |
