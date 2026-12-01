@@ -1,7 +1,7 @@
 <!--
 author:   Luka Colarič
 email:    luka.colaric@sckr.si
-version:  1.0.0
+version:  1.1.0
 language: sl
 narrator: Croatian Male
 comment:  Kaj vse zmore LiaScript. Vprašanja, ankete, koda, 3D, simulacije. Vse v eni datoteki markdown.
@@ -11,11 +11,7 @@ import:   https://raw.githubusercontent.com/LiaTemplates/Pyodide/master/README.m
 
 # Kaj zmore LiaScript
 
-_Šta sve može LiaScript_
-
 Vse, kar boste videli na naslednjih straneh, je napisano v eni sami datoteki markdown. Brez programa, brez strežnika, brez prijave. Datoteka leži na GitHubu, brskalnik iz nje naredi tečaj.
-
-_Sve što ćete videti napisano je u jednoj datoteci markdown. Bez programa, bez servera, bez prijave._
 
 [Poglej izvorno datoteko](https://github.com/Pfyber/LiaShow/blob/main/liascript-zmore.md)
 
@@ -32,14 +28,10 @@ _Sve što ćete videti napisano je u jednoj datoteci markdown. Bez programa, bez
 
 ## Prosojnice z glasom
 
-_Slajdovi sa glasom_
-
                     --{{0}}--
 To besedilo bere računalnik. V načinu Prosojnice LiaScript sam prebere razlago, medtem ko se na zaslonu po korakih prikazuje vsebina.
 
 Preklopi na način **Prosojnice** (ikona zgoraj desno) in klikni puščico naprej.
-
-_Prebaci na režim Slajdovi i klikni strelicu napred._
 
                       {{1}}
 1. Prvi korak se prikaže ob prvem kliku.
@@ -67,16 +59,10 @@ Prvi korak. Vsak del prosojnice ima lahko svojo razlago.
 
 # Vprašanja
 
-_Pitanja_
-
 Sedem vrst vprašanj. Vsa se preverijo sama, dijak takoj vidi, ali je odgovoril prav. Vsakemu lahko dodate namige, razlago rešitve in omejitev poskusov.
-
-_Sedam vrsta pitanja. Sva se proveravaju sama._
 
 
 ## En ali več pravilnih
-
-_Jedan ili više tačnih_
 
 Koliko je tok pri 12 V in 4 Ω?
 
@@ -117,8 +103,6 @@ Razlaga rešitve, lahko tudi slika ali video.
 
 ## Vpiši odgovor
 
-_Upiši odgovor_
-
 Kako se imenuje enota za upornost?
 
 [[ohm]]
@@ -144,12 +128,8 @@ $I = 9\ \text{V} / 470\ \Omega = 0{,}0191\ \text{A} = 19{,}1\ \text{mA}$
 
 Skripta pod vprašanjem sprejme tudi vejico, velike črke in majhna odstopanja.
 
-_Skripta prihvata i zarez, velika slova i mala odstupanja._
-
 
 ## Spustni seznam in vleka
-
-_Padajući meni i prevlačenje_
 
 Kateri element v vezju shranjuje energijo v električnem polju?
 
@@ -171,8 +151,6 @@ Glavno mesto Srbije je
 
 ## Matrika
 
-_Matrica_
-
 Ali je trditev pravilna?
 
 <!-- data-randomize -->
@@ -191,8 +169,6 @@ Ali je trditev pravilna?
 
 ## Besedilo z vrzelmi
 
-_Tekst sa prazninama_
-
 Vpiši, izberi ali povleci. Vse v enem odstavku.
 
 <!-- data-randomize data-show-partial-solution -->
@@ -208,8 +184,6 @@ ki ima vgrajen [->[ (Wi-Fi) | zvočnik ]].
 
 
 ## Omejeno število poskusov
-
-_Ograničen broj pokušaja_
 
 Po treh napačnih poskusih se pokaže rešitev z razlago.
 
@@ -235,16 +209,10 @@ Rumena (4), vijolična (7), črna (×1) = 47 Ω.
 
 # Ankete
 
-_Ankete_
-
 Ankete nimajo pravilnega odgovora. V načinu **Učilnica** (Classroom) vsi v razredu odprejo isti tečaj in rezultati vseh se v živo prikažejo kot graf, anonimno, brez računov in brez strežnika, ki bi shranjeval podatke.
-
-_U režimu Učionica rezultati celog razreda se uživo prikazuju kao grafikon._
 
 
 ## Šest vrst anket
-
-_Šest vrsta anketa_
 
 Kaj si želite naučiti v delavnici?
 
@@ -298,12 +266,8 @@ Povleci kartico, ki te najbolj opiše.
 
 # Matematika in grafi
 
-_Matematika i grafikoni_
-
 
 ## Formule in kemija
-
-_Formule i hemija_
 
 $$
 U_C(t) = U_0 \left(1 - e^{-\frac{t}{RC}}\right)
@@ -326,8 +290,6 @@ $\ce{2H2 + O2 -> 2H2O}$
 
 ## Diagram iz besedila
 
-_Dijagram od teksta_
-
 Narisano s tipkovnico, LiaScript iz tega naredi sliko.
 
 ``` ascii
@@ -346,12 +308,8 @@ Narisano s tipkovnico, LiaScript iz tega naredi sliko.
        +------------+--------+
 ```
 
-_Nacrtano tastaturom, LiaScript od toga pravi sliku._
-
 
 ## Tabela postane graf
-
-_Tabela postaje grafikon_
 
 Polnjenje kondenzatorja: $U_0 = 12\ \text{V}$, $RC = 1\ \text{s}$. Klikni na ikono ob tabeli za preklop med tabelo in grafom.
 
@@ -369,21 +327,13 @@ Polnjenje kondenzatorja: $U_0 = 12\ \text{V}$, $RC = 1\ \text{s}$. Klikni na iko
 
 Navadna tabela v markdownu. Graf nariše LiaScript sam.
 
-_Obična tabela u markdownu. Grafikon crta LiaScript sam._
-
 
 # Koda
 
-_Kod_
-
 Koda v tečaju ni slika. Dijak jo lahko spremeni in požene, kar v brskalniku.
-
-_Kod u kursu nije slika. Učenik ga menja i pokreće u pregledaču._
 
 
 ## JavaScript
-
-_JavaScript_
 
 Spremeni število in klikni gumb za zagon (levo pod kodo).
 
@@ -404,11 +354,7 @@ vrstice.join("\n")
 
 ## Python
 
-_Python_
-
 Pravi Python z numpy in matplotlib, ki teče v brskalniku. Klikni gumb za zagon levo pod kodo. Prvi zagon traja do pol minute, ker se Python naloži.
-
-_Pravi Python u pregledaču. Prvo pokretanje traje do pola minuta._
 
 ``` python
 import numpy as np
@@ -435,12 +381,8 @@ plt.show()
 
 # Živi podatki
 
-_Podaci uživo_
-
 
 ## Drsniki
-
-_Klizači_
 
 Premakni drsnika. Tok se izračuna sproti.
 
@@ -466,8 +408,6 @@ I = <script>(@input(`U`) / @input(`R`)).toFixed(2)</script> A
 
 ## Vreme v Kranju v živo
 
-_Vreme u Kranju uživo_
-
 Podatki se naložijo ob odprtju strani s spletne storitve Open-Meteo.
 
 <script run-once="true" style="display: block">
@@ -485,21 +425,13 @@ fetch("https://api.open-meteo.com/v1/forecast?latitude=46.24&longitude=14.36&hou
 "nalagam ..."
 </script>
 
-_Podaci se učitavaju sa servisa Open-Meteo pri otvaranju stranice._
-
 
 # 3D
-
-_3D_
 
 
 ## 3D model motorja
 
-_3D model motora_
-
 Primi z miško in vrti, kolešček približa. Na telefonu z Androidom gumb spodaj desno postavi model v prostor (AR).
-
-_Uhvati mišem i okreći. Na Android telefonu dugme dole desno postavlja model u prostor._
 
 <script run-once="true" style="display: none">
 import("https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js");
@@ -522,8 +454,6 @@ Modela: Khronos glTF Sample Models. Enako lahko prikažete svoj model iz Tinkerc
 
 
 ## 3D graf, ki ga spremeniš
-
-_3D grafikon koji menjaš_
 
 Spremeni formulo v prvi vrstici, na primer `Math.sin(x * y / 4)` ali `(x * x - y * y) / 10`, in klikni gumb za zagon (levo pod kodo).
 
@@ -608,16 +538,10 @@ import("https://cdn.jsdelivr.net/npm/three@0.170.0/+esm").then(THREE => {
 
 # Simulacije
 
-_Simulacije_
-
 Kar koli je na spletu, lahko vstavite v tečaj. Dijak ostane na isti strani, ob simulaciji je lahko vprašanje.
-
-_Bilo šta sa veba može da se ubaci u kurs, a pored simulacije pitanje._
 
 
 ## PhET: električni krog
-
-_PhET: strujno kolo_
 
 Sestavi krog z baterijo, žarnico in stikalom. Univerza v Koloradu, brezplačno.
 
@@ -631,8 +555,6 @@ Kaj se zgodi s svetlostjo, če dodaš drugo žarnico zaporedno?
 
 
 ## PhET: poševni met
-
-_PhET: kosi hitac_
 
 Primerjaj s Python grafom iz poglavja Koda.
 
@@ -648,20 +570,14 @@ Pri katerem kotu je domet največji (brez zračnega upora)?
 
 ## Falstad: usmernik
 
-_Falstad: ispravljač_
-
 Polnovalni usmernik s kondenzatorjem. Tok teče kot rumene pike, levo spodaj se vidi napetost.
 
 <iframe src="https://www.falstad.com/circuit/circuitjs.html?startCircuit=fullrectf.txt" width="100%" height="560" style="border:1px solid #ddd" allowfullscreen></iframe>
 
 Desni klik na element ga uredi. V meniju Circuits je še več sto vezij.
 
-_Desni klik na element ga menja. U meniju Circuits ima još stotine kola._
-
 
 ## ChemCollective: titracija
-
-_ChemCollective: titracija_
 
 Virtualni kemijski laboratorij: standardizacija NaOH z raztopino KHP.
 
@@ -669,8 +585,6 @@ Virtualni kemijski laboratorij: standardizacija NaOH z raztopino KHP.
 
 
 ## MolView: molekula v 3D
-
-_MolView: molekul u 3D_
 
 Kofein. Vrti z miško.
 
@@ -681,16 +595,12 @@ Celotna aplikacija za risanje molekul: [app.molview.com](https://app.molview.com
 
 ## Ventusky: oblaki nad nami
 
-_Ventusky: oblaci iznad nas_
-
 Vremenski zemljevid v živo, nad Slovenijo in Srbijo.
 
 <iframe src="https://www.ventusky.com/sl/skupna-pokritost-z-oblaki-zemljevid#p=45.92;16.12;6" width="100%" height="560" style="border:1px solid #ddd" allowfullscreen></iframe>
 
 
 # Kaj še
-
-_Šta još_
 
 | Možnost              | Kaj pomeni                                                         |
 | -------------------- | ------------------------------------------------------------------ |
@@ -702,7 +612,5 @@ _Šta još_
 | Odprto               | brezplačno, odprta koda, datoteka je vaša                          |
 
 Vse to je napisano v eni datoteki. [Poglej jo](https://github.com/Pfyber/LiaShow/blob/main/liascript-zmore.md), kopiraj in prilagodi svojemu predmetu.
-
-_Sve ovo je jedna datoteka. Kopiraj je i prilagodi svom predmetu._
 
 [Nazaj na delavnico](https://liascript.github.io/course/?https://raw.githubusercontent.com/Pfyber/LiaShow/main/README.md)
